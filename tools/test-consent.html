@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="UTF-8"><title>consent test</title></head><body data-page="test">
+<pre id="out"></pre>
+<script>localStorage.clear();</script>
+<script src="../assets/js/common.js"></script>
+<script>
+// ทดสอบอัตโนมัติ: ปฏิเสธ → ค่าการตั้งค่าไม่ลงเครื่อง / ยอมรับ → ลงเครื่อง / ถอน → ลบ
+const out = []; const keys = () => Object.keys(localStorage).sort().join(',') || '(ว่าง)';
+const click = sel => document.querySelector(sel).click();
+const tick = () => new Promise(r => setTimeout(r, 50));
+setTimeout(async () => {
+  out.push('banner visible at start: ' + !document.getElementById('gp-cookie').hidden);
+  click('[data-consent="none"]');
+  GP.Store.set('prefs', 'gp.a11y', '{"font":125}');
+  out.push('REJECT → localStorage keys: ' + keys() + ' | Store.get in memory: ' + GP.Store.get('prefs', 'gp.a11y'));
+  out.push('media allowed after reject: ' + GP.allowed('media'));
+  out.push('banner hidden after reject: ' + document.getElementById('gp-cookie').hidden);
+  const dlg = document.getElementById('gp-cookie-settings'); dlg.showModal(); dlg.close('all'); await tick();
+  GP.Store.set('prefs', 'gp.a11y', '{"font":150}');
+  out.push('ACCEPT ALL → keys: ' + keys() + ' | media allowed: ' + GP.allowed('media'));
+  dlg.showModal(); document.getElementById('gp-cs-prefs').checked = false; document.getElementById('gp-cs-media').checked = false; out.push('before save checks: ' + document.getElementById('gp-cs-prefs').checked); dlg.close('save'); await tick();
+  out.push('WITHDRAW prefs → keys: ' + keys() + ' consent=' + JSON.stringify(GP.consent()) + ' rv=' + dlg.returnValue);
+  dlg.showModal(); dlg.close(); await tick(); // Esc / ปิดเฉย ๆ
+  out.push('close without button → consent: ' + JSON.stringify(GP.consent()));
+  document.getElementById('out').textContent = out.join('\n');
+}, 300);
+</script></body></html>

@@ -1,0 +1,1712 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="18FvsTRzKt9XUs6vzS-Htp9NlAwPFxyV-">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>Campus Walkway &amp; Accessibility</name>
+	<visibility>0</visibility>
+	<gx:CascadingStyle kml:id="__managed_style_0C2F120B5942E446FAA0_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffbc47ab</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_1661A18A4342E446FAA0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1661A18A4342E446FAA0_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1661A18A4342E446FAA0_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_0C2F120B5942E446FAA0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0C2F120B5942E446FAA0_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0C2F120B5942E446FAA0_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_09EE1BF09342E446FA9F_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff58eeff</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0C2F120B5942E446FAA0_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffbc47ab</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1661A18A4342E446FAA0_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffbc47ab</color>
+				<width>1.35849</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1661A18A4342E446FAA0_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffbc47ab</color>
+				<width>0.90566</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_09EE1BF09342E446FA9F_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff58eeff</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_09EE1BF09342E446FA9F">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_09EE1BF09342E446FA9F_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_09EE1BF09342E446FA9F_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="09BA5B349542700161EC">
+		<name>walkway1_gate_building9</name>
+		<LookAt>
+			<longitude>98.3533040524029</longitude>
+			<latitude>7.896238522846832</latitude>
+			<altitude>29.61680725548565</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>104.8685200808359</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaUw2UVRIUDVYeFQ0UERLYWlKeXlaaUV0MTdWczlUY3VqMU40MWwrcHY5WGxibWljcTI5bk5lTlROSzAzd2k2aGJlMnhXcXVmOHVmTjRodkpma250THdzNzRmNFdWejlQeHRRRG1nNFJKR2VFS0dmTzUwT1dCWkFjYWZsQzBNd3BHR3QvWUpqTmFYYXY0UWVYK2w2NTlHK29oZmdsZDl2NWRmNkJyaEdSYWViMFQ5OU0xSHhVOGlQaUl4ZnBLUnBrcmtqRHg4dy80eEFCcGtYY3pwclo0QkFEalNpRldjanA0cU8vbEhQUFgrODRucFdDaTk4alJDTjB0dWs0Um1JQUE9">
+				<ex:extension>base64;IpQFCpEFCosCEogCQUJrSkFaaUw2UVRIUDVYeFQ0UERLYWlKeXlaaUV0MTdWczlUY3VqMU40MWwrcHY5WGxibWljcTI5bk5lTlROSzAzd2k2aGJlMnhXcXVmOHVmTjRodkpma250THdzNzRmNFdWejlQeHRRRG1nNFJKR2VFS0dmTzUwT1dCWkFjYWZsQzBNd3BHR3QvWUpqTmFYYXY0UWVYK2w2NTlHK29oZmdsZDl2NWRmNkJyaEdSYWViMFQ5OU0xSHhVOGlQaUl4ZnBLUnBrcmtqRHg4dy80eEFCcGtYY3pwclo0QkFEalNpRldjanA0cU8vbEhQUFgrODRucFdDaTk4alJDTjB0dWs0Um1JQUE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ1lkeTFBcTZkUXdjQ1NfWThfODA1U1VId1c3cWFtaGc5SEZZbERjcVNPOG1wSk5uOUFQbG5URDFXc0xTTmwxT1JSNnJUMDNubzQ4MnJCZmFZX1JIUmswaDF5RS1xWHdjOGFsR0tKQ3RiTnMyaW9zUTVwcHRCR0loMWo5V3Blc2VIbjFxS19aTEJnd251Z1BTcHoxbTItOGdXVERua0J0NWNESFA5Q3RMZmtuenp0c2JlN0dUdnI0LUpyZ2hpNVZiQ3M3QThIOGtmdjU4Yms5a0RDZXc4UlFoUmVacXN4RElaRjJTc0FmYk9ySjZMeHdoREhTb0VOeE1WMFJWRWJqQmpDZFpIU1ZKVl9RanJaP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghd3YWxrd2F5MV9nYXRlX2J1aWxkaW5nOSgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgYdy1Aq6dQwcCS_Y8_805SUHwW7qamhg9HFYlDcqSO8mpJNn9APlnTD1WsLSNl1ORR6rT03no482rBfaY_RHRk0h1yE-qXwc8alGKJCtbNs2iosQ5pptBGIh1j9WpeseHn1qK_ZLBgwnugPSpz1m2-8gWTDnkBt5cDHP9CtLfknzztsbe7GTvr4-Jrghi5VbCs7A8H8kfv58bk9kDCew8RQhReZqsxDIZF2SsAfbOrJ6LxwhDHSoENxMV0RVEbjBjCdZHSVJV_QjrZ?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35322757967292,7.896314131235637,0 98.35331130931429,7.896206867523566,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0DC0CCF305427000CE86">
+		<name>walkway2_maingate2</name>
+		<LookAt>
+			<longitude>98.35350699461978</longitude>
+			<latitude>7.89584654112642</latitude>
+			<altitude>32.5576446040153</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>132.228795376268</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaWxGeEhkaEJhU0pSMjlHZTU3SnBmTnIyU21RYXkxeVg3WGRmZkRMa1NESHlLR0ovK1ZiQUViV0dZM2hTNGtleHNxZDNlZ3BSdTRLRjh3U1E3UFI4dm9ObU5ZMXU5eWdsbiszSFdSQVBsUC9HSTlKbGVNZkpZVDkyd05rSncySENiem02am1UL0RZWmZFOU5YRE11Z2NMSStZdjlXTjVwTmFNeEt6TjVrSjNHTXc2QkZ2bzBuUWVLN1VQTnluRDRXMGtIanJHcXlRdkVBc1Z5MTNlSmw0dzBWY2VmdUFUM2xQbVJyeTBMbEw0YmkxRWtGUENPVjNlUzNqbXJvWXVacTg9_0">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaaWxGeEhkaEJhU0pSMjlHZTU3SnBmTnIyU21RYXkxeVg3WGRmZkRMa1NESHlLR0ovK1ZiQUViV0dZM2hTNGtleHNxZDNlZ3BSdTRLRjh3U1E3UFI4dm9ObU5ZMXU5eWdsbiszSFdSQVBsUC9HSTlKbGVNZkpZVDkyd05rSncySENiem02am1UL0RZWmZFOU5YRE11Z2NMSStZdjlXTjVwTmFNeEt6TjVrSjNHTXc2QkZ2bzBuUWVLN1VQTnluRDRXMGtIanJHcXlRdkVBc1Z5MTNlSmw0dzBWY2VmdUFUM2xQbVJyeTBMbEw0YmkxRWtGUENPVjNlUzNqbXJvWXVacTg9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaanZDUW5McHhUWXFuaTFzVWFnWF9QdEVjMlREaTZUNUUwYy15WE5rWEl3bm1CZEpSeHNYQk5wdDhlWE15b0hSamJ5RFhBbDJpN1ZxcWNPSTZDYUFmX3J0YmNhaXBpbWlqazRiWUoxRVRER0swSUU3YlpsbzBEMEJPY19lV0V2ZklTMF9JMDFCeWsxNXZTdmhPdEV1RXNHU2wyYWZCVFFZOUYzTndtRDhmY0ppaDNvMW1UdG9kakx1YXBLd0x0LWJxNUV2STdGVEVLOUdibUkzNUdDdEw1MklCd1FCd1VqUW1ZQW1ucnAyTmc2dXZrMGUwMGM2bXJ0aFdfYTIzY3E2Y1IySGhCamdId1B1dW1kP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhR3YWxrd2F5Ml9tYWluZ2F0ZTJfMSgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjvCQnLpxTYqni1sUagX_PtEc2TDi6T5E0c-yXNkXIwnmBdJRxsXBNpt8eXMyoHRjbyDXAl2i7VqqcOI6CaAf_rtbcaipimijk4bYJ1ETDGK0IE7bZlo0D0BOc_eWEvfIS0_I01Byk15vSvhOtEuEsGSl2afBTQY9F3NwmD8fcJih3o1mTtodjLuapKwLt-bq5EvI7FTEK9GbmI35GCtL52IBwQBwUjQmYAmnrp2Ng6uvk0e00c6mrthW_a23cq6cR2HhBjgHwPuumd?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaajhvdk9udGJHZkxjZjExbEVndDNaVFU0VVVkSXlVeHhhU1Y2M25SRXNUUitwSHQvd3dtMkFtRjd0UHFiYTgrWkI5SXNxY2NJSVhteWIzSWVheEo4R0hYWUwxV1FKTmNRY2w3QWNHVVRoUjk5SzYzakZJV3JJY2NBbVBjMTNNNTlOaFJtSEZkSHZoZW9jL08waVFJZjBnUC9mMUtmbEZ6TTEvWUFPV3NNNkt6U1hlVWlhRDlNZFNUMFgwQ2xtaVF5ekhDcU5rSEI2bGUwUXN1VXFiWExuWitoZHM1OWU4VzBySlR0YUlzM1R6a2lLSDZuZjZHWGhwaHF1d2F4bXY4Q0U9">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaajhvdk9udGJHZkxjZjExbEVndDNaVFU0VVVkSXlVeHhhU1Y2M25SRXNUUitwSHQvd3dtMkFtRjd0UHFiYTgrWkI5SXNxY2NJSVhteWIzSWVheEo4R0hYWUwxV1FKTmNRY2w3QWNHVVRoUjk5SzYzakZJV3JJY2NBbVBjMTNNNTlOaFJtSEZkSHZoZW9jL08waVFJZjBnUC9mMUtmbEZ6TTEvWUFPV3NNNkt6U1hlVWlhRDlNZFNUMFgwQ2xtaVF5ekhDcU5rSEI2bGUwUXN1VXFiWExuWitoZHM1OWU4VzBySlR0YUlzM1R6a2lLSDZuZjZHWGhwaHF1d2F4bXY4Q0U9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaWVsTVpuT0NobnpuNFY1R3U1NFFqZkNoMVAtQWNDeHVzSUNzelVUVC04RDJSMkRlTDd4U0UtN2ZjX3ItMUNqY290RVFHMDNFWEdJOVUtTFdHNGhvelpENjBwSVJqUU5OUVk2dmJ0LTZCU3Exd0xZN0xYaDdSc0M4MWJYVGwwYXJRV2VPbVFTLXY1QmFRR2pPejVlTnFDYXBYT3JKdXZjMFZqOVhtYkFSa1RVX3lsU2JBdXluOEMtWFFiamtUQzdXazkwcEtEMTVQUTFPMkY3X3pjY1VNU1RXdFJkeEpNVllZd19wbHJpd0Q2T0FsNnFndUhCaWFHczhPb09IbTRqRFJ3RU5JeGc1Zk9wdXlPP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhR3YWxrd2F5Ml9tYWluZ2F0ZTJfMigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZielMZnOChnzn4V5Gu54QjfCh1P-AcCxusICszUTT-8D2R2DeL7xSE-7fc_r-1CjcotEQG03EXGI9U-LWG4hozZD60pIRjQNNQY6vbt-6BSq1wLY7LXh7RsC81bXTl0arQWeOmQS-v5BaQGjOz5eNqCapXOrJuvc0Vj9XmbARkTU_ylSbAuyn8C-XQbjkTC7Wk90pKD15PQ1O2F7_zccUMSTWtRdxJMVYYw_plriwD6OAl6qguHBiaGs8OoOHm4jDRwENIxg5fOpuyO?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35361181566577,7.895755779326798,0 98.35349360551535,7.895610439694568,0 98.35348156748762,7.895768009383106,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0FEAC0B57C4270057124">
+		<name>walkway3_gate_building9</name>
+		<LookAt>
+			<longitude>98.35167589598642</longitude>
+			<latitude>7.896216318038602</latitude>
+			<altitude>29.74835806959404</altitude>
+			<heading>10.02655733839519</heading>
+			<tilt>0.3052003199739262</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>159.6981676318865</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZzZqWGZMSzZ1UXVXS1RWUW1uRi9WRzBTYlBuMVhPclRDbzViSXNDcE9ET0FzTVIvNTQ1Y0JRZ2F0bHRKZDNadk5NaVplZ1VNQmxDOGdVY1ZPYVJOclBjUUc0Z1FuOGNoOW5rYWlOL0Z1K0NuWm1Wa0pJd01zUGFkUE94ODhnTkI1UnkwSVFHRVRlY0VwSEZNQm1ZOENBNTE5Mk9ZWTBMK2pmbFBnZWp4TUJxVEpITGJFQVlhWm82cE5hYlpsMW1XdTU0bHFOUXRMNWJLdDhqdFkvSldaN2hsdXFibEVKRzJiU0M4bmU0Mk9pS0VpVlFQMUMvdUlNUjZjZXFYM25NTkE9">
+				<ex:extension>base64;IpQFCpEFCosCEogCQUJrSkFaZzZqWGZMSzZ1UXVXS1RWUW1uRi9WRzBTYlBuMVhPclRDbzViSXNDcE9ET0FzTVIvNTQ1Y0JRZ2F0bHRKZDNadk5NaVplZ1VNQmxDOGdVY1ZPYVJOclBjUUc0Z1FuOGNoOW5rYWlOL0Z1K0NuWm1Wa0pJd01zUGFkUE94ODhnTkI1UnkwSVFHRVRlY0VwSEZNQm1ZOENBNTE5Mk9ZWTBMK2pmbFBnZWp4TUJxVEpITGJFQVlhWm82cE5hYlpsMW1XdTU0bHFOUXRMNWJLdDhqdFkvSldaN2hsdXFibEVKRzJiU0M4bmU0Mk9pS0VpVlFQMUMvdUlNUjZjZXFYM25NTkE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZzREU0dmeUhwX2tIdkxkb0lrWU1iaEdETU43eHJGbkhfTkxQY2xPQWoxaE1GcmdWZXhRckR6ZGE3WGY3SlYyUEhveEhSZTBrZzh2UXBoTkJ3d01zcEdHSkZaZEo0RDlnamVwOUpCWHctQUVxUDRhaG9nUDhjc19SZFg5bkhTLW9XbUFvaHJnWHE1bXJyTTZtdUowcXEwUkdKUWZka0JaVFZPZWZoRjdMOHNfbVdQNk5aNndZTnVCU2t2NXZnc01BVzZMWXV1c2hqLUFXdHVzaTJXWjZURlVya0dJTWgxUG1Ta09zUUFkcDhhLTFaQmwyalVJTUQ0U05ac09ZQ0RiNldaanluNDM3dGNrWW53P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghd3YWxrd2F5M19nYXRlX2J1aWxkaW5nOSgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZg4DSGfyHp_kHvLdoIkYMbhGDMN7xrFnH_NLPclOAj1hMFrgVexQrDzda7Xf7JV2PHoxHRe0kg8vQphNBwwMspGGJFZdJ4D9gjep9JBXw-AEqP4ahogP8cs_RdX9nHS-oWmAohrgXq5mrrM6muJ0qq0RGJQfdkBZTVOefhF7L8s_mWP6NZ6wYNuBSkv5vgsMAW6LYuushj-AWtusi2WZ6TFUrkGIMh1PmSkOsQAdp8a-1ZBl2jUIMD4SNZsOYCDb6WZjyn437tckYnw?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35168984939936,7.89634337752138,0 98.35149974523986,7.896217825154802,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0E47E923D24270068A43">
+		<name>walkway4_footpath</name>
+		<LookAt>
+			<longitude>98.35367629495728</longitude>
+			<latitude>7.894983109445851</latitude>
+			<altitude>33.74504057343874</altitude>
+			<heading>10.02681231049243</heading>
+			<tilt>0.3051998721174153</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>150.4415327659808</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ09VeVJhcVRhbnFHalpiclJOKy9yUmZNT3lOWnVtQ3FRNXZIOWYrakxjaGp5dk85cGxqVWtudkxUU2dhNjFUODlRS3B5T1dGM1BZRUdBcS9xcDExZ2hRTnZQbjV5N3RaWm82ZlpOTW8zSUJMSHdwWCtvckFFUU42VCtEV1JONjFIUUF0cnVUU1ZWYytyZ1ZCekhhMzJ2aFpKK0crY29SSE5yNjBIdjZ6VjFrSHMvUkVQWFVCOVFaVlNvTHc2NSsrOVp6ZHVaYVRwOUtTTnU5aUE3OHpWRVZjem5Yei9PMlNSNjVCM29uVnZVM09QV3pXOVh4bXlJRWllQ0w2Y3VNdjA9_0">
+				<ex:extension>base64;Io8FCowFCosCEogCQUJrSkFaZ09VeVJhcVRhbnFHalpiclJOKy9yUmZNT3lOWnVtQ3FRNXZIOWYrakxjaGp5dk85cGxqVWtudkxUU2dhNjFUODlRS3B5T1dGM1BZRUdBcS9xcDExZ2hRTnZQbjV5N3RaWm82ZlpOTW8zSUJMSHdwWCtvckFFUU42VCtEV1JONjFIUUF0cnVUU1ZWYytyZ1ZCekhhMzJ2aFpKK0crY29SSE5yNjBIdjZ6VjFrSHMvUkVQWFVCOVFaVlNvTHc2NSsrOVp6ZHVaYVRwOUtTTnU5aUE3OHpWRVZjem5Yei9PMlNSNjVCM29uVnZVM09QV3pXOVh4bXlJRWllQ0w2Y3VNdjA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZzQzYndBSXlHeVZxTUJucmhDSmNQWVZZX1JtbzJGUW1wdE5sd2t6dXN0anNPelppR2dGalhGakVBVHZtYWx6TE8wVmRaY2djSGE0SWl4bjQ2eEdoWDVBeU1ER0Zkd3lKZk1VeWVidHRNcGZraVZXVkRvRmg2TW1YQW1RSVBaZEY5MWtXcFN5Z21MVVZ4QXBKeWRzYzkxZ2s0RFgtcEpWZ2lDNFlWektuRUctQ3BwSXBzaWdKeUMwRlJ0cDUxVldXRzUzal9ieUo1bmJXTUIyZUp3elM1ODdpX2kyV3EybjYwWlEyU0Q4c2NGbnpUTFc3WFlRb3JOOXZHZ1ZlVThpMER0YWlEaUtvRkVuVHFGP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhJ3YWxrd2F5NF9mb290cGF0aDEoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZg43bwAIyGyVqMBnrhCJcPYVY_Rmo2FQmptNlwkzustjsOzZiGgFjXFjEATvmalzLO0VdZcgcHa4Iixn46xGhX5AyMDGFdwyJfMUyebttMpfkiVWVDoFh6MmXAmQIPZdF91kWpSygmLUVxApJydsc91gk4DX-pJVgiC4YVzKnEG-CppIpsigJyC0FRtp51VWWG53j_byJ5nbWMB2eJwzS587i_i2Wq2n60ZQ2SD8scFnzTLW7XYQorN9vGgVeU8i0DtaiDiKoFEnTqF?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaWZtZEdMUG1vSWJHWW5saHQxSEhRcFJreFJNRE8rUy90UDFmQlcvUUdJc09OS1NFc1Jwbjcva0lPS1RSSEdLSnE3bVFONzUyM1hrRlcwUVRJRnByM1RwSExtdllPWGVpRjV6d0RuRWZCdTByRE9KTUhDaG9QZXFWenBHa05jc2xhQmwwWFNCaU1YdXRWUDRodlpRR1Iyc2pRaE9oendGd2Y3TkhqUkw1a0J6dEJvN3pPMnU4Z0tKR2JQOTBIeDhvMWdUME1GeTdocS8wKzFQdHdvTWVFKzVWaUI5Yi8zSUtTTjd4N2VZVEFuQUNVa2l5a2E1a2l4NG9pQXJiM3V4elE9">
+				<ex:extension>base64;Io4FCosFCosCEogCQUJrSkFaaWZtZEdMUG1vSWJHWW5saHQxSEhRcFJreFJNRE8rUy90UDFmQlcvUUdJc09OS1NFc1Jwbjcva0lPS1RSSEdLSnE3bVFONzUyM1hrRlcwUVRJRnByM1RwSExtdllPWGVpRjV6d0RuRWZCdTByRE9KTUhDaG9QZXFWenBHa05jc2xhQmwwWFNCaU1YdXRWUDRodlpRR1Iyc2pRaE9oendGd2Y3TkhqUkw1a0J6dEJvN3pPMnU4Z0tKR2JQOTBIeDhvMWdUME1GeTdocS8wKzFQdHdvTWVFKzVWaUI5Yi8zSUtTTjd4N2VZVEFuQUNVa2l5a2E1a2l4NG9pQXJiM3V4elE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaanRXWU5hVWY5NmFQR1VmQWZQVFplcTJoOU1tTDBIY2I2dmpfdEFlUXhtQ1FrVkpjNTVrdmVVdlFkYU1Gak9CUWJBb3Z1ZTVMRVVUaEY3SHFPbE5HSjNoRzBFeHFrcktKZlNZeV9vZ0FORl9NbkU3cmhXSWVzNVFZVkZrY19hbE0yQW5qQk5VR2x4ZFphcnBQbW50TkpqWUpoV0JVYkEyLTM4S1BhNW9kdi12RjA1ZktQVEF4RWgxQUh6bTB5WUdQejMxY0ZWT0pMYi11R3hWS2Vib3NYSDktcF9NSVJpVFZEdGY2Qkp6YzNVd1UweWNhRXdZRzJtZENBM0J1NzBfMnNwOHRqaHgzRm5KTUUzP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhF3YWxrd2F5NF9mb290cGF0aCgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjtWYNaUf96aPGUfAfPTZeq2h9MmL0Hcb6vj_tAeQxmCQkVJc55kveUvQdaMFjOBQbAovue5LEUThF7HqOlNGJ3hG0ExqkrKJfSYy_ogANF_MnE7rhWIes5QYVFkc_alM2AnjBNUGlxdZarpPmntNJjYJhWBUbA2-38KPa5odv-vF05fKPTAxEh1AHzm0yYGPz31cFVOJLb-uGxVKebosXH9-p_MIRiTVDtf6BJzc3UwU0ycaEwYG2mdCA3Bu70_2sp8tjhx3FnJME3?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35378921931067,7.895695087961113,0 98.3536519379396,7.895485979340047,0 98.35362897903235,7.895209557666791,0 98.35367578351763,7.895094117520072,0 98.35396452232925,7.894610782419085,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0A607AAF4742700EB87B">
+		<name>walkway5_gate_studentdorm1</name>
+		<LookAt>
+			<longitude>98.35407707564815</longitude>
+			<latitude>7.89347130689777</latitude>
+			<altitude>34.75722920668587</altitude>
+			<heading>17.54692076181666</heading>
+			<tilt>1.402869216672507</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>121.7370494180796</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaWR1NjNrRW1qNzJtMFUwMk5hMFJHMmpIanRUaUo4QjdwWEFHZU1wK3NSYUZBMWtBNGpWd0oxbUF5TDQ4dmtITXJjWjlhMWl6UXR3RnA0VkxSeDJXWTUxRWFuMndUYzZjL1VnSER6WlZFaFU3blJKRFFSbVhiUXJSblZkQmFyWVk1MXNQYmhMVmtIQVlVTmhRRVloZTZkQkJvdmdtMEdwRThOWTBRK2tuZkJnY3h0eE9RSjZGYnliUnNIbFBZNmIwSDZhaGcvYkx6dkV3MmZvaStybXFQNVVObzZHVFZGTGJ2RUFnM1JaYktuSjB5WTZqeUJrenhPMVJlTzNEWGNKcms9">
+				<ex:extension>base64;IpcFCpQFCosCEogCQUJrSkFaaWR1NjNrRW1qNzJtMFUwMk5hMFJHMmpIanRUaUo4QjdwWEFHZU1wK3NSYUZBMWtBNGpWd0oxbUF5TDQ4dmtITXJjWjlhMWl6UXR3RnA0VkxSeDJXWTUxRWFuMndUYzZjL1VnSER6WlZFaFU3blJKRFFSbVhiUXJSblZkQmFyWVk1MXNQYmhMVmtIQVlVTmhRRVloZTZkQkJvdmdtMEdwRThOWTBRK2tuZkJnY3h0eE9RSjZGYnliUnNIbFBZNmIwSDZhaGcvYkx6dkV3MmZvaStybXFQNVVObzZHVFZGTGJ2RUFnM1JaYktuSjB5WTZqeUJrenhPMVJlTzNEWGNKcms9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ2JpWmRmMWJjcmJEZmVmSHAxTjZ4Zi16N1d5cFRhTDUzNjk5Q2RFYXlaOXhESFZIOWNsS1IxS04tY1I0bFRmSktYYWswb2lWcTBJcjB1d0xpMFowRjNWN0NsamFUOHkzeWNzX2NGbVhkRU5TbjhyZjIzQ3ZNNEZoTlRaY0FkTnlKdldvcE1oZHB6T3Uwem9LWVpTRXBLVm1scjEtbjR6dW83Y1k4Y1Y0dTVTWW9oWVpwX2l0OXYzM2hLUXBRZXlVbXlrb3laMDViTkE4Q0poMGd0WmVPME1YYnZ0NDdxZ1pYaWRvbVNqRDJGeGxKdTVrN3JVaEdjUHR5UUtkY2dTczJtNU5rR1hwa2h2QU94P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghp3YWxrd2F5NV9nYXRlX3N0dWRlbnRkb3JtMSgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgbiZdf1bcrbDfefHp1N6xf-z7WypTaL53699CdEayZ9xDHVH9clKR1KN-cR4lTfJKXak0oiVq0Ir0uwLi0Z0F3V7CljaT8y3ycs_cFmXdENSn8rf23CvM4FhNTZcAdNyJvWopMhdpzOu0zoKYZSEpKVmlr1-n4zuo7cY8cV4u5SYohYZp_it9v33hKQpQeyUmykoyZ05bNA8CJh0gtZeO0MXbvt47qgZXidomSjD2FxlJu5k7rUhGcPtyQKdcgSs2m5NkGXpkhvAOx?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35409714141261,7.893587453145998,0 98.35411575140459,7.893577545373224,0 98.35418020041575,7.893619484931475,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="091604432542700F6B56">
+		<name>walkway6_footpath</name>
+		<LookAt>
+			<longitude>98.35400710159601</longitude>
+			<latitude>7.893441502489921</latitude>
+			<altitude>34.32621356113627</altitude>
+			<heading>17.54691115186215</heading>
+			<tilt>1.402869311351861</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>122.1681875325703</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaXFESkZJZytqb2lkczRBZkw3Q3NEM1dlRXBpQ2tGcjYxWGJSQ1lsR3ZBdjI1VjdWeER5ZmhraUhNalM2RlpWOWhSVmtPV2NZY01uNVY2TGJOZUNLZytyRGd2QVRKUHhXbXdaMXlON0hYbC9DeHlOQTBGRUc2TnJhc2ZJV2h2NzBKTlVTaWYvK2Q0cEFHTGpnclhiTXpVRGdIKzRMa1p0QzNOaTNTRkVySThDQkZEVU9DUzlOR0tmRXlWMDVHNSt4anFHSml5V0E4Y0VONDNFdzJvU09wVjNDNUdZYWVqa2U0aFRwSVhqd0RaTzNtMVZhZHFnTDBmTXNYVDlvWFUwWUU9">
+				<ex:extension>base64;Io4FCosFCosCEogCQUJrSkFaaXFESkZJZytqb2lkczRBZkw3Q3NEM1dlRXBpQ2tGcjYxWGJSQ1lsR3ZBdjI1VjdWeER5ZmhraUhNalM2RlpWOWhSVmtPV2NZY01uNVY2TGJOZUNLZytyRGd2QVRKUHhXbXdaMXlON0hYbC9DeHlOQTBGRUc2TnJhc2ZJV2h2NzBKTlVTaWYvK2Q0cEFHTGpnclhiTXpVRGdIKzRMa1p0QzNOaTNTRkVySThDQkZEVU9DUzlOR0tmRXlWMDVHNSt4anFHSml5V0E4Y0VONDNFdzJvU09wVjNDNUdZYWVqa2U0aFRwSVhqd0RaTzNtMVZhZHFnTDBmTXNYVDlvWFUwWUU9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaGlJaVhSRmNsa3hQQ0xTQjNUSWJzNDdUdVBKVzFlaXpLSnU4WHFMeUVlZmVYOVQ0ZV9fZWpVc2dFeEdfeXdkUC0yQVZ4emh3b09JT0ZMY0J0S1hieGp5NWwteFVQaFZ4S0tOSFFfSWNpaGNQZVVQaUdERERmaEVjRUV6N2tyUXhtcnpuMGFGejAwRWtNS3BOVWNCc1RDajBUWEI1Z3lhMVdzeGgwN3dSVVd1NmoyZ09pUlducjVwc2VxelFGTi1Bdlc5OVpHVzZVZUtfMjFDZldVSjV4aXVmTlJsMkoxZG1VdGgyLUR3Q1NOZWgtcjhUcXhYVzlMZEQ0aXRaZWlxNThLZTktY0g2ZmFWUWJLP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhF3YWxrd2F5Nl9mb290cGF0aCgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhiIiXRFclkxPCLSB3TIbs47TuPJW1eizKJu8XqLyEefeX9T4e__ejUsgExG_ywdP-2AVxzhwoOIOFLcBtKXbxjy5l-xUPhVxKKNHQ_IcihcPeUPiGDDDfhEcEEz7krQxmrzn0aFz00EkMKpNUcBsTCj0TXB5gya1Wsxh07wRUWu6j2gOiRWnr5pseqzQFN-AvW99ZGW6UeK_21CfWUJ5xiufNRl2J1dmUth2-DwCSNeh-r8TqxXW9LdD4itZeiq58Ke9-cH6faVQbK?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35387465389624,7.893174203357116,0 98.35411616822125,7.893578359368847,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0A53D25DA6427010A580">
+		<name>walkway7_footpath</name>
+		<LookAt>
+			<longitude>98.35449713199954</longitude>
+			<latitude>7.892904474975063</latitude>
+			<altitude>36.22015502665796</altitude>
+			<heading>17.54698045901788</heading>
+			<tilt>1.40287766068689</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>160.0920593442061</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaamhBR1NXWXREY2s1K1RaaDF5MVhMVVdvNm03UzRxZlJ3L21JUjdCaTg5MzVKeHBBRzNiaGRQUVExSDAxTnhmVEVaZVNrb3NpY0VHK04xUnJrYW1odnM3d21HRDlOd3o3ckFvUU1jNGI2SXo1eUFWUDJMdTFPZzNkTUMxSngxVHhuSkEwQTRZZjE5MHJyNTNpLzZGNG92azl2OWtlWEhocERJWlYwTTZaMzEwc3FvR3IvZnZqZGFFMVlaWHR2L1hxMnpUeUhnWDJ4dldLTTNCQlNZaU9GamFlbVlLNE42S0Yra0JXOThYeWJDMHRGSHUzTzUzNUFKL0RvOVZVUzUwTDQ9_0">
+				<ex:extension>base64;Io8FCowFCosCEogCQUJrSkFaamhBR1NXWXREY2s1K1RaaDF5MVhMVVdvNm03UzRxZlJ3L21JUjdCaTg5MzVKeHBBRzNiaGRQUVExSDAxTnhmVEVaZVNrb3NpY0VHK04xUnJrYW1odnM3d21HRDlOd3o3ckFvUU1jNGI2SXo1eUFWUDJMdTFPZzNkTUMxSngxVHhuSkEwQTRZZjE5MHJyNTNpLzZGNG92azl2OWtlWEhocERJWlYwTTZaMzEwc3FvR3IvZnZqZGFFMVlaWHR2L1hxMnpUeUhnWDJ4dldLTTNCQlNZaU9GamFlbVlLNE42S0Yra0JXOThYeWJDMHRGSHUzTzUzNUFKL0RvOVZVUzUwTDQ9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaTFnVnphSkdWMWV3S1FEUmNWTXpLRFJnQWpHbWhKNnhXSGtfeWRhc2JYaVJKZHRkMVI1NjhfSTZQcVFzUTluVlN3WUpMbEphRVhuRnVIcXZjdFhYbU1ta1JYbF9Bd2c5MkpOSjN1RW12d04wdnh2alIxOUk0YlNsMEttal83TFVHNUM5ak92bzlMOENJd2hUNGVfR19lV3RUejhfblFJNDZyNlJQTWotanVKb3RIMnB2Vzh5UkY2a1VHMDZKcENPYjNpeVRaRGstWm13Tk5IbzVuelMzdWZaRTJ3RXB2TmpEOGtqOEU5Qk9nYVVDUXJKd1JvYTRFamtSWEpRY2djcmpTOWlRZUUzWS03Z09HP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhJ3YWxrd2F5N19mb290cGF0aDEoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZi1gVzaJGV1ewKQDRcVMzKDRgAjGmhJ6xWHk_ydasbXiRJdtd1R568_I6PqQsQ9nVSwYJLlJaEXnFuHqvctXXmMmkRXl_Awg92JNJ3uEmvwN0vxvjR19I4bSl0Kmj_7LUG5C9jOvo9L8CIwhT4e_G_eWtTz8_nQI46r6RPMj-juJotH2pvW8yRF6kUG06JpCOb3iyTZDk-ZmwNNHo5nzS3ufZE2wEpvNjD8kj8E9BOgaUCQrJwRoa4EjkRXJQcgcrjS9iQeE3Y-7gOG?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaDBqUFpzQVkrZ295YlFiaTEzMThab24yQjQzZlhoanh1U2JaaXgxd3pHZ1RDemg0alpSLzJCMEI1MUpDbkUvKzc0OWxNMzVEazU3eXlHUE1FdDJBcnB6L041YTgzVkJXOWVmclVDMXp6WDNKc2hJWXorQVZEOVpDd0VWMmc1Uy9sMmV4TmxmM0VkZHJTZ2s3YTJlOSt6SkRjNWZZNzFOZnJuNDZzeTdPaTZtYU1QOXlIZjg5WHZ4N3FUSDdlNlpkaE5YSGRPVDFyaytVWExmaUpYN0g2MTlJNGwrNHo0dmtIZmQ3aVJLc0NidHFkWEw4djJrWlVjanR1RW9GY1lOVTA9">
+				<ex:extension>base64;Io8FCowFCosCEogCQUJrSkFaaDBqUFpzQVkrZ295YlFiaTEzMThab24yQjQzZlhoanh1U2JaaXgxd3pHZ1RDemg0alpSLzJCMEI1MUpDbkUvKzc0OWxNMzVEazU3eXlHUE1FdDJBcnB6L041YTgzVkJXOWVmclVDMXp6WDNKc2hJWXorQVZEOVpDd0VWMmc1Uy9sMmV4TmxmM0VkZHJTZ2s3YTJlOSt6SkRjNWZZNzFOZnJuNDZzeTdPaTZtYU1QOXlIZjg5WHZ4N3FUSDdlNlpkaE5YSGRPVDFyaytVWExmaUpYN0g2MTlJNGwrNHo0dmtIZmQ3aVJLc0NidHFkWEw4djJrWlVjanR1RW9GY1lOVTA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaEVpNGF5N2w4RFR3UWdVNVAwRnpxckZ3dG42LUdrNkxYcXhqbUpkUVFWQ3hOTjZibW9RanVNMEVDOTEzSzVSRGdnWXZ1VWZCLUl5V0ozSXNlZTZOa0ZUeGhoaDEtVXBtdFJuV01pbWROd01iX19GeC1BdXI2OW1JMUJjMUEtcS1xMGc3TnRNck1GZWFybkNPU3pDbEVKQ3FQR3dfRnlSQU5XS1dPazJzaVhZdFBabHBVcmFXN1U1UmdVOUoyYUJPbmNlWG5JbzhFMFRDbGlBTjVIMGpvNnJiWEQxc2FZaXBuWms5bjVPbnBBRjBJZW1LSlRUMTVZZDZqRmRoamZDeF9aQ2FuVW5tWkV1dUo2P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhJ3YWxrd2F5N19mb290cGF0aDIoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhEi4ay7l8DTwQgU5P0FzqrFwtn6-Gk6LXqxjmJdQQVCxNN6bmoQjuM0EC913K5RDggYvuUfB-IyWJ3Isee6NkFTxhhh1-UpmtRnWMimdNwMb__Fx-Aur69mI1Bc1A-q-q0g7NtMrMFearnCOSzClEJCqPGw_FyRANWKWOk2siXYtPZlpUraW7U5RgU9J2aBOnceXnIo8E0TCliAN5H0jo6rbXD1saYipnZk9n5OnpAF0IemKJTT15Yd6jFdhjfCx_ZCanUnmZEuuJ6?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35400454235022,7.893390730478978,0 98.35410154641745,7.893317114996642,0 98.35443394316394,7.893371938233357,0 98.35448136081223,7.893136403703083,0 98.3545043304196,7.892977647291872,0 98.35456499088102,7.892730382115684,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="089B98921142701208B4">
+		<name>walkway8_gate_gymnasium</name>
+		<LookAt>
+			<longitude>98.35433169995952</longitude>
+			<latitude>7.893559020565383</latitude>
+			<altitude>35.42332090083615</altitude>
+			<heading>17.54695774040018</heading>
+			<tilt>1.40287783594797</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>160.8891369861886</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaHp6RndCYUwrS3RyRnpLYTZ1UW5Ya3ZzQWltaFFiUkhwM3ppUXVTamcxRVZpTmNqRk5yZ1dBUWE2NkcxS2ZtMzVmZnVmdkt3NHB0MG9ycGZibTVMZkJvMG1PYmw0NnlpbGVzT0M0bWRIVFhBSVkyaHRQZE5RYm5HS0dPRWYvUEVsOXJMckZESkhSRHhFZmczNzZ1dWdoTE1JNktuYXRyZElFUXRIZytwUlZNTFFGVmR6OTZwZ0xLbkRYUEpWTUhZUlN6ZDVnTjNzMER5YzdNbmRWd0tLa01MNnBvZVdMK21IaXZlSE5OUWNhSzNqNXdjbmowaWl0YmtKQXVMQkNOVDA9">
+				<ex:extension>base64;IpQFCpEFCosCEogCQUJrSkFaaHp6RndCYUwrS3RyRnpLYTZ1UW5Ya3ZzQWltaFFiUkhwM3ppUXVTamcxRVZpTmNqRk5yZ1dBUWE2NkcxS2ZtMzVmZnVmdkt3NHB0MG9ycGZibTVMZkJvMG1PYmw0NnlpbGVzT0M0bWRIVFhBSVkyaHRQZE5RYm5HS0dPRWYvUEVsOXJMckZESkhSRHhFZmczNzZ1dWdoTE1JNktuYXRyZElFUXRIZytwUlZNTFFGVmR6OTZwZ0xLbkRYUEpWTUhZUlN6ZDVnTjNzMER5YzdNbmRWd0tLa01MNnBvZVdMK21IaXZlSE5OUWNhSzNqNXdjbmowaWl0YmtKQXVMQkNOVDA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaanczTWx4Q1R6Qjk3Q1FaTDA0bVhLVDJxVmhacF9vNU9SczRfUHVMSnlkNVFkTGdJRVEwdWN3Z3dWTHJObVZPbjR5R3QzWS1RQlY2eTdxc2NDQnVQNUgyZHhIRXlpWV9SdllmeFJsWGFLWF9EU182T0hqSVZjLVlMeHJ3TUdhTUdwZTRxanROX2NUWUh6dzE0Zkd4TVRYWV9IbGdlVXBMd3pyNGFqekFmODdvY09PYU1sT0FIMkxwdktnSkdhN3ZMbUp2X2lyREJXREhtRnRUd1l5X19OZ0psYUtIOXpkZ25mMUQwSFJCSlNTaHNsY1I3LUFFQTRKeFlVRDV1bUlpN1N4Q1oyOFpvQVpMd0t2P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghd3YWxrd2F5OF9nYXRlX2d5bW5hc2l1bSgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjw3MlxCTzB97CQZL04mXKT2qVhZp_o5ORs4_PuLJyd5QdLgIEQ0ucwgwVLrNmVOn4yGt3Y-QBV6y7qscCBuP5H2dxHEyiY_RvYfxRlXaKX_DS_6OHjIVc-YLxrwMGaMGpe4qjtN_cTYHzw14fGxMTXY_HlgeUpLwzr4ajzAf87ocOOaMlOAH2LpvKgJGa7vLmJv_irDBWDHmFtTwYy__NgJlaKH9zdgnf1D0HRBJSShslcR7-AEA4JxYUD5umIi7SxCZ28ZoAZLwKv?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35443232815817,7.893374459782224,0 98.35450171859024,7.893469892485402,0 98.35460194759071,7.893626003171902,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="077FF61D6042701263A0">
+		<name>walkway9_gate_studentdorm2</name>
+		<LookAt>
+			<longitude>98.35433169995952</longitude>
+			<latitude>7.893559020565383</latitude>
+			<altitude>35.42332090083615</altitude>
+			<heading>17.54695774040018</heading>
+			<tilt>1.40287783594797</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>160.8891369861886</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaak5DdFREYTFMdUpjSGx3MkdnSTlPYUFDV21Dc2lJd2F3MzlDVGZiVFo5OXVBRkI1TDBHbEFOdEFCSTl2UkRiQ0RtbGM2L0pPQmRsMEFYQ3BadnVGb2cydFFZaFVXTzlDQ1hVWjZMcnhpeGFHeUV0b2tyaU5JaWsveThTMitobHZsdnhXQzZWSjFHWUVJNlYrQ0pvc3hZL2pVd2JNdVQwamJrT2N4UjVBaitLYnh5WVpDaWxMZURSVWg2RUJpT21QQTFNRjNMMGpDNjlHTVJwSmh2NFBja08rcE5hVFZWSUFGQnRQM2hOY2dZZmQ1UXpvU3hTMFZYYTVaNXBQdWtVclE9">
+				<ex:extension>base64;IpcFCpQFCosCEogCQUJrSkFaak5DdFREYTFMdUpjSGx3MkdnSTlPYUFDV21Dc2lJd2F3MzlDVGZiVFo5OXVBRkI1TDBHbEFOdEFCSTl2UkRiQ0RtbGM2L0pPQmRsMEFYQ3BadnVGb2cydFFZaFVXTzlDQ1hVWjZMcnhpeGFHeUV0b2tyaU5JaWsveThTMitobHZsdnhXQzZWSjFHWUVJNlYrQ0pvc3hZL2pVd2JNdVQwamJrT2N4UjVBaitLYnh5WVpDaWxMZURSVWg2RUJpT21QQTFNRjNMMGpDNjlHTVJwSmh2NFBja08rcE5hVFZWSUFGQnRQM2hOY2dZZmQ1UXpvU3hTMFZYYTVaNXBQdWtVclE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZzFyN0tPd3JFdzdCSXR0b2pWVVhfNmtMdWlHSHNFWjRZRm8tUDEzN1F2LTg0WHItRE82QlFzTFRuak03UXZQOUJuQ1paeWxfb2h6eVNGYmFVS1p3bEZzeUVNNUFxQ1BhOE04TVloZ3ZFZklfU3Atb3BFQ0YxUlN3MkRzS0tCeFlfdEI4VlBlQkRjZWlSYTJUQlBhblV1bkM0THZxQjN3cGZoRFNwRER1WFk0NzRZa2dWWUVqNmxGYkl3d2FCUTRFMkRWcHB0MTJ2dWZUQ0thUkNXMDJjTDVTSHRyYm5HZmJzNm1mMkRleVpJdFo5S095ZFhRQkNZLTdJWGc2aEdaLVplSDMzMHgxSVo1LUkyP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghp3YWxrd2F5OV9nYXRlX3N0dWRlbnRkb3JtMigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZg1r7KOwrEw7BIttojVUX_6kLuiGHsEZ4YFo-P137Qv-84Xr-DO6BQsLTnjM7QvP9BnCZZyl_ohzySFbaUKZwlFsyEM5AqCPa8M8MYhgvEfI_Sp-opECF1RSw2DsKKBxY_tB8VPeBDceiRa2TBPanUunC4LvqB3wpfhDSpDDuXY474YkgVYEj6lFbIwwaBQ4E2DVppt12vufTCKaRCW02cL5SHtrbnGfbs6mf2DeyZItZ9KOydXQBCY-7IXg6hGZ-ZeH330x1IZ5-I2?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.354504452282,7.893469929784424,0 98.3543433633363,7.893572989886773,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="08EB4BBA2D427013CCEC">
+		<name>walkway10_footpath</name>
+		<LookAt>
+			<longitude>98.35433627624579</longitude>
+			<latitude>7.892901589840966</latitude>
+			<altitude>36.43192611510356</altitude>
+			<heading>42.30152590702892</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>133.723935955768</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaUJVMWJSN0JNdUQ4ei9nU0kyYkdSckRrUlZLc3BoWmMrK3ptY24ycjNKT1V5a2x3MXViT3ZIeG83T1dBK0dZTVlJUEZtcGpQMmdEL1h3aFhqckxaaENHbEhXc1lqY3hMNVcweitWd1ErZW9SK1UzSW1TRy9FK3VTbnJhNlltUngyYjFXOE9YTFdOeTNFbVl3ZGdCM09idS9Qajd2enJVeEVZREFGT0lZR2lmYTRMK0ZNUDIybDlxSTROak11SkY0YXlJSERBbjFCenNrQndIQTVtU2FIUlJha1h0RW5ueHB5NHI0MTM4Y2NDQ2pQYnVheWV4QTBIalQ1bEJmVXRHNUE9">
+				<ex:extension>base64;Io8FCowFCosCEogCQUJrSkFaaUJVMWJSN0JNdUQ4ei9nU0kyYkdSckRrUlZLc3BoWmMrK3ptY24ycjNKT1V5a2x3MXViT3ZIeG83T1dBK0dZTVlJUEZtcGpQMmdEL1h3aFhqckxaaENHbEhXc1lqY3hMNVcweitWd1ErZW9SK1UzSW1TRy9FK3VTbnJhNlltUngyYjFXOE9YTFdOeTNFbVl3ZGdCM09idS9Qajd2enJVeEVZREFGT0lZR2lmYTRMK0ZNUDIybDlxSTROak11SkY0YXlJSERBbjFCenNrQndIQTVtU2FIUlJha1h0RW5ueHB5NHI0MTM4Y2NDQ2pQYnVheWV4QTBIalQ1bEJmVXRHNUE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ09JcjdKMTZpRmpCcUJjNXgzVWNXTlV2LUptNERITnlmZzM3YXU1SWRuVWpHZTJ5cFFVeWRGdW1ZYXR5WTRUUks5RXl1YzNqQ0hzWDdhbURMN0hHOVJ6cGlFZ1lZR003MFBidlNjcFE0RkZONEp2T3BGOS05LWloVW1VN0RNOTRQT09sZG9jaVJYZU53dDJsb3ktbWtRMVowVFo2ejhJMVFyT09ySkthWkNNTWhCaDE1NXF5Q1FTbFpLdFF5UndnekVhd2tfMGdEQU9scWNMMFg1LWdLMFp0NnFHVTlfWlhwaEN5VlNNSkxzQkZ1cmFVNVFtVE5xS3ozTktJS0habjhZZXhrTGI5MFk1X05JP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhJ3YWxrd2F5MTBfZm9vdHBhdGgoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgOIr7J16iFjBqBc5x3UcWNUv-Jm4DHNyfg37au5IdnUjGe2ypQUydFumYatyY4TRK9Eyuc3jCHsX7amDL7HG9RzpiEgYYGM70PbvScpQ4FFN4JvOpF9-9-ihUmU7DM94POOldociRXeNwt2loy-mkQ1Z0TZ6z8I1QrOOrJKaZCMMhBh155qyCQSlZKtQyRwgzEawk_0gDAOlqcL0X5-gK0Zt6qGU9_ZXphCyVSMJLsBFuraU5QmTNqKz3NKIKHZn8YexkLb90Y5_NI?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.3544997819012,7.892991621550617,0 98.3543808015505,7.892949436572041,0 98.3543315323856,7.892870439655147,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0CD8D0C61E4270145F01">
+		<name>walkway11_footpath</name>
+		<LookAt>
+			<longitude>98.35450739384251</longitude>
+			<latitude>7.892851742617431</latitude>
+			<altitude>36.18839856652775</altitude>
+			<heading>42.30153202867735</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>217.1633284173368</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaalErNkRiMUV5Q1dDcnNubVhBOGR6RXdQRnU4Wm42cDBQaGNYK1VvdjJxbkd6UWlQQzh6SnVQZElzdlN4T24zakp6dDdGZW5yUFhhY3VEM2xtSkhZamV6VkxkczJXVFh6ZHJiMk9tcHBRVXUrdVptMHhQWEJFR01lc3RSd3p3RjFMVW5ZdzFhT09yRFhGdDF1Tmdra1orUjVua2dzVE9hRXYxUjJWVzVDeS83V1Q4MmZWTDlNZU1KMVllNUxXblFzcU0zZEZqaHVuTkw5aXQvNGNBb2RLTWZMMnlLbWdkMUg1NlhIcmVWc24waVVDU3M5TzhCTDkxcTZ6TVQ3VkhObzA9">
+				<ex:extension>base64;Io8FCowFCosCEogCQUJrSkFaalErNkRiMUV5Q1dDcnNubVhBOGR6RXdQRnU4Wm42cDBQaGNYK1VvdjJxbkd6UWlQQzh6SnVQZElzdlN4T24zakp6dDdGZW5yUFhhY3VEM2xtSkhZamV6VkxkczJXVFh6ZHJiMk9tcHBRVXUrdVptMHhQWEJFR01lc3RSd3p3RjFMVW5ZdzFhT09yRFhGdDF1Tmdra1orUjVua2dzVE9hRXYxUjJWVzVDeS83V1Q4MmZWTDlNZU1KMVllNUxXblFzcU0zZEZqaHVuTkw5aXQvNGNBb2RLTWZMMnlLbWdkMUg1NlhIcmVWc24waVVDU3M5TzhCTDkxcTZ6TVQ3VkhObzA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaTZ1LUJxdzFDOHN5YUxpRDlLLVpmMzNITllmZ090aW5kWDZoblNiTERVYzAwemxzN3ZaSmU5QUE3WjhJNWd4TGJ4TzNEWEdRTldNSEFuYW1iMXFPRnd5WjJ5RHlld1BfM1AtRHBaQ1Q2elNqMXdOa2ZZdFNfZ2ZVczJubU94WVVGWXBxOHp2VXVIRXNxTHFGdkRvQVBHZ2xES1I0QlNYUHRQUFcwbW9LallnemNYMDNlNF9RY1FOTXZJdXNpc2tsYVJacWhCX2t5amIxTG1DZTlNT0FUVFBLSHhwczlvNDFEbDcwZ2dkLTRMRGpVMEpSTHd3SDRlbXV3WTNuUXhTR2xkWlJRblB5LTZmZ1hEP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhJ3YWxrd2F5MTFfZm9vdHBhdGgoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZi6u-Bqw1C8syaLiD9K-Zf33HNYfgOtindX6hnSbLDUc00zls7vZJe9AA7Z8I5gxLbxO3DXGQNWMHAnamb1qOFwyZ2yDyewP_3P-DpZCT6zSj1wNkfYtS_gfUs2nmOxYUFYpq8zvUuHEsqLqFvDoAPGglDKR4BSXPtPPW0moKjYgzcX03e4_QcQNMvIusisklaRZqhB_kyjb1LmCe9MOATTPKHxps9o41Dl70ggd-4LDjU0JRLwwH4emuwY3nQxSGldZRQnPy-6fgXD?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35427918398166,7.892763558429757,0 98.3549409806198,7.892372846870973,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0017288B06427019FA04">
+		<name>walkway12_footpath_facultyhousing1</name>
+		<LookAt>
+			<longitude>98.35053694468147</longitude>
+			<latitude>7.892272598564672</latitude>
+			<altitude>50.0558749243467</altitude>
+			<heading>23.50087442000939</heading>
+			<tilt>6.687588405344127</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>185.1288730142187</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ29oVTJyZVBXZGc0ZUZBcXBKeVJnNjI4ZUFsTk9rS0dla1RJUHFwTGxGNUZhYmZ2RDJWY2VSU2txNE80YnpxN0cxcmRaTEtkNnhTWXBudGc4ZWE5bUFyYyt2dFIxTjA0REx5RGMxckZPM2czaHRqWS9GVWF5NTJwZ0I2V3NHajJyWHJ3UGtzUXg0YXlZTHJtQUFHZDFac09xQXowdUlFNzkxWXlKakVGcUN1QU9jdjMxUjM5aXVZQVRaMHpPNkMyeWtJelFMRVFnaDFGNnQ0QnF0SzZKdndPM3ZhNThBajRZSGtxdlRyN0orQTJDWjkxOVJScy9HTERYbXg1WE5lc1U9_0">
+				<ex:extension>base64;Ip8FCpwFCosCEogCQUJrSkFaZ29oVTJyZVBXZGc0ZUZBcXBKeVJnNjI4ZUFsTk9rS0dla1RJUHFwTGxGNUZhYmZ2RDJWY2VSU2txNE80YnpxN0cxcmRaTEtkNnhTWXBudGc4ZWE5bUFyYyt2dFIxTjA0REx5RGMxckZPM2czaHRqWS9GVWF5NTJwZ0I2V3NHajJyWHJ3UGtzUXg0YXlZTHJtQUFHZDFac09xQXowdUlFNzkxWXlKakVGcUN1QU9jdjMxUjM5aXVZQVRaMHpPNkMyeWtJelFMRVFnaDFGNnQ0QnF0SzZKdndPM3ZhNThBajRZSGtxdlRyN0orQTJDWjkxOVJScy9HTERYbXg1WE5lc1U9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaVpENGUzVmgwajBEd2FVSUV0M19RaFlQWjlGRTRzX3o5cHlKLUJXT1RZZ2hZR0xISlJVWXVRUXh3bXVsX3FpWFk4ck42QV9sRlZmUUs4c1FZdlNsZzJwUHVZVGNES195Yy1UOGRsc1FCdm1RcTE2bDRaX21raHJsZE00UVh3RG9ZZGhOMV8yTF9peXRoWWFDNnVoSDEtaC16a3FNclNoWjgzSnNkLUdvbGdtMlRBWDRId1lJOENVNi1sdHdfWVY3clZDbzdJbXZpYnVjTzRwVk1QVFV2aUlZcDU1eEJjd0dmUFVSQ21pSWRBNThBNU5pcDJXdmVTTzZNNkxTRUw2N0RIZmZLQ0w3SDhpMTMtP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GiJ3YWxrd2F5MTJfZm9vdHBhdGhfZmFjdWx0eWhvdXNpbmcxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiZD4e3Vh0j0DwaUIEt3_QhYPZ9FE4s_z9pyJ-BWOTYghYGLHJRUYuQQxwmul_qiXY8rN6A_lFVfQK8sQYvSlg2pPuYTcDK_yc-T8dlsQBvmQq16l4Z_mkhrldM4QXwDoYdhN1_2L_iythYaC6uhH1-h-zkqMrShZ83Jsd-Golgm2TAX4HwYI8CU6-ltw_YV7rVCo7ImvibucO4pVMPTUviIYp55xBcwGfPURCmiIdA58A5Nip2WveSO6M6LSEL67DHffKCL7H8i13-?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ3hGL2Y0OGVndnd1U3pyMGdpdHY0ZVpES3grTGRWelMxTkVRTWQyekhVWS9WSWxqQXlLSHE1SWFuOTJ0NUttRUdYMGdEZkJVZG9yY2M1Mm9rK3hqTHV5V0dtdzBpNHl5QzNhblAwSDVWd2g0WUJ1TFE0V2tCVXQzZHR4a0VxZTQzQnUwZS8yS2s5SVUyKzFPK0VmWUo5aDNTN0lwMzlrdE0xV3o3QjJMOVdXSVB4dE01NmZnZ2ZTWC9kdGxYWnptOERyQVBqc05SYlNFUEd4MW1CVTVKVHBJRVhUYkdzT0pOWWlCZkxWUWQvSEhlYUpkWlk3QU51ZGdrZDI5VnNrTFk9">
+				<ex:extension>base64;Ip8FCpwFCosCEogCQUJrSkFaZ3hGL2Y0OGVndnd1U3pyMGdpdHY0ZVpES3grTGRWelMxTkVRTWQyekhVWS9WSWxqQXlLSHE1SWFuOTJ0NUttRUdYMGdEZkJVZG9yY2M1Mm9rK3hqTHV5V0dtdzBpNHl5QzNhblAwSDVWd2g0WUJ1TFE0V2tCVXQzZHR4a0VxZTQzQnUwZS8yS2s5SVUyKzFPK0VmWUo5aDNTN0lwMzlrdE0xV3o3QjJMOVdXSVB4dE01NmZnZ2ZTWC9kdGxYWnptOERyQVBqc05SYlNFUEd4MW1CVTVKVHBJRVhUYkdzT0pOWWlCZkxWUWQvSEhlYUpkWlk3QU51ZGdrZDI5VnNrTFk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZzh1N1RuNndyYlcwWi1hM3RzMGQ3a1RpYW9ndVV5ZzF6c3hqT2ctS3VZeU9yVWhERlNUQUZwWG13dEZnenNYOHR4MGdHdERzeENITFpGVkUxVkQwX0w4WDRaOFNOX1pMSjFXeUZ1MHJjX1VFWHlIMWM5S2ZzTGZuQ0NXdVpWSDRBWm5Ud05wRzRpaWNvc0ViYVRieEN0UEZDdkZXMGlYOFpHTzdDNjczblc2ZE5GbTZHcHV1YjMtTFRBV3A5NFgwLXJoR2VBa0Nfb2QzY0RBc2JmRWswUkhTS0dUdE05alE5NGxCT3p1SmdRMEZsYnEzNXd2ZDZNN0o0M3dqeUtOMERzR1lfTnJvMl9KZTNOP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GiJ3YWxrd2F5MTJfZm9vdHBhdGhfZmFjdWx0eWhvdXNpbmcyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZg8u7Tn6wrbW0Z-a3ts0d7kTiaoguUyg1zsxjOg-KuYyOrUhDFSTAFpXmwtFgzsX8tx0gGtDsxCHLZFVE1VD0_L8X4Z8SN_ZLJ1WyFu0rc_UEXyH1c9KfsLfnCCWuZVH4AZnTwNpG4iicosEbaTbxCtPFCvFW0iX8ZGO7C673nW6dNFm6Gpuub3-LTAWp94X0-rhGeAkC_od3cDAsbfEk0RHSKGTtM9jQ94lBOzuJgQ0Flbq35wvd6M7J43wjyKN0DsGY_Nro2_Je3N?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35198127439793,7.892670118691034,0 98.35191008918501,7.892704590853048,0 98.35152661241571,7.893250860395754,0 98.35127172965289,7.893702508288288,0 98.35120197760476,7.893716100838186,0 98.35110212609345,7.893646984492682,0 98.35098382687184,7.893495754113157,0 98.35088998007191,7.893330224748059,0 98.35078549286303,7.893078214777534,0 98.35073640007158,7.892620899682159,0 98.35071109700738,7.892397690734149,0 98.35066674656071,7.892138857038294,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0C838B4ACA42701A953E">
+		<name>walkway13_footpath</name>
+		<LookAt>
+			<longitude>98.35173018014206</longitude>
+			<latitude>7.892405757792107</latitude>
+			<altitude>37.75983696250613</altitude>
+			<heading>23.5010243757733</heading>
+			<tilt>6.687549994349345</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>148.4514113745536</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaExoOTFualdNQUpaVUJSd0V0bGNHYk44bXp1eEdUKy9rd0I1T2lEQWIxZWdMclpLZnczUjc4ZkNMTGhPWFpwZmRSR1diRTAyUk90c1FUTUJXc1Z1QTlPNXc1QVpKaE03dDk0bTFiMS8ybTN0VVdBanVoaWhyNlhiM29jUEtzemJLSTROak1ZYjU0OTU5WWtJcHpvcVZlTlJpSUZ2ZnBEdWJMYm5MekFzdjFYSmgvWll5cSs5MmE5c1IvVGR3ZnJwc3lwMXU0dXk2bUtkVW82WDU0SGM5VDE5UDIvcEh3NXl2d2JrSmdocmRLVHR4b0pjS1c2L2F1M3d3QUlwUU1XdkU9">
+				<ex:extension>base64;Io8FCowFCosCEogCQUJrSkFaaExoOTFualdNQUpaVUJSd0V0bGNHYk44bXp1eEdUKy9rd0I1T2lEQWIxZWdMclpLZnczUjc4ZkNMTGhPWFpwZmRSR1diRTAyUk90c1FUTUJXc1Z1QTlPNXc1QVpKaE03dDk0bTFiMS8ybTN0VVdBanVoaWhyNlhiM29jUEtzemJLSTROak1ZYjU0OTU5WWtJcHpvcVZlTlJpSUZ2ZnBEdWJMYm5MekFzdjFYSmgvWll5cSs5MmE5c1IvVGR3ZnJwc3lwMXU0dXk2bUtkVW82WDU0SGM5VDE5UDIvcEh3NXl2d2JrSmdocmRLVHR4b0pjS1c2L2F1M3d3QUlwUU1XdkU9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ0tHNkRkR3AwdFNNdGhlc2xfOUdlU3ZrTVRKV1o2WUpfSlRRS0FKcmpwNnFQM1hVOHNKWDZDYkRYalpNdHhuUUdlcmUzaHV3TEFUZFVaaVB6cFZTZXJZN1RnQzJld0UyX01GZEUzOTZYOWxhRi1HbGNIT2VscGpwcUZHUXRYSGZaZm9TS21UUVU3Z3ZUbkRTWUxZRS1TdENtbThrYjlNRmdUYTl4LTNuaWtuWC1kdjg0NEZHT2xxM2FOdFVBUVNrTllDZGtlcUxqdGppTFg5NEtUSzc4WHAxY1FDMEg3Vk5DQVpZQnJfeW1iUEVqLVRUc0VkdGE1Q0FlSEFDZjlVRFN6bU1ab0tTaUdMenVRP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhJ3YWxrd2F5MTNfZm9vdHBhdGgoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgKG6DdGp0tSMthesl_9GeSvkMTJWZ6YJ_JTQKAJrjp6qP3XU8sJX6CbDXjZMtxnQGere3huwLATdUZiPzpVSerY7TgC2ewE2_MFdE396X9laF-GlcHOelpjpqFGQtXHfZfoSKmTQU7gvTnDSYLYE-StCmm8kb9MFgTa9x-3niknX-dv844FGOlq3aNtUAQSkNYCdkeqLjtjiLX94KTK78Xp1cQC0H7VNCAZYBr_ymbPEj-TTsEdta5CAeHACf9UDSzmMZoKSiGLzuQ?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35194575417373,7.892685884192761,0 98.35191010869228,7.892530962087254,0 98.35192468646791,7.89240647291563,0 98.35196374040052,7.892292170935143,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="09B153622C42701B87FC">
+		<name>walkway14_footpath</name>
+		<LookAt>
+			<longitude>98.35173364036609</longitude>
+			<latitude>7.892845028306411</latitude>
+			<altitude>35.72233247893052</altitude>
+			<heading>23.5010291244473</heading>
+			<tilt>6.687558977774402</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>157.0293365984071</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaXhDMEZMU1RJOUFFL2ErUEV5dTVXQUtBY1p5dHhMWVhoeUdJWmZxeitnV2dJQmlScGN2R2hBbjdFSGxERGxkZW84dmloWkVsZjd4YWp1TjVqMjZ4ZGxXajExU3JhY3FYbzQ2QlNRR0hhNHI4ZnhRY2xaZ0I1T3JwUzBIamRERzcvcGQ2MWtvR05NTmJHU1kxY0s3dDArc1JjdS85NURXOFJwaStuOVB2Y1dROWVFWnMwTjAyZzhkcnFiN1pJcWU1elVwUjhtZmQ2azQrVERQendzMDMzOVdTYi9ENTNiT0xYc3Z4aDNSWXgvL08ySTFCMHl0QjJ6bHpuN0x1SzMzZmc9">
+				<ex:extension>base64;Io8FCowFCosCEogCQUJrSkFaaXhDMEZMU1RJOUFFL2ErUEV5dTVXQUtBY1p5dHhMWVhoeUdJWmZxeitnV2dJQmlScGN2R2hBbjdFSGxERGxkZW84dmloWkVsZjd4YWp1TjVqMjZ4ZGxXajExU3JhY3FYbzQ2QlNRR0hhNHI4ZnhRY2xaZ0I1T3JwUzBIamRERzcvcGQ2MWtvR05NTmJHU1kxY0s3dDArc1JjdS85NURXOFJwaStuOVB2Y1dROWVFWnMwTjAyZzhkcnFiN1pJcWU1elVwUjhtZmQ2azQrVERQendzMDMzOVdTYi9ENTNiT0xYc3Z4aDNSWXgvL08ySTFCMHl0QjJ6bHpuN0x1SzMzZmc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaDVEeWh6OFBtUzdEeS1USEZRejB3aTIyZjhfVWtoN210OU84YWRSRk1jRE9JNk5vNUVTenFBVnc5WHgyak5BOWI2QjZ5eDlMTUgxZnNyUmRFTXVET0lhMU9RZUwtelAyUWw1d080V2dkRFZVd1J4TV9RN0NsV3lCM19LRFdMRmlXVW5wX211VFRrUkJKRVlNSXhOUGZPMWpsN2ZpdmFXTWxBVVR2Tk5fRTdVVEp5YnZGbmY3UktzQ1BLS0ZiT2QtSEstN0ltZTJtNE1ld2p2SGwzdWRvS3dBNHFpbE9ycU5BOEwySkRCcHZ0YVV5Q0FPa3FzS3RIZzVhdHdkYW02QzRnQnhDTE4tUmxvWVA2P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhJ3YWxrd2F5MTRfZm9vdHBhdGgoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZh5Dyhz8PmS7Dy-THFQz0wi22f8_Ukh7mt9O8adRFMcDOI6No5ESzqAVw9Xx2jNA9b6B6yx9LMH1fsrRdEMuDOIa1OQeL-zP2Ql5wO4WgdDVUwRxM_Q7ClWyB3_KDWLFiWUnp_muTTkRBJEYMIxNPfO1jl7fivaWMlAUTvNN_E7UTJybvFnf7RKsCPKKFbOd-HK-7Ime2m4MewjvHl3udoKwA4qilOrqNA8L2JDBpvtaUyCAOkqsKtHg5atwdam6C4gBxCLN-RloYP6?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.3517956980853,7.892864394963415,0 98.35166647045781,7.892713653719881,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="055E6492C8427030BBB8">
+		<name>walkway15_footpath</name>
+		<LookAt>
+			<longitude>98.35148786507742</longitude>
+			<latitude>7.892703755072853</latitude>
+			<altitude>38.08610051691061</altitude>
+			<heading>23.5010730488424</heading>
+			<tilt>6.687622191410964</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>217.3899126286779</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ1Y5TjZXeERYTUdFMnFKbnhxS3RmRS9MZVFCWk9wUHVmWVU5UDdDcU9wMS91Rm4zQzgvM3h0L1dFc2JYNTArb2ZleHFnUDJzZi9ENFlvTUNCSnFwU2pXd0g3d2Ftc21kaTExbGh6Tm5ZcDVxaEhxNGo0NHVPMHM0dVpYei8zcVpZWVJBUDZ5S2x3YkhjU3FZa0QxV2hqemUwOG5GUEZJYW5TQzNCZXRXWHB0c0pPbC94RTlXaWlFb3IrUG9sRDdETkJyV0orWExnK1lMOE9rRmV0NHdKSXN5R1Q4ZEFVa04raStJbS9vQ3E2eUtoWjJvSkkyc3JXN2xEdFIwM2NCaGM9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaZ1Y5TjZXeERYTUdFMnFKbnhxS3RmRS9MZVFCWk9wUHVmWVU5UDdDcU9wMS91Rm4zQzgvM3h0L1dFc2JYNTArb2ZleHFnUDJzZi9ENFlvTUNCSnFwU2pXd0g3d2Ftc21kaTExbGh6Tm5ZcDVxaEhxNGo0NHVPMHM0dVpYei8zcVpZWVJBUDZ5S2x3YkhjU3FZa0QxV2hqemUwOG5GUEZJYW5TQzNCZXRXWHB0c0pPbC94RTlXaWlFb3IrUG9sRDdETkJyV0orWExnK1lMOE9rRmV0NHdKSXN5R1Q4ZEFVa04raStJbS9vQ3E2eUtoWjJvSkkyc3JXN2xEdFIwM2NCaGM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaTFGLVJCZkl3d0dGUmxubkJ6NFV2aVM4VTlrdnhVSVgybk9nc1ROajl2dFlQUFVsekJJZ1J2YUxad1hxa0ZlRHZ3VlNFVE5uSTEwc0UyNWV4TVJfQ0F6RnR6RXBZeUZuNzBKZW5oTGpQVTFldWk1Qy13amh3cV9OWGNlOXQwUVM5V2I0ZldtNl9ja1hkVjhDMUZ1LUZ6U21wejBMUjY4eDFtRlZsaXBzYXJqYkp3TC13MnYycEhfUjhTVDJmWURPMEdOUm5rY2p4MkJ3ZWlQek11aHRvcEUxaFF1eHNIRUt5akhVdnVBYkZPdmI3c0pEa3BEbEg0bGUwZmZ4cDZOMjMtNVpMdnBOV2pHNk5WP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MTVfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZi1F-RBfIwwGFRlnnBz4UviS8U9kvxUIX2nOgsTNj9vtYPPUlzBIgRvaLZwXqkFeDvwVSETNnI10sE25exMR_CAzFtzEpYyFn70JenhLjPU1eui5C-wjhwq_NXce9t0QS9Wb4fWm6_ckXdV8C1Fu-FzSmpz0LR68x1mFVlipsarjbJwL-w2v2pH_R8ST2fYDO0GNRnkcjx2BweiPzMuhtopE1hQuxsHEKyjHUvuAbFOvb7sJDkpDlH4le0ffxp6N23-5ZLvpNWjG6NV?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaGpnNEVLRWZISTB4VkFxSnVTYnZIM2JtT1U0RDlDaEk5blFyVENrVVV5eExNV3pBWW53Q3hlUkNTTGlVRkcrUUVyck1ad2U0K25YUTdIOWFKWE9rTFlzUGo5MjFBb2x0bGdPWXNvR3RIS083K1FwaUFGZHlnMVZheWEwOEs2ajRXNU9heVNwdU9jS1FJM1UrWERIUzRmUGhoUitmZVErOXdrSVdLRUZVOUtDRzJRNWY1aEJuOVZuYWxESFJsYnRoeS9LcFBpODJGTUdxQ0Y5WFczMEFVM3M0dkJKeUVoODB0ZDV6dHlhbmZQNVZJOFpjRTlWT2RncWNZOFBKMGpLZlU9">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaGpnNEVLRWZISTB4VkFxSnVTYnZIM2JtT1U0RDlDaEk5blFyVENrVVV5eExNV3pBWW53Q3hlUkNTTGlVRkcrUUVyck1ad2U0K25YUTdIOWFKWE9rTFlzUGo5MjFBb2x0bGdPWXNvR3RIS083K1FwaUFGZHlnMVZheWEwOEs2ajRXNU9heVNwdU9jS1FJM1UrWERIUzRmUGhoUitmZVErOXdrSVdLRUZVOUtDRzJRNWY1aEJuOVZuYWxESFJsYnRoeS9LcFBpODJGTUdxQ0Y5WFczMEFVM3M0dkJKeUVoODB0ZDV6dHlhbmZQNVZJOFpjRTlWT2RncWNZOFBKMGpLZlU9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaEJsSXdSY3I5MkMxMElWVkIwVFp1UjF1MFM0MHdCc2RaZkJXcjY2eUxlWDQ1RE84YnVSdzFGbkhfc0xpb09zZThtdkV6Y0k5cnN6SkU1LVR5SnBGQzZ1YWJ0OW1jSlR0Ry1odC1XSTJuS3JUYWZyTDFvclpoamF1clVrNU51dGlhRmFTdjB2cjdDQ2pTZVRzZXIzYmZQV0ZRaVp2QUw1cWRGcmZMUEFtVE1aUHpyRjc1b0F4M1ROX2owUENhcjduOWM5aXA2N0NEdW5JSnJ3clpRVm1XSGtiQXBIT3hIM2JQdnJya0ZUMlpYZHZRaU5qN3E1Y0pSUkV6NHVUbVV4R2wxSFdpZU01bVZ6X3VlP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MTVfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhBlIwRcr92C10IVVB0TZuR1u0S40wBsdZfBWr66yLeX45DO8buRw1FnH_sLioOse8mvEzcI9rszJE5-TyJpFC6uabt9mcJTtG-ht-WI2nKrTafrL1orZhjaurUk5NutiaFaSv0vr7CCjSeTser3bfPWFQiZvAL5qdFrfLPAmTMZPzrF75oAx3TN_j0PCar7n9c9ip67CDunIJrwrZQVmWHkbApHOxH3bPvrrkFT2ZXdvQiNj7q5cJRREz4uTmUxGl1HWieM5mVz_ue?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35170478854803,7.892457062664883,0 98.35122153006904,7.892810962486876,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="03523AE0A1427031CE58">
+		<name>walkway16_footpath_facultyhousing</name>
+		<LookAt>
+			<longitude>98.35070264950993</longitude>
+			<latitude>7.892507980123114</latitude>
+			<altitude>38.14422156138639</altitude>
+			<heading>23.50096522387473</heading>
+			<tilt>6.687622129972406</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>217.3313891902945</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaG9nU3U2THc5aU1laDN3N3F4MGVXK1VRM21XclhTY21PeXZUNzFQQUFKNzk5c204MTZYYnpWdjRoaXR4YXczRmxDTDBpYXV1cHRWWXlwTXdvMlNBT0pGTCtIdHpVZ3RCQk81Q3BqRE8xdldjVHZUT2NZVGVNbXBLdnRTK2hxUk8yZy92QitGVWVNN0VLc2RraTUvU3kvK2RrT2o0OUJYSE4weHdiOTYvV3RyVXUrd2JudUFBWktTYjJkS0dqdDMySlpOazYwTmFNM1pucXVRQ3A0dExIUEJqRXBBMWFDT3pPWXhvMkxBSFM0VW4rZVROSW9IQVdqUmRQUm0rQVdzNzg9">
+				<ex:extension>base64;Ip4FCpsFCosCEogCQUJrSkFaaG9nU3U2THc5aU1laDN3N3F4MGVXK1VRM21XclhTY21PeXZUNzFQQUFKNzk5c204MTZYYnpWdjRoaXR4YXczRmxDTDBpYXV1cHRWWXlwTXdvMlNBT0pGTCtIdHpVZ3RCQk81Q3BqRE8xdldjVHZUT2NZVGVNbXBLdnRTK2hxUk8yZy92QitGVWVNN0VLc2RraTUvU3kvK2RrT2o0OUJYSE4weHdiOTYvV3RyVXUrd2JudUFBWktTYjJkS0dqdDMySlpOazYwTmFNM1pucXVRQ3A0dExIUEJqRXBBMWFDT3pPWXhvMkxBSFM0VW4rZVROSW9IQVdqUmRQUm0rQVdzNzg9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaHN6TGdKbU9oSllPYmk1c3g3UUE3am45MUhmaG9fUGtZaUFsZzFXV0IzNHF3Rnowci1CM3dCenRnV1g5VkxGWjd2MkNPVWIxOURSOWVUWGZ4eVY3NXJObk01SENFaEJEelhhVDhFY3hlN2hHT3hrTWZCVURhV3k4c0xOSUhXN2l2MEFEOGtZZzBEOWRxVWw4aVJ1dl9reHhkU2xLUElKaVVhb3VwVzRJNW4zZHA3TENheklYaHFYSWx5TW5oV1Z0S0wyVm91RjR6cFl6b1J1TU9ZelJYT3NnZzgxN0xHTUVHRC1pVjJjU0pLcGZhbG1MNS1tZEVQX082alU2Vm5oNUNkWExvSS02S054VjRYP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GiF3YWxrd2F5MTZfZm9vdHBhdGhfZmFjdWx0eWhvdXNpbmcoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhszLgJmOhJYObi5sx7QA7jn91Hfho_PkYiAlg1WWB34qwFz0r-B3wBztgWX9VLFZ7v2COUb19DR9eTXfxyV75rNnM5HCEhBDzXaT8Ecxe7hGOxkMfBUDaWy8sLNIHW7iv0AD8kYg0D9dqUl8iRuv_kxxdSlKPIJiUaoupW4I5n3dp7LCazIXhqXIlyMnhWVtKL2VouF4zpYzoRuMOYzRXOsgg817LGMEGD-iV2cSJKpfalmL5-mdEP_O6jU6Vnh5CdXLoI-6KNxV4X?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35059356920709,7.892175446044114,0 98.35064996360261,7.892414804579975,0 98.35065072897581,7.892642247872745,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="05085004704270346B38">
+		<name>walkway17_maingate1</name>
+		<LookAt>
+			<longitude>98.35160769724436</longitude>
+			<latitude>7.895834548835783</latitude>
+			<altitude>31.2074673704819</altitude>
+			<heading>25.11253980486881</heading>
+			<tilt>13.70822125387635</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>154.2217876327595</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaWg0a2NkTWx1Skl5eGViVlhWemswalplRDVFbEFqQ2tWQWcveU14a2xwKys2dzNkYjdVYzNvc0VOQUtWMFdWa1dZNytveHlhL28zS2dVa0I1OUNBSjZKTnJrTGdTK0swUXNmVVJVbVFsUndZTzNxR3hVdk1pL0M1bjAyMzVoT2taSXExV2NZYnYyQVBURnQ4Mkoydkl2SGJudzVyOW8yV1BvdUhWYjRIaEpVbkJRT3RtbnQ3MzFIRE5DK1FNTlFDTWJ4dmMwRWZMMGJjOWRmYjhpMnFpNkdhTHpKSDBNL1oxNmJRTGJqNVBNSllxNlBXS1grQ2FLVmVmdk1NbDVKZTA9_0">
+				<ex:extension>base64;IpIFCo8FCosCEogCQUJrSkFaaWg0a2NkTWx1Skl5eGViVlhWemswalplRDVFbEFqQ2tWQWcveU14a2xwKys2dzNkYjdVYzNvc0VOQUtWMFdWa1dZNytveHlhL28zS2dVa0I1OUNBSjZKTnJrTGdTK0swUXNmVVJVbVFsUndZTzNxR3hVdk1pL0M1bjAyMzVoT2taSXExV2NZYnYyQVBURnQ4Mkoydkl2SGJudzVyOW8yV1BvdUhWYjRIaEpVbkJRT3RtbnQ3MzFIRE5DK1FNTlFDTWJ4dmMwRWZMMGJjOWRmYjhpMnFpNkdhTHpKSDBNL1oxNmJRTGJqNVBNSllxNlBXS1grQ2FLVmVmdk1NbDVKZTA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaFJkOTJTeFRkUTRWYTl1SUVfWjY0azJWNDdmMUNjdmthMXBZZWlLZGtpaFhPcy1BR0pUaVBfVnhyeFlScUhRS3MxYmhodU9XdGw4RzViVFNibndUQ0FHM0pwMWlBSkVuMVJDNDMwSVJsY2RuVkRHWUp2Y1QzM1YzNWlmcFA0eFVXM194bUtzYW1wcmpRRGRpcTlDRjZPM1lubDJTa0tFeHl5ajl2NENSWmFwNXBPcDVuejJEdGJlSlM2ckkxWTV1RDJqMjJUdklVeHJxbk92T2pOZmNiOW9fM1hWVmpVS3gteXd3Y0E5LS1rakl3R2hlNnFCNmxTRHk4M3B6TlRydzZVaUFqalAtcnExTHRtP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhV3YWxrd2F5MTdfbWFpbmdhdGUxXzEoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhRd92SxTdQ4Va9uIE_Z64k2V47f1Ccvka1pYeiKdkihXOs-AGJTiP_VxrxYRqHQKs1bhhuOWtl8G5bTSbnwTCAG3Jp1iAJEn1RC430IRlcdnVDGYJvcT33V35ifpP4xUW3_xmKsamprjQDdiq9CF6O3Ynl2SkKExyyj9v4CRZap5pOp5nz2DtbeJS6rI1Y5uD2j22TvIUxrqnOvOjNfcb9o_3XVVjUKx-ywwcA9--kjIwGhe6qB6lSDy83pzNTrw6UiAjjP-rq1Ltm?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaWg2b3JRemV0SGdHRUlWSngwVVJYSSs2dXF0aGhIMXBNUHBuT0ZZdFFueEhUaldGS3RUUG9hS1c0MWl5SitYTUV0WHhXU0xTM3duS29XNlRsRk1EeUJHOFFKUGw1KzhablpNUnlRNE1sdkpnVTluSGxNK1RrdGNmUHJad1lkSWRBM2lSVi9Qbk9UV1ZkNVBBVlFub2JTUVVoWUQ2cDZvRDU5Qmk3dDhiZ0taUDJVNk5SUXVFbktRYXRvdVhEclBNMXAyc2tVcmZLUDhSZTgydE5iVGUybVp3TDUxQmZrbWIrQW8vS0hrUjBwelp2c0tkVFYxMkFkTHJhTVorZ2xTdkk9">
+				<ex:extension>base64;IpIFCo8FCosCEogCQUJrSkFaaWg2b3JRemV0SGdHRUlWSngwVVJYSSs2dXF0aGhIMXBNUHBuT0ZZdFFueEhUaldGS3RUUG9hS1c0MWl5SitYTUV0WHhXU0xTM3duS29XNlRsRk1EeUJHOFFKUGw1KzhablpNUnlRNE1sdkpnVTluSGxNK1RrdGNmUHJad1lkSWRBM2lSVi9Qbk9UV1ZkNVBBVlFub2JTUVVoWUQ2cDZvRDU5Qmk3dDhiZ0taUDJVNk5SUXVFbktRYXRvdVhEclBNMXAyc2tVcmZLUDhSZTgydE5iVGUybVp3TDUxQmZrbWIrQW8vS0hrUjBwelp2c0tkVFYxMkFkTHJhTVorZ2xTdkk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaakNQeW1uYlFUMjhNZlZ4enFkTUZIbVRLVm9Ld2dFVk1haE9qckZhNi1ORG9vNXhTZHJWYzRPOERNRlloWGJMelM3clVONjVOY1loUi1pOFh1SVVMX1hyZ0pfVl9PbDRHTGlhbjF1LXh5b1FJVVlwRHluYnV2RHR3ekd6dTVYQ3RYaC0yUkQzOGVkeXRWczBHNUozUFozQlc0bkdzY190bERuRC1felhuN0tyUTlpQlNfaExpQVlBcFNZVVhQTWtqLVRxQ2ZkYlRTZVVoR3ktQ2pPUk1nUjlPWk1nLVFFOE9KVk1HU19zOS1KWHZ5eV80UG43WHZzSzlROVUtb19GWFpfdVhiR1RtVU9nY2JXP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhV3YWxrd2F5MTdfbWFpbmdhdGUxXzIoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjCPymnbQT28MfVxzqdMFHmTKVoKwgEVMahOjrFa6-NDoo5xSdrVc4O8DMFYhXbLzS7rUN65NcYhR-i8XuIUL_XrgJ_V_Ol4GLian1u-xyoQIUYpDynbuvDtwzGzu5XCtXh-2RD38edytVs0G5J3PZ3BW4nGsc_tlDnD-_zXn7KrQ9iBS_hLiAYApSYUXPMkj-TqCfdbTSeUhGy-CjORMgR9OZMg-QE8OJVMGS_s9-JXvyy_4Pn7XvsK9Q9U-o_FXZ_uXbGTmUOgcbW?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35145505202297,7.894580460841736,0 98.35167571251242,7.894959845086744,0 98.35176800424239,7.895180351674851,0 98.35177585245111,7.895357208364636,0 98.35170603347376,7.895554724852952,0 98.35140545395932,7.895995478922284,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="061CF6DE81427035ABDE">
+		<name>walkway18_footpath</name>
+		<LookAt>
+			<longitude>98.35219645269531</longitude>
+			<latitude>7.894836277725377</latitude>
+			<altitude>33.92227650127189</altitude>
+			<heading>17.95067076704748</heading>
+			<tilt>1.148580203150878</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>160.3580802408578</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaWt3NjF1VzNiUEZUZzRGRlczQlAxbzIrdW9XMDZXbnVkU2VXNUpmV1BqWllYUnoxcWdPVkU1RU9ucGtCaGtyTGgyRlYraVdBRjREY3BsNm9od0NKSXg2R0lEUUNpMFZodjBWTTg3OEQydjZPTDNWSnNmTTJJa3VKTFFRKzY5V3B4L3Z0dkVTRTFtRmQ4Wk55S3E5dVVBbzZRVFBOWXRSSlNKMDlNeDZacFZTNEtXUS9JZTFEZ0g4RDNOYnV1V1hIZDVnQTNBSjMwWHNmampVZGFnTkc0aEE0dkdVQU4yeHZ0b3ltMkhsQ2lQZGk4Q0htSFFFc1FSeE11bHUwZEtwZDg9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaWt3NjF1VzNiUEZUZzRGRlczQlAxbzIrdW9XMDZXbnVkU2VXNUpmV1BqWllYUnoxcWdPVkU1RU9ucGtCaGtyTGgyRlYraVdBRjREY3BsNm9od0NKSXg2R0lEUUNpMFZodjBWTTg3OEQydjZPTDNWSnNmTTJJa3VKTFFRKzY5V3B4L3Z0dkVTRTFtRmQ4Wk55S3E5dVVBbzZRVFBOWXRSSlNKMDlNeDZacFZTNEtXUS9JZTFEZ0g4RDNOYnV1V1hIZDVnQTNBSjMwWHNmampVZGFnTkc0aEE0dkdVQU4yeHZ0b3ltMkhsQ2lQZGk4Q0htSFFFc1FSeE11bHUwZEtwZDg9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaXY4b0gyQmt3UUZRNEJlVXpoMDdqZE00WDJLVno4QjkwTW5HMUFmSWk3QTdoeWJTU1JTU2xsa3BBYnF3MkQtVmRadUpsVUhwWEUzTFhXMHJvZFZWTkZ0dS1rZnBhOENHRVl6SnFGalpsOTB3c3JVT3MwY2F6SE1jTUgxMXBYZmc1al9tcVc3WHhjWEE1bzhYaDcxbnBlT1FpbkJGX2prdmlwQzVkS2ZjdGVqWW43c0RqSzBVZktmWXo0Nk5pX2kyc05rMHFrRHY1ZmctS2ozaFF3WGRyQkxGejctMTVFNS1jU0xnYmRfNzFRbkl6SXR6RzRpbEtjWEZWaGtvYWdsaVdnNmVKbVZtaFJRSXFWP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MThfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiv8oH2BkwQFQ4BeUzh07jdM4X2KVz8B90MnG1AfIi7A7hybSSRSSllkpAbqw2D-VdZuJlUHpXE3LXW0rodVVNFtu-kfpa8CGEYzJqFjZl90wsrUOs0cazHMcMH11pXfg5j_mqW7XxcXA5o8Xh71npeOQinBF_jkvipC5dKfctejYn7sDjK0UfKfYz46Ni_i2sNk0qkDv5fg-Kj3hQwXdrBLFz7-15E5-cSLgbd_71QnIzItzG4ilKcXFVhkoagliWg6eJmVmhRQIqV?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaandRaFNCdVByRjFFQmRsUW5hYkVRTFptWnZNd2VEQk9kb21rV01vV2dMZmovTU1IOTdBMzJsam4xeWcvdVhjZWR4MVNKWGUvMDhSQlUzN0JFcy9yWjlFMmpZYzVMa0FONUg5RnN5T3dUdmRuY2ZQTFRCRStMR0tpV1BzT1AyMDlycUYyWW94bllzQVdwazZUWFJrNGpiVU5xb2FURUhVcDBsaEV3WkZ2aHhsdVFQRUF0UmdBZHhMUjlTWEtmMjdYUU51SmNnb2p2dnNLTFNIUmlPU0puQUV2SUhTN2w5WFJXSVJOSmNTSHlacys1dFljdm9LNGM3Y241SDJNQkxYQ2M9">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaandRaFNCdVByRjFFQmRsUW5hYkVRTFptWnZNd2VEQk9kb21rV01vV2dMZmovTU1IOTdBMzJsam4xeWcvdVhjZWR4MVNKWGUvMDhSQlUzN0JFcy9yWjlFMmpZYzVMa0FONUg5RnN5T3dUdmRuY2ZQTFRCRStMR0tpV1BzT1AyMDlycUYyWW94bllzQVdwazZUWFJrNGpiVU5xb2FURUhVcDBsaEV3WkZ2aHhsdVFQRUF0UmdBZHhMUjlTWEtmMjdYUU51SmNnb2p2dnNLTFNIUmlPU0puQUV2SUhTN2w5WFJXSVJOSmNTSHlacys1dFljdm9LNGM3Y241SDJNQkxYQ2M9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaamlVRmY3U3djNVdTRGlhQ3NkUVRkU2xQNkN4WDRtdGZIeHk2azFjTFdkUmRnQ3VYQjdYY2plR0xkd1lzdUp6bENUTWxkWTFPWnRLU185dno4TENyQjNYbU5NVDBCeFBBYktpV3NWYWZRUl8zaW9NcG9GUnFzRy03b0pNUEV5dHV4Q2JOUFRSLXZBSUNlVHJ0RDhaRVMwY3pKUUxzeE45ZkFIQjhlbFMxcFdyaC1ZblpPZmFKMGVZb1BHczYtRU5HNmRsSF96cEFwbUc4am9UVEtNaWc5UlVaZUl3V1FZSGNseW9iaWwxZTE1VldWVmVPd3dINHdKM1cxU3dBdHNkbW5FWS1RQ09KRXRqdm8yP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MThfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjiUFf7Swc5WSDiaCsdQTdSlP6CxX4mtfHxy6k1cLWdRdgCuXB7XcjeGLdwYsuJzlCTMldY1OZtKS_9vz8LCrB3XmNMT0BxPAbKiWsVafQR_3ioMpoFRqsG-7oJMPEytuxCbNPTR-vAICeTrtD8ZES0czJQLsxN9fAHB8elS1pWrh-YnZOfaJ0eYoPGs6-ENG6dlH_zpApmG8joTTKMig9RUZeIwWQYHclyobil1e15VWVVeOwwH4wJ3W1SwAtsdmnEY-QCOJEtjvo2?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35328909526874,7.895233971589602,0 98.35318071300065,7.895254977352874,0 98.3526809675173,7.895262353866085,0 98.35219174037678,7.895257740220137,0 98.35204328546325,7.895192213410646,0 98.3519809065162,7.895141621328336,0 98.35190950315734,7.895072178578489,0 98.35186065230273,7.895007472785843,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="02D3F05D2E42703638E7">
+		<name>walkway19_footpath</name>
+		<LookAt>
+			<longitude>98.35165036909574</longitude>
+			<latitude>7.894628994925534</latitude>
+			<altitude>34.00984607633363</altitude>
+			<heading>17.95060087488677</heading>
+			<tilt>1.14857262051183</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>118.2966592795128</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ2MrelViZVNkcG1YUmVnd1Rmd1lwcE93ZWRtcDFRNUFYVjdoUzNhcm9UT3ZEV3NlanBKcDN6OGl4YUxPa1NhS0JZOEVRRE1LbDhXa2F6SUZVQm9lWXdlcUl4ZnFzVUNzTnM5VXRPd0dwVHhkWkN1ZWI4Q3BkZ1RDVDI0RHkxR1gzRERhL0pPTlpVKytVejRjTzBrb0g3U0VnN2E3ZTF0dVNWQU05QkZ3RXdvZUYyZEZwejdWUWxJamNyQkM0eGxyTXBFVG9GWWc5ZTFRV092aFNmVFVxSGJCY1ZoOEJmOXJlbXFPQ0p2RFJ4TklKMm54TXFTNlcrZVFFcU0rUWRKVDg9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaZ2MrelViZVNkcG1YUmVnd1Rmd1lwcE93ZWRtcDFRNUFYVjdoUzNhcm9UT3ZEV3NlanBKcDN6OGl4YUxPa1NhS0JZOEVRRE1LbDhXa2F6SUZVQm9lWXdlcUl4ZnFzVUNzTnM5VXRPd0dwVHhkWkN1ZWI4Q3BkZ1RDVDI0RHkxR1gzRERhL0pPTlpVKytVejRjTzBrb0g3U0VnN2E3ZTF0dVNWQU05QkZ3RXdvZUYyZEZwejdWUWxJamNyQkM0eGxyTXBFVG9GWWc5ZTFRV092aFNmVFVxSGJCY1ZoOEJmOXJlbXFPQ0p2RFJ4TklKMm54TXFTNlcrZVFFcU0rUWRKVDg9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaDlCd0ZjZXF2Qk9jMWFBVzQwZUtYSV92WExqakhCSXdnaFFjU1lMU0lCYnJCQnNlWS1qaklycDVldzBkdXlwekFmU1N6WTZtdGJvRU5nRl9UWnR6b0xkOFBWQXQ0MkpUd0djNFV1cUptWWFNQnVwZzBPdDJ4dGNiUktMMXVXaTE3LXZ6TVVSNW8zLU14aW5kVHctWkdubEROWTBPYlR0TE9pQ2daMXRwQy1CQ1l6T1BtWU5nMzRXeTV0UElWSTlkSjFBS1QyVzVDWG5zNGFjVXcwN2Q2VXRRNUZLeVJlZld6c2xtM0NSX0hDc0EtLWxTMkcyaEh5elZ1X29zQkh1dzdkUmFuTWZITU9Fd09rP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MTlfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZh9BwFceqvBOc1aAW40eKXI_vXLjjHBIwghQcSYLSIBbrBBseY-jjIrp5ew0duypzAfSSzY6mtboENgF_TZtzoLd8PVAt42JTwGc4UuqJmYaMBupg0Ot2xtcbRKL1uWi17-vzMUR5o3-MxindTw-ZGnlDNY0ObTtLOiCgZ1tpC-BCYzOPmYNg34Wy5tPIVI9dJ1AKT2W5CXns4acUw07d6UtQ5FKyRefWzslm3CR_HCsA--lS2G2hHyzVu_osBHuw7dRanMfHMOEwOk?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaXRUMTdib2V4a0VOR3lHa0FXSW5ueVFYMEQySDY4SEJCMDhWVHdvcG5UVlQyWUhBWVJDWHZsT1l0emF5bmdCRzNDTHhLbnN2UndiRGFDV0w4MFFPNC9FNFZvSGlLdjVET0hxSGp0cUtIaitCeWRxZHBNOGc4S0ErTjVsUEp6cHZzeGJJaHIrczBkWFFOcGVnWjV3ZmZBaHVxUmthYlI0UFYzZmcrTmtLeVZBZnphelNzOXFNSHBvWitud2lzdjR0R2Y4Z0RJWnVNRFdQanFkQkR2NjBCZS9sWVpqRlJQc2NlQWJyVXFzdGgyU091OXFDbHlvOWZlZU03QkQ0cEwwZms9">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaXRUMTdib2V4a0VOR3lHa0FXSW5ueVFYMEQySDY4SEJCMDhWVHdvcG5UVlQyWUhBWVJDWHZsT1l0emF5bmdCRzNDTHhLbnN2UndiRGFDV0w4MFFPNC9FNFZvSGlLdjVET0hxSGp0cUtIaitCeWRxZHBNOGc4S0ErTjVsUEp6cHZzeGJJaHIrczBkWFFOcGVnWjV3ZmZBaHVxUmthYlI0UFYzZmcrTmtLeVZBZnphelNzOXFNSHBvWitud2lzdjR0R2Y4Z0RJWnVNRFdQanFkQkR2NjBCZS9sWVpqRlJQc2NlQWJyVXFzdGgyU091OXFDbHlvOWZlZU03QkQ0cEwwZms9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ2wxdFRPQWJqaEtqNXRwcFkzQjRiOG9IekJMMHBHZzdFMk9lU0RsS1RRUkFGVnZ3T2gtWDBrRzJKUE5MS2pLckFXMzVPV3p0cnZ4aXcxTzVScXVWQURycjl6QzBkd3ZPc21kNVhOY0hjSTFjekVmZERXVTg3UFVnMXN3Rm1lNmpvRDVEbGdENUQyWDZfRDV5OTNlT0Jyd0gtQ3QxMEZQX0NuNHJWYnFNSEVnMmVVY05uY0YxUzB1aDExdGdJQmJOQmpMQXd2UDhZMUZvRjNiVDh6WHkxMEgyZVZEbTc5a0ZSc09mWjl1SU0td2tZWmhrR2k2ZGdhUGFpdldUMEV0Q0tqZk5GUTN5ZktBN1FhP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MTlfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgl1tTOAbjhKj5tppY3B4b8oHzBL0pGg7E2OeSDlKTQRAFVvwOh-X0kG2JPNLKjKrAW35OWztrvxiw1O5RquVADrr9zC0dwvOsmd5XNcHcI1czEfdDWU87PUg1swFme6joD5DlgD5D2X6_D5y93eOBrwH-Ct10FP_Cn4rVbqMHEg2eUcNncF1S0uh11tgIBbNBjLAwvP8Y1FoF3bT8zXy10H2eVDm79kFRsOfZ9uIM-wkYZhkGi6dgaPaivWT0EtCKjfNFQ3yfKA7Qa?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35183057842096,7.89494976618647,0 98.35164205549913,7.894605960892973,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="06AF3C5D804270368C1B">
+		<name>walkway20_footpath</name>
+		<LookAt>
+			<longitude>98.35132834855199</longitude>
+			<latitude>7.894227828334102</latitude>
+			<altitude>35.48774243844571</altitude>
+			<heading>17.95055664748154</heading>
+			<tilt>1.148572353868918</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>116.8184731139445</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaamg3c3ovUlgwYTdNOFNHWm14ZmpJU2swUzkvZUliRzhsTlVKemlMMVNaRFFrY2dpSnU3bS9iSk5DM21BZXhSSGFhNWpxNEN4eHZhdS96VVN1QWxjelVBNGlzR3JzdVpueTVlNWVoazI4empBUklwbzgvUzV1TTBndVQwRlJuWENLeVNMdEltaWJMVDEyZnpHSDFTeFpwWk5GQThGb1dKcGZQNTYraURMendvM3FTdjdzWGpJc2o0MCtNMEJXcnc5Yk9jeU9qRUZvcDlnOGc5UlBjbzJzMUZnOWpOV3Q0V0h2SE16Y2lyL2ZNN2hXWjc0bTd0YTA4RzlxUlJhU0IwVzA9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaamg3c3ovUlgwYTdNOFNHWm14ZmpJU2swUzkvZUliRzhsTlVKemlMMVNaRFFrY2dpSnU3bS9iSk5DM21BZXhSSGFhNWpxNEN4eHZhdS96VVN1QWxjelVBNGlzR3JzdVpueTVlNWVoazI4empBUklwbzgvUzV1TTBndVQwRlJuWENLeVNMdEltaWJMVDEyZnpHSDFTeFpwWk5GQThGb1dKcGZQNTYraURMendvM3FTdjdzWGpJc2o0MCtNMEJXcnc5Yk9jeU9qRUZvcDlnOGc5UlBjbzJzMUZnOWpOV3Q0V0h2SE16Y2lyL2ZNN2hXWjc0bTd0YTA4RzlxUlJhU0IwVzA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaalBOZ3NwaU9NQ1VUUzB6bkp2U2k1dVhCVTRBY0hOMWxmeEctVlYtWVdObUg1NXAyTTRFVGhzN3paSE5tZmxlZ3hua2hXalhBWWx2RXhzZWl4c1RkZVYxVDlRZFdiZERqYVdSZ3FLOXZIelN0UnMwVnRGY2ttV0EwUmZJM2sxb0ZFRHhLaHVvM3lzMWdUOGlNZGp3Q3RabkR2WDJsQUNkOXhzUHUtNzBVS29QaTBZZmpGeEdTNVVhbk5jSnZxMWNTQTN1ZU0zczZNV05TWGFyaGFtRnR2SlNKTnNNM3htaGdwdC1hNGdtZENCSXN3Q0VNM2Y5WFJET0d1c0pZbDNtazVJY0ZhQmxCWlBZeUpMP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjBfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjPNgspiOMCUTS0znJvSi5uXBU4AcHN1lfxG-VV-YWNmH55p2M4EThs7zZHNmflegxnkhWjXAYlvExseixsTdeV1T9QdWbdDjaWRgqK9vHzStRs0VtFckmWA0RfI3k1oFEDxKhuo3ys1gT8iMdjwCtZnDvX2lACd9xsPu-70UKoPi0YfjFxGS5UanNcJvq1cSA3ueM3s6MWNSXarhamFtvJSJNsM3xmhgpt-a4gmdCBIswCEM3f9XRDOGusJYl3mk5IcFaBlBZPYyJL?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaXBFMW9FNTVCWGFsY1JDZ2tuZEVCVDhyMWpOcnJLc090UzZ5eTZaL3lsVzl0ckk0S2Fmc0xaYzdaQ2NOSFVFeWxqVHlMK01CcWUwMUErU0dDQ3o0UERJeVlFY1JHWGRwc0ZabzRLMUl2SjJVVDJ6V0FhcTUxSHE3WGtiaDF3WGtFb1JmSCt5Undzejd3ZVdnbGQ3WExRMFRuTUtzMTVTVzlZNiswTWNhcFJlTUlPVzM0eEVkR3dlMnNMVmxFMnBmZkJtMTVybkI0bmREZkU5bFhxSUpoZ1BONkpCZzNSSEk3TzNRZW8rVVNDYVRTbjVuaUs4SVFTQ2JaMDRvRWNhMUU9">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaXBFMW9FNTVCWGFsY1JDZ2tuZEVCVDhyMWpOcnJLc090UzZ5eTZaL3lsVzl0ckk0S2Fmc0xaYzdaQ2NOSFVFeWxqVHlMK01CcWUwMUErU0dDQ3o0UERJeVlFY1JHWGRwc0ZabzRLMUl2SjJVVDJ6V0FhcTUxSHE3WGtiaDF3WGtFb1JmSCt5Undzejd3ZVdnbGQ3WExRMFRuTUtzMTVTVzlZNiswTWNhcFJlTUlPVzM0eEVkR3dlMnNMVmxFMnBmZkJtMTVybkI0bmREZkU5bFhxSUpoZ1BONkpCZzNSSEk3TzNRZW8rVVNDYVRTbjVuaUs4SVFTQ2JaMDRvRWNhMUU9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaanRJcU9jd1BEOS1JdUphZWFneFNDN3FEdXU1bjkxOUU5UWVYcGtOaHZtMEgxcE0teFRwQWl3SnZEWDVIdjZHajhKTWh2OVBtcGprcE5fY1ZseTQzbTB3ZHYwd0NRRmNGYWZCMTVEUzZsR3czMTUybnpJTjFaam5aaGY2dUw4b0ZpenF6ZHBGV2JLUGt1UlB3R1ctaU1xZVZ6WHdZeURVRWMxUDJiUHdCUDRTYkVQUUZoQkNEV09VRy1rdzVISjdwbmJueWkxN3NUQUprb09vQ1AwSldSbDM3aGRUSjYxTUwtaVFLZUJCbHFVRkE0TkljMVRuSDBoR0FROUNUN2V5RHM1WlJoU3ppVzFfX0RIP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjBfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjtIqOcwPD9-IuJaeagxSC7qDuu5n919E9QeXpkNhvm0H1pM-xTpAiwJvDX5Hv6Gj8JMhv9PmpjkpN_cVly43m0wdv0wCQFcFafB15DS6lGw3152nzIN1ZjnZhf6uL8oFizqzdpFWbKPkuRPwGW-iMqeVzXwYyDUEc1P2bPwBP4SbEPQFhBCDWOUG-kw5HJ7pnbnyi17sTAJkoOoCP0JWRl37hdTJ61ML-iQKeBBlqUFA4NIc1TnH0hGAQ9CT7eyDs5ZRhSziW1__DH?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.3516237692466,7.89456741925157,0 98.35140087188316,7.894148431848793,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0884F7DD27427037848B">
+		<name>walkway21_footpath</name>
+		<LookAt>
+			<longitude>98.3514141038269</longitude>
+			<latitude>7.893601302327996</latitude>
+			<altitude>40.92369717049752</altitude>
+			<heading>17.9505725708407</heading>
+			<tilt>1.148581690098262</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>168.6135587024182</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaFMrWE4rRXJZWjJiL1hUQXE3QlB3OHZmZ0RFZXRKUVVYc01DL09uVWZZNzc4RStWaTBQSkxrdEJ3djFJcVZMRFZYRXZ3WUpSMGsxelYxaTQ0dUZSN3BZY3BmazVzTDdhQ3E1WXNaNVZIRTFhYzB2T2tBaTlYZnlZSysyTTIvVHArQjRPNGtZS3o3cHlrbXF0UWVUcm45cmNROUJuSENrRFZwb0RGQVdNR0pUcVZiODFFbjNiOGVNT3U2VnNsOG9FMHdzRkZKRFkrMkR4Z1Fwd2ZPZk1SRjVVUjVheDg2SEhaT3BWZ3NVTkFhRDZVVGNVWXNFOHQ4cGVDOW43RVU2cHc9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaFMrWE4rRXJZWjJiL1hUQXE3QlB3OHZmZ0RFZXRKUVVYc01DL09uVWZZNzc4RStWaTBQSkxrdEJ3djFJcVZMRFZYRXZ3WUpSMGsxelYxaTQ0dUZSN3BZY3BmazVzTDdhQ3E1WXNaNVZIRTFhYzB2T2tBaTlYZnlZSysyTTIvVHArQjRPNGtZS3o3cHlrbXF0UWVUcm45cmNROUJuSENrRFZwb0RGQVdNR0pUcVZiODFFbjNiOGVNT3U2VnNsOG9FMHdzRkZKRFkrMkR4Z1Fwd2ZPZk1SRjVVUjVheDg2SEhaT3BWZ3NVTkFhRDZVVGNVWXNFOHQ4cGVDOW43RVU2cHc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaVlzckI2cjhQbHdaMnpRX2JndXRxTWk3eVN4NVBFc2pyNmxMaUpac2UzS1NUWFpVNjNiek9jRkNaNmxycFJONS13dW9mOGpxNEVqTVlNVG5KM2x6QWtvTU9FbnQtNVZmUjAwR3MtTk1Kb3VqS2JWOGhfSlZTSG13dGw2RlF4TDFLMnY2RjJrdXVrM1BGY192ZzB1SVVnTHRacWpTcjdacFlTM1V6MnRQMV95ampIeF9WOFVLdnpYVlN2dHlHTGlFOU0wREdkV2diMzNvNVUxa2t0RnpCMlg3Wkx1MFU1ZExVb3dwMHFhN2I5ZWpNbXN6RkNvTi1WbmIwODV4T0lCZGtkOWVCNDY0eVVTcnlUP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjFfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiYsrB6r8PlwZ2zQ_bgutqMi7ySx5PEsjr6lLiJZse3KSTXZU63bzOcFCZ6lrpRN5-wuof8jq4EjMYMTnJ3lzAkoMOEnt-5VfR00Gs-NMJoujKbV8h_JVSHmwtl6FQxL1K2v6F2kuuk3PFc_vg0uIUgLtZqjSr7ZpYS3Uz2tP1_yjjHx_V8UKvzXVSvtyGLiE9M0DGdWgb33o5U1kktFzB2X7ZLu0U5dLUowp0qa7b9ejMmszFCoN-Vnb085xOIBdkd9eB464yUSryT?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaldxcjdNd01udno4YXJlNFlzU3UwOEVYOVlvK0lRSEl4elhaMEZqZURKQ0JlS0w1NkZqWWxPV2ZyV0gxdDVZMlNqN0JTUGk4RnV3dWRQeXR2Tk84RG5GS2l4bS9tRzFaaVlwcWRBUW84TS9SNGd1cUg2UlRtc3ZtYlh2SzhBdktJWGtJUW13UG82SVZhWEc4QTIwTjJTNWZEcDNXdzZHSmx2blovYzVwWlZDRE9RTXpQYkl1S2lEaE0vRm5ZeDQvOUxBb2Q5QzVLMVZaQWJWdnkzbnlKRWJXbXZCQzU3Wkl3MGQzUUExT3hOTDZ5NGVlaEdnMlBBUUNSMEZ4Y0UxY0E9">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaldxcjdNd01udno4YXJlNFlzU3UwOEVYOVlvK0lRSEl4elhaMEZqZURKQ0JlS0w1NkZqWWxPV2ZyV0gxdDVZMlNqN0JTUGk4RnV3dWRQeXR2Tk84RG5GS2l4bS9tRzFaaVlwcWRBUW84TS9SNGd1cUg2UlRtc3ZtYlh2SzhBdktJWGtJUW13UG82SVZhWEc4QTIwTjJTNWZEcDNXdzZHSmx2blovYzVwWlZDRE9RTXpQYkl1S2lEaE0vRm5ZeDQvOUxBb2Q5QzVLMVZaQWJWdnkzbnlKRWJXbXZCQzU3Wkl3MGQzUUExT3hOTDZ5NGVlaEdnMlBBUUNSMEZ4Y0UxY0E9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZzUxTHZVdVdFT1RZdE5HUGp6c2N6TTVKbmdFQjNLcmMxMGx0eFVxVVRnclhXZFFUcVdIenN2T3UtbUlOaExUbUppUjBCS1J1X3dHWXJ1Z2tUOXp0MVdHOEh0XzEtZWo5ZHdrZVNKam8zQTZDdnh3LVoySzB2bVpjVW55bGVIVWdTaHJXT3g3cWpUMlROYXlMY0Vka29PYUlsbVZaczFSQjZwYnNsVEJDcGtqaGZyWlU0bFZnYTJwbzNkVGJoU1pMSENlVGt6cTVQdFlRNHplZWF5cWxNOTRnRjlMSFl2TmRwblplMjJnRXZHLVVQQU5mQVBubFBXSDhNLU1mQUtia1VPZmdZRzA3cHVKbmQ1P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjFfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZg51LvUuWEOTYtNGPjzsczM5JngEB3Krc10ltxUqUTgrXWdQTqWHzsvOu-mINhLTmJiR0BKRu_wGYrugkT9zt1WG8Ht_1-ej9dwkeSJjo3A6Cvxw-Z2K0vmZcUnyleHUgShrWOx7qjT2TNayLcEdkoOaIlmVZs1RB6pbslTBCpkjhfrZU4lVga2po3dTbhSZLHCeTkzq5PtYQ4zeeayqlM94gF9LHYvNdpnZe22gEvG-UPANfAPnlPWH8M-MfAKbkUOfgYG07puJnd5?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35138077439005,7.894091208613665,0 98.35139713442898,7.893758396128737,0 98.35149850085223,7.893549866552675,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0D7D3E91B0427037CDDB">
+		<name>walkway22_footpath</name>
+		<LookAt>
+			<longitude>98.3514141038269</longitude>
+			<latitude>7.893601302327996</latitude>
+			<altitude>40.92369717049752</altitude>
+			<heading>17.9505725708407</heading>
+			<tilt>1.148581690098262</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>168.6135587024182</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaakREQytNK3cyUStWRVFkVWRENGVHRzVWeEFpR2g4M0JMdEw1djczRnBKOWRnclZGbEM4cjR0Q1pqdlRoeGlWZ3p2c05ndFFoeGpTc1lraGg3MjV2ZnVFZlc4a0d6WkU5NDh4M3Y2Y1EyNksvNStmODE2K2JYcnNZa01IY3l3ODBla1U1Z1RCeEk2dFJRblY2cStRU215NUJpcG1XcU5DeFowTVcwdExYak8rNSt0eHFzdTVUbkdOdXRJa0Nvd3E3VzZFRGZXdGdValB4YS9Ub3FSL3U1WTdmNlhRN2d0UHNjNlRaQzBnQnhFZHc4WGlDS2NyVmV0eGo2eWJDZDNzdWM9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaakREQytNK3cyUStWRVFkVWRENGVHRzVWeEFpR2g4M0JMdEw1djczRnBKOWRnclZGbEM4cjR0Q1pqdlRoeGlWZ3p2c05ndFFoeGpTc1lraGg3MjV2ZnVFZlc4a0d6WkU5NDh4M3Y2Y1EyNksvNStmODE2K2JYcnNZa01IY3l3ODBla1U1Z1RCeEk2dFJRblY2cStRU215NUJpcG1XcU5DeFowTVcwdExYak8rNSt0eHFzdTVUbkdOdXRJa0Nvd3E3VzZFRGZXdGdValB4YS9Ub3FSL3U1WTdmNlhRN2d0UHNjNlRaQzBnQnhFZHc4WGlDS2NyVmV0eGo2eWJDZDNzdWM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaC1TcVhrSTAtcGVhQ0Nncy1NY3NobzZYZjFST3R0ZW8tRWhPVThyNGJGbFZ6dWphSEFrSDJGWEpQZTVsalVPUFlKVjI0dVR0T05Ob29WRDFYbWt5T3dScThWWXhvVnJrZmhydkk3UzlIT1V3dFl4aThEUExtaTBtZ3AydEd2VHB1SWN2dW9KWHJDUWp6OWQzTHRzUThucVJxT3pQRU9LX0pxdU1iZEplQ1BNbkM3VXFVcFFfV0NidXZpRG1pdERtcEJELWJNTzJ4aVl2aDRkRC1TSzU4MjJjTWNfeWo1NTFndUlzYjVTQVZxazJSd0llR0IxR1FqaDBaUWZBM0V3NmFHWTZxVHJWcThRdmVHP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjJfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZh-SqXkI0-peaCCgs-Mcsho6Xf1ROtteo-EhOU8r4bFlVzujaHAkH2FXJPe5ljUOPYJV24uTtONNooVD1XmkyOwRq8VYxoVrkfhrvI7S9HOUwtYxi8DPLmi0mgp2tGvTpuIcvuoJXrCQjz9d3LtsQ8nqRqOzPEOK_JquMbdJeCPMnC7UqUpQ_WCbuviDmitDmpBD-bMO2xiYvh4dD-SK5822cMc_yj551guIsb5SAVqk2RwIeGB1GQjh0ZQfA3Ew6aGY6qTrVq8QveG?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaWZDZ1ZJRTdSaTZvNUlXMmVYQTk0SXpwRWFJUHFGSFJrbEIxeTRVL3g2dXVOcHU4WG1TdTVCT2xXK29iWVlmVmJ4OHJxeU9rU0lZRXdXcXliNlRESG5yV3FxSkhucThqOXNiRDdPWGxXQ2dtWmJ6a0IvcHVPZXdBTzBwRGsvRm9sR1hNalloMzlWemZQM1JRTFRmVDB6MC9ENTNqTTloa0lITmVBZnA5ZFU2WjlDM0VVV29XcHFDd1d1UEFZVzNYZGNCZGVlc3cvRGoyZml5YXB6U1hYcHJVa1JPRzZ6dnM2enl4YndwT3Z0R3A0MDZJMDUwTkVpZHViemxwY09Ucm89">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaWZDZ1ZJRTdSaTZvNUlXMmVYQTk0SXpwRWFJUHFGSFJrbEIxeTRVL3g2dXVOcHU4WG1TdTVCT2xXK29iWVlmVmJ4OHJxeU9rU0lZRXdXcXliNlRESG5yV3FxSkhucThqOXNiRDdPWGxXQ2dtWmJ6a0IvcHVPZXdBTzBwRGsvRm9sR1hNalloMzlWemZQM1JRTFRmVDB6MC9ENTNqTTloa0lITmVBZnA5ZFU2WjlDM0VVV29XcHFDd1d1UEFZVzNYZGNCZGVlc3cvRGoyZml5YXB6U1hYcHJVa1JPRzZ6dnM2enl4YndwT3Z0R3A0MDZJMDUwTkVpZHViemxwY09Ucm89EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ2JyRHlGQ0xFeHNrM2ZFc0xEX1p4MUZFTlZkNDdrZDBFLWRqLXBLVjJJd1F0bzRhaXhKZkJxcnVEQ3NJc0laQ3JzZ2s2VWxwMzY2Yk5PbE9PV25oZGkyVURWT1BTbmtNRUFIdEJOaGxXY1MzSTRNdlFrYWtMZTh3Z1l6d256VkZETzB6WnlIbmQ1blZlQ01vaUh5NU1vZkFMdzdJSzNPLXRyTzNqN29TNlF2QkRhRWNZN0hFOE5EWjl5MGdsQ0dkeWw4Zll6bWtUTFpyTGJkSVFWNU5tQk40RGxzSzV3TTVGRHBhSFI2OGZjVjhlUDVsYjBtSDBQVF9kdFhhNy04elIwQ3NtYVlmQ0VqS2h4P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjJfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgbrDyFCLExsk3fEsLD_Zx1FENVd47kd0E-dj-pKV2IwQto4aixJfBqruDCsIsIZCrsgk6Ulp366bNOlOOWnhdi2UDVOPSnkMEAHtBNhlWcS3I4MvQkakLe8wgYzwnzVFDO0zZyHnd5nVeCMoiHy5MofALw7IK3O-trO3j7oS6QvBDaEcY7HE8NDZ9y0glCGdyl8fYzmkTLZrLbdIQV5NmBN4DlsK5wM5FDpaHR68fcV8eP5lb0mH0PT_dtXa7-8zR0CsmaYfCEjKhx?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35153152382027,7.893501915279217,0 98.35163274130379,7.893343148517355,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="05548E6821427038276C">
+		<name>walkway22_footpath</name>
+		<LookAt>
+			<longitude>98.35149780927648</longitude>
+			<latitude>7.893262350500788</latitude>
+			<altitude>38.0369374547321</altitude>
+			<heading>17.95058406728823</heading>
+			<tilt>1.148582210509399</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>171.5008849650622</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaanNCZVJqeHR4djJrK3ZaSGRjdWtZUDdtc1JtMHBJZ0FueGtqR0pPYUZNMUgycjlHb0ZjUHZacUgvdlVmSDRBc3J5ZlJKcWdlS1NmVWxHWjYxNktKZDNBVmR4OUE2eWpvTTNxMjdRZXJqRXYvbUtveHlObHQ2RWZDcjhubGk5WVFMTlBKcjA0ZndxdDQ5L203K2ZpckxaSk9hZGJmZGl1T2FxY0lINTNRR2QvOTNoRGNEc0Z2aWNUVElGbFp3RXArQkp3ZzZYbTVwNGw4ZTFYcmtCOW02NHNRSjNGUXZHUzE2TDBpRDdtRVd3OHFxR0dPS01wNHVlOHJVVnUvbldmWHM9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaanNCZVJqeHR4djJrK3ZaSGRjdWtZUDdtc1JtMHBJZ0FueGtqR0pPYUZNMUgycjlHb0ZjUHZacUgvdlVmSDRBc3J5ZlJKcWdlS1NmVWxHWjYxNktKZDNBVmR4OUE2eWpvTTNxMjdRZXJqRXYvbUtveHlObHQ2RWZDcjhubGk5WVFMTlBKcjA0ZndxdDQ5L203K2ZpckxaSk9hZGJmZGl1T2FxY0lINTNRR2QvOTNoRGNEc0Z2aWNUVElGbFp3RXArQkp3ZzZYbTVwNGw4ZTFYcmtCOW02NHNRSjNGUXZHUzE2TDBpRDdtRVd3OHFxR0dPS01wNHVlOHJVVnUvbldmWHM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaTFSWnNneFBfNTdVSDh0ZHNLd2JJc0tSS1FMRVRZRFo3R0x2NmpwR0FBU1d5amVsMmlsdDZkR0xXcmhZY1NWcVFsb2ZQZHY1N25MV25CMlBtQWVmd2Q1ZkNlaXpBUjRPdGM2V0FFSmtuNkJta05ZMEJkM1I3NHUzRzVTVlRZdWxHdlpCMTZtOVVubDk3c014VFRtRTl5aEdKeHhpY2lsdkxCOHZMaVZpTGFCcWZGQ3FpM3NlMnMyaUZoeVZnTUhYNWE4U3BuYlp6dDBvMEZPTjlpbE0yRUZWd2xJNENnM25oLUd5OC0yb1ZZSnVmdFh0SHdscEMwM2tPM052ZkJ3UE1jZUVJM2k4VDF4cUk4P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjJfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZi1RZsgxP_57UH8tdsKwbIsKRKQLETYDZ7GLv6jpGAASWyjel2ilt6dGLWrhYcSVqQlofPdv57nLWnB2PmAefwd5fCeizAR4Otc6WAEJkn6BmkNY0Bd3R74u3G5SVTYulGvZB16m9Unl97sMxTTmE9yhGJxxicilvLB8vLiViLaBqfFCqi3se2s2iFhyVgMHX5a8SpnbZzt0o0FON9ilM2EFVwlI4Cg3nh-Gy8-2oVYJuftXtHwlpC03kO3NvfBwPMceEI3i8T1xqI8?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaHZiY1FRbWpaazJSWU5memJ1TjcvaC9wb2VSQ3Z3ZE1VbUpQQkpqOVJQZW5ScldFb0RreFczeXBzWXoxWW5wTkVSRC9aRzhFM0hoeDF2YkdxQjcyVHBCQ1JTWnRsaStpL3E2NTUzWDdSUTRsMzIxN2Erdmt5bDdSb3RmWDRNZVl3V2dRYk9zQWlqNS9rSElRMnF3Y1dteDNzRG82bDFHOWdzYjU2Mm4vcythaUk3RmcrQWtyMDBLU0plZjJUMnN2QXU4bzFPd081S1ljRkFhM0k2enViSzZESFlvTUdnOFVwWVdrbDdTSW5tbnl4SFcyRlVrUk8zUENOalBGS28vVU09">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaHZiY1FRbWpaazJSWU5memJ1TjcvaC9wb2VSQ3Z3ZE1VbUpQQkpqOVJQZW5ScldFb0RreFczeXBzWXoxWW5wTkVSRC9aRzhFM0hoeDF2YkdxQjcyVHBCQ1JTWnRsaStpL3E2NTUzWDdSUTRsMzIxN2Erdmt5bDdSb3RmWDRNZVl3V2dRYk9zQWlqNS9rSElRMnF3Y1dteDNzRG82bDFHOWdzYjU2Mm4vcythaUk3RmcrQWtyMDBLU0plZjJUMnN2QXU4bzFPd081S1ljRkFhM0k2enViSzZESFlvTUdnOFVwWVdrbDdTSW5tbnl4SFcyRlVrUk8zUENOalBGS28vVU09EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ2tkLU11ZEJmVVRRWkt1ZWYwdG5qNWhHYjFmaURLQXJLbzhlT3R1LVpjREYxRVQyS3V6VkRrWmdhX0w3WWlFNUVvTm04WkpiOU1pQjl2WkdqNGt6aHRMYlRnS2swOHRLRzFhR3E3YS1SVnQ2QUs1Y0I2bVp3LUZvRDRUaEhsYkFFT2xhaDBkMko4aklQQjZfeUs5aVgxbW9yTUtTS25LOTMzMDFOMkE2S2VmMGRraWJkUkdyWjgxSUNKTVpzQUVtRGtwUzNSaGxwSHNaeWE3YXpmemNJREpoTXd4UnlHYVhDVUNBVGJYOVVsT3pEeGpVQ0puOVpVM2d2Tkd5SXhpRWp3ZnNSMFIteFlHZTVLP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjNfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgkd-MudBfUTQZKuef0tnj5hGb1fiDKArKo8eOtu-ZcDF1ET2KuzVDkZga_L7YiE5EoNm8ZJb9MiB9vZGj4kzhtLbTgKk08tKG1aGq7a-RVt6AK5cB6mZw-FoD4ThHlbAEOlah0d2J8jIPB6_yK9iX1morMKSKnK93301N2A6Kef0dkibdRGrZ81ICJMZsAEmDkpS3RhlpHsZya7azfzcIDJhMwxRyGaXCUCATbX9UlOzDxjUCJn9ZU3gvNGyIxiEjwfsR0R-xYGe5K?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35165858347779,7.893303379130802,0 98.351767848919,7.893120193482032,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0B14D4F40A4270388DD8">
+		<name>walkway24_footpath</name>
+		<LookAt>
+			<longitude>98.35187213038354</longitude>
+			<latitude>7.892945588048931</latitude>
+			<altitude>35.64824766484492</altitude>
+			<heading>17.95063547036006</heading>
+			<tilt>1.148582640973969</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>173.8900550846665</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ29OVzVoTDZDanVBRWd6QW1Rb2lvd2xkMWlOVm01SExVY1JPMDZUMEZ2Rzdmb2RxMTQ4dVFvd2xaVG1qVWt6dlZVc0ViLy9QVWdCSkluMW80bzU0dCtxRlJzemxGd0UwK3BsZVd2STNHSWtJOE5LcFNHRElhRlNEdmhaUEkwc0w1STB2T2pNVjBvSC9jZC9DeGVWcmRyVFFKVTZxOWE0N1RkQjR4ZFBZMWhRZUFTbTkwOHJ6a3J2MkVoSjVtdGJXNHVCZWRoTmdMVFVGQm9mRy8xRXZudWYwZWZYU1BRRmV1aE1GM0VFZzhkZ0JhclBlRnBhWmVDNlVteHJwSnRTbnc9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaZ29OVzVoTDZDanVBRWd6QW1Rb2lvd2xkMWlOVm01SExVY1JPMDZUMEZ2Rzdmb2RxMTQ4dVFvd2xaVG1qVWt6dlZVc0ViLy9QVWdCSkluMW80bzU0dCtxRlJzemxGd0UwK3BsZVd2STNHSWtJOE5LcFNHRElhRlNEdmhaUEkwc0w1STB2T2pNVjBvSC9jZC9DeGVWcmRyVFFKVTZxOWE0N1RkQjR4ZFBZMWhRZUFTbTkwOHJ6a3J2MkVoSjVtdGJXNHVCZWRoTmdMVFVGQm9mRy8xRXZudWYwZWZYU1BRRmV1aE1GM0VFZzhkZ0JhclBlRnBhWmVDNlVteHJwSnRTbnc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaakRSQ2ZHUEtaaGVjRkF5enZNc1JGa1V2bFAzVEZIbkRpd0JDS2N6aUVzR1FXel9jLXZaeU1SQW9ucUR3bFg4aVN4eEZSSGlRWHloR09RT1o1dzFiU0JpeUt3eU9hX2RQYzRQOG80YnNfVzZxUE1OUnFuSnN5Ri16LTR6NDc0dDdIaDdCSGNDdW1Td0xydlFPNnZya3dlVnBtb016T1dRUmhDMzMwQTJvSU5BMVpGZDBneEpvN2RFVnJjWlltUlFKRWpKMndQVkt0eDAyVEtpckQxdUlGTGVmcGhTbHdjcl90WmRGU0c2WElwSmdZUGZMN0ZfYVFFZTlQalgxdGpkTHpwT1FNcFFfam9jYnNtP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjRfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjDRCfGPKZhecFAyzvMsRFkUvlP3TFHnDiwBCKcziEsGQWz_c-vZyMRAonqDwlX8iSxxFRHiQXyhGOQOZ5w1bSBiyKwyOa_dPc4P8o4bs_W6qPMNRqnJsyF-z-4z474t7Hh7BHcCumSwLrvQO6vrkweVpmoMzOWQRhC330A2oINA1ZFd0gxJo7dEVrcZYmRQJEjJ2wPVKtx02TKirD1uIFLefphSlwcr_tZdFSG6XIpJgYPfL7F_aQEe9PjX1tjdLzpOQMpQ_jocbsm?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaTZMMEQ2ck1uSFZHTFNyQitlZFpGaTZOZHo1eWhBTTRMWmptTDJDb2UvUDA3akhnbXlOeWdoZHY2dlZlNmdiMmh6dXZBMGZGZFBTK3B3M0hpd0FsUW5DUXdRQzA0WlZrdEo4NWFnQ3VHQ3llRWFValFKSnBON0pMbUJJSkFJYmttYk1MMjNQWk9IMHhiUkhDVHpvcTNvUXl5VUpjdjk4alpkK3NxNGYxUTR4ZUo5UldZc2I0bHdjUWFaWmNHbHl1MEE3aExYMFpuOFhDMWpwQzFoU2NxdTlSMHNPTHpXeHhwMDd4NWp3WmhKRTNwT2dPb2NLSWZWRmJtK1Z2eXVmdUE9">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaTZMMEQ2ck1uSFZHTFNyQitlZFpGaTZOZHo1eWhBTTRMWmptTDJDb2UvUDA3akhnbXlOeWdoZHY2dlZlNmdiMmh6dXZBMGZGZFBTK3B3M0hpd0FsUW5DUXdRQzA0WlZrdEo4NWFnQ3VHQ3llRWFValFKSnBON0pMbUJJSkFJYmttYk1MMjNQWk9IMHhiUkhDVHpvcTNvUXl5VUpjdjk4alpkK3NxNGYxUTR4ZUo5UldZc2I0bHdjUWFaWmNHbHl1MEE3aExYMFpuOFhDMWpwQzFoU2NxdTlSMHNPTHpXeHhwMDd4NWp3WmhKRTNwT2dPb2NLSWZWRmJtK1Z2eXVmdUE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaalcyZ2lPM3N6SEJrSzJuZHF1TDZHNVdxcnNQdVVRZGU0ZzFmdl9LQUhrWVQyV0VRRWt4Sl8xLWlOSnNTSXhzQ3E1RVpRTllUcUZNazRTSGtQOTUxNlJ3S1BVTm9jYTNvSTVXRkNVcWhPZC1HM1p6MUpqc21PRVIwc1NVMXc2YWJEVVZYMmZveFhaT2Rra1JBTXpnNWNhSVR2bFhtQUtMYmNGRjhwVndiVFpTYkM1MXZlcWVMRDBKU0VHb3BtUkYzcnRDejdqSlRYVnZWNm91VDBKNUhISkFuYnNXaXlvZXFkVVBxOE5vdzZZa0VJMmJqOWk3clE4bGk5VHNpWjBES1BacG9RRHprUzdJZXE0P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjRfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjW2giO3szHBkK2ndquL6G5WqrsPuUQde4g1fv_KAHkYT2WEQEkxJ_1-iNJsSIxsCq5EZQNYTqFMk4SHkP9516RwKPUNoca3oI5WFCUqhOd-G3Zz1JjsmOER0sSU1w6abDUVX2foxXZOdkkRAMzg5caITvlXmAKLbcFF8pVwbTZSbC51veqeLD0JSEGopmRF3rtCz7jJTXVvV6ouT0J5HHJAnbsWiyoeqdUPq8Now6YkEI2bj9i7rQ8li9TsiZ0DKPZpoQDzkS7Ieq4?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35180628816438,7.893055629128472,0 98.35190204401027,7.892934396245745,0 98.35199284479353,7.892847456903483,0 98.35202927870398,7.892817523004498,0 98.3520595761329,7.892804359221481,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0B222240D3427039AE78">
+		<name>walkway25_footpath</name>
+		<LookAt>
+			<longitude>98.35369205415439</longitude>
+			<latitude>7.893515472017148</latitude>
+			<altitude>34.34306237863824</altitude>
+			<heading>14.190871576859</heading>
+			<tilt>0.1369071048517268</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>175.2845121725477</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaakFtY1BDWEpmNGZBUjZ1MHRsWDNaVzIzdHhkcE9ZQUY2dlM2NFRMSmFPUU90VGJXeHEwNTBtckNrNXNodmNmeGlTc05mR3Z1VDEwSGd6VHVwdUEvUjNSbVFIay9SRzlBUURiV1JEcnNvOVBPNHFvajI0eFNxbngzOC91a3MyZkJuNGQzcndwZ25zdVN0S2hhT3FlOHJxTUtNc0Y0aEhVMnVEUStTNm1MYnI3dlFhZ2t3RElxWFNFanF1bXFEUWtJa2FwOFJPa0xqTHh3elFXMDBzdnMxVnlFQW9UQ0NhajRNZENqN2MzclN1N2MxcHdnYnJLei9pMlNWMVp1Y0JHSGc9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaakFtY1BDWEpmNGZBUjZ1MHRsWDNaVzIzdHhkcE9ZQUY2dlM2NFRMSmFPUU90VGJXeHEwNTBtckNrNXNodmNmeGlTc05mR3Z1VDEwSGd6VHVwdUEvUjNSbVFIay9SRzlBUURiV1JEcnNvOVBPNHFvajI0eFNxbngzOC91a3MyZkJuNGQzcndwZ25zdVN0S2hhT3FlOHJxTUtNc0Y0aEhVMnVEUStTNm1MYnI3dlFhZ2t3RElxWFNFanF1bXFEUWtJa2FwOFJPa0xqTHh3elFXMDBzdnMxVnlFQW9UQ0NhajRNZENqN2MzclN1N2MxcHdnYnJLei9pMlNWMVp1Y0JHSGc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaam9tZzNhS3NXREtkNWRrdGtCMklBdHlHTjRrWVpYNnk0NDRZM1ZmRkprVEdzVkhMcVg1TDFEYmdkV243TEFSNzJvcXRYb0tfelNxVW9OSUg4aUw4aWUtMnRvOW81NVY3SU9MUFhTQUV4cGduRURGVHlEeUg2b0xvYmRWcXNnLWNPbWZZUmlRN1g1ejZwdnoyU1VOZ01FbTJNcmhlY013azg4ZnJMSUszT2RHcmI4Qkt0UTNBaEdMX1JYeER0amJOYU8zeTFuQ1diZnRkdENOeldhLThqTFZLd3RBS0xEd0NRLXdsdUhJUnNOOXBGWlBBMkVDbTV4MzI1QnRwNkxqUm1FUjdCVkVKWUlVUGxSP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjVfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjomg3aKsWDKd5dktkB2IAtyGN4kYZX6y444Y3VfFJkTGsVHLqX5L1DbgdWn7LAR72oqtXoK_zSqUoNIH8iL8ie-2to9o55V7IOLPXSAExpgnEDFTyDyH6oLobdVqsg-cOmfYRiQ7X5z6pvz2SUNgMEm2MrhecMwk88frLIK3OdGrb8BKtQ3AhGL_RXxDtjbNaO3y1nCWbftdtCNzWa-8jLVKwtAKLDwCQ-wluHIRsN9pFZPA2ECm5x325Btp6LjRmER7BVEJYIUPlR?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaFZoZ2V0NTQvaGJKdUQ5VEhQa0NIcEZJZWV3ODlkcHRwczJyK0N3WmZDNzlRdWJoV0ZNSVpFc2Y1MmpQNjF4NjYrZ1pLWis4WXdoZU1EeHlVOVVuZzhtKytRam9HNjd5b0VlZ054OGhpMEd6MjAxVExGeGJUdGZ5bTNpNU0vVWh3TlQ5ZjlOQnhBOHh0Y0syYk5JcVUrWmdpMHU1bzRBNjlIbE5SaWNiVkszK0UrTGNES1dSbEVGMXZ4TVNvMVdCWFNvdUprTklxRFE4c0huWnlUSmRWMzEvdGpwN2RESDBWa2xPajhLNmRMZ0pPc3R6UjJEeGZYMWlxdjdlK2F1OVk9">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaFZoZ2V0NTQvaGJKdUQ5VEhQa0NIcEZJZWV3ODlkcHRwczJyK0N3WmZDNzlRdWJoV0ZNSVpFc2Y1MmpQNjF4NjYrZ1pLWis4WXdoZU1EeHlVOVVuZzhtKytRam9HNjd5b0VlZ054OGhpMEd6MjAxVExGeGJUdGZ5bTNpNU0vVWh3TlQ5ZjlOQnhBOHh0Y0syYk5JcVUrWmdpMHU1bzRBNjlIbE5SaWNiVkszK0UrTGNES1dSbEVGMXZ4TVNvMVdCWFNvdUprTklxRFE4c0huWnlUSmRWMzEvdGpwN2RESDBWa2xPajhLNmRMZ0pPc3R6UjJEeGZYMWlxdjdlK2F1OVk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaalIwb2g5YzBSSmNibWtCbVRjc0lCNVpkdmJSSDNRMTY3dVFlWWNoRWUxV2dhT09haXN6aWhGSHBHT3hQVWdZa3E0Wkpnd1ZUOXo5U21KWU1ZQnRIMnRucWRGSldmMTRHTW5iUTJpRElQRzFtU2tCTDZNMnYtSkVlZl9DTVB3Zjd6Z2dFR0VWQTlPVEhZMkVpZ1Jab1drX1hkMjBidW9QOVRzWjYwak5rNllCdFZWSUhWVFVXV0xRWmpQWDZVcXpCLVZLUVRiWTlGaHpxWkVBMDBabXh1MHlyaUpjOGZ1ckFCNldXZ0p5cEp0U2o0N1ZIdHRkUFBrV3kxNVFhZXRPUWFGVG4tTGtuTW5XRC1hP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjVfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjR0oh9c0RJcbmkBmTcsIB5ZdvbRH3Q167uQeYchEe1WgaOOaiszihFHpGOxPUgYkq4ZJgwVT9z9SmJYMYBtH2tnqdFJWf14GMnbQ2iDIPG1mSkBL6M2v-JEef_CMPwf7zggEGEVA9OTHY2EigRZoWk_Xd20buoP9TsZ60jNk6YBtVVIHVTUWWLQZjPX6UqzB-VKQTbY9FhzqZEA00Zmxu0yriJc8furAB6WWgJypJtSj47VHttdPPkWy15QaetOQaFTn-LknMnWD-a?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35213624746414,7.892787769379645,0 98.35245301403677,7.892784888356615,0 98.35283547548204,7.892858728927973,0 98.35325373756716,7.892937762142073,0 98.35347651627276,7.893001514773315,0 98.35361177519334,7.893104091609383,0 98.35391626348286,7.893551447968492,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0BEB9952B8427039F2D1">
+		<name>walkway26_footpath</name>
+		<LookAt>
+			<longitude>98.35377885136062</longitude>
+			<latitude>7.893806096847767</latitude>
+			<altitude>33.86964118601411</altitude>
+			<heading>14.19088349090713</heading>
+			<tilt>0.1369071144327469</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>175.75794940587</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaanJIVGNNdDRsdDRwaHIyWm55SDE0b0d2NENPWm9nYURvaCtmUUZ4Mm5vdW9DQTRhcEV4YWlNL2dJNEw2Y3VOWWtyK1ZnOVN2S0lKcjRPQWU4WTBZZ0lRS0o5NU9EekIvdUs5Z2Rmd0cydGc4ZmxjU2ZwbUV2NGxXc0VVbllWVkF6aFprUWNGMHZ2UVRlaHhLSTJZd2plUGVoNnNqMi96RExEQXhZWHNHaXd2NGZ5ZzFBRW1VYmlJMWloTjA5Y0VVWEJLN2ZXaUhPblNRZ0VQVlR4b1g5RnhtT0xWcTZlMVgwOUpvZkNFZHJqMzNFeVExVloyem1Lc1VIY3MybmpWN2s9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaanJIVGNNdDRsdDRwaHIyWm55SDE0b0d2NENPWm9nYURvaCtmUUZ4Mm5vdW9DQTRhcEV4YWlNL2dJNEw2Y3VOWWtyK1ZnOVN2S0lKcjRPQWU4WTBZZ0lRS0o5NU9EekIvdUs5Z2Rmd0cydGc4ZmxjU2ZwbUV2NGxXc0VVbllWVkF6aFprUWNGMHZ2UVRlaHhLSTJZd2plUGVoNnNqMi96RExEQXhZWHNHaXd2NGZ5ZzFBRW1VYmlJMWloTjA5Y0VVWEJLN2ZXaUhPblNRZ0VQVlR4b1g5RnhtT0xWcTZlMVgwOUpvZkNFZHJqMzNFeVExVloyem1Lc1VIY3MybmpWN2s9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaE5oUjZ3cVZpOEQxY1ZTRDgtLXhaSFlXcHZEZ0E4ZHlaWmJmNzFuOFIxZjNRbjVvRUJFZHdRamJQdGo4VnNzcGpiT092dnJ2MnVVaVMwRXY1bkRhTTI4aWpsWTA1SW1RamZVZU1BdmpuV3AxTnI5VU5IZmwzT1FqTkYydmMtbEg1dXdfWGdRMjNkQmtaSDBYelpMWU85MUJ4dUxmOUlGSUNpNnQ3ZTdaZXdoaTZxUFA2STRNaEJJV0ZjajJ5T01HXzF1eWFzVFd3NzVRMEZPOEZoa3dnU1huZmVvZzRhRW80V0JmSkhTS1dXS3B2X3JPMmZjMVVmQ01wY29VY251WDFkcXc0MVc4QjEyM2tDP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjZfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhNhR6wqVi8D1cVSD8--xZHYWpvDgA8dyZZbf71n8R1f3Qn5oEBEdwQjbPtj8VsspjbOOvvrv2uUiS0Ev5nDaM28ijlY05ImQjfUeMAvjnWp1Nr9UNHfl3OQjNF2vc-lH5uw_XgQ23dBkZH0XzZLYO91BxuLf9IFICi6t7e7Zewhi6qPP6I4MhBIWFcj2yOMG_1uyasTWw75Q0FO8FhkwgSXnfeog4aEo4WBfJHSKWWKpv_rO2fc1UfCMpcoUcnuX1dqw41W8B123kC?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaVpKYmE4MEYyd2JOZ3B5SHR3bTdacVJqTXg1NERwdTVkcHY3VzNxUlB6TXdtNW9Pc1dTWGIzL3hVK1NoUHV6b29iSm9nOXlHYWx6U29zY2dwblVjU0RPL1ZyL0MwODlnbkZLRWhrNnBhWkh4eUt5SWhLdFk5ZUF3MkQrd3diZlNKTUFFN2pab094a1VUTzJ6eU9wVllwci9xYWZNUEtabEZ0Y2JTNHJpaTJSeWpxVHdxWmxETmhxQjFLekdtajlmaVVTYTEyNktMZ1VSTXROUHovcjJuTm16T3Y3STFHektxbE9FMXdwR0o5TGxZUVduNUVYc1EvMENNLytQei8xaFk9">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaVpKYmE4MEYyd2JOZ3B5SHR3bTdacVJqTXg1NERwdTVkcHY3VzNxUlB6TXdtNW9Pc1dTWGIzL3hVK1NoUHV6b29iSm9nOXlHYWx6U29zY2dwblVjU0RPL1ZyL0MwODlnbkZLRWhrNnBhWkh4eUt5SWhLdFk5ZUF3MkQrd3diZlNKTUFFN2pab094a1VUTzJ6eU9wVllwci9xYWZNUEtabEZ0Y2JTNHJpaTJSeWpxVHdxWmxETmhxQjFLekdtajlmaVVTYTEyNktMZ1VSTXROUHovcjJuTm16T3Y3STFHektxbE9FMXdwR0o5TGxZUVduNUVYc1EvMENNLytQei8xaFk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaGtpbXRsdGROT0RQWDg5TFRQeGU4ZnQxNk5sRlJibnh4UkRaWXNLT0FfREF2V0ctaFljdFlqY0F4dzVqUi11MFFTSmp0dUxOWVgxMzFSeFctMXlURnEtczF1bXk3VkV6SDJMeFRNb3lMeWp0RUVaUlV6QUN0TGtXM2hqeXY3Yy14UkwwUEpJOHYtNWl6bWk5dXYzWU5ndmRmUWNVRUt2TFJzZFlxV0l3dEgzekpvVWlJRHFCV2cxMnBuVjFwY1JuMEk1d2JsekZmMUlKWEFIcW1hakZUdThabkhsTE0zQXF2empjM2RSclBXMU85VGUwTzdCQjA1TUt4cm5zM1ZSLV9GcHdsSDRnbWxEb2RJP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjZfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhkimtltdNODPX89LTPxe8ft16NlFRbnxxRDZYsKOA_DAvWG-hYctYjcAxw5jR-u0QSJjtuLNYX131RxW-1yTFq-s1umy7VEzH2LxTMoyLyjtEEZRUzACtLkW3hjyv7c-xRL0PJI8v-5izmi9uv3YNgvdfQcUEKvLRsdYqWIwtH3zJoUiIDqBWg12pnV1pcRn0I5wblzFf1IJXAHqmajFTu8ZnHlLM3Aqvzjc3dRrPW1O9Te0O7BB05MKxrns3VR-_FpwlH4gmlDodI?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35396634367144,7.893614791443322,0 98.3540561384696,7.893757635145669,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="08EA4F077B42703A83A9">
+		<name>walkway27_footpath</name>
+		<LookAt>
+			<longitude>98.35359336036289</longitude>
+			<latitude>7.894978938474178</latitude>
+			<altitude>33.47186239760676</altitude>
+			<heading>14.19085801219887</heading>
+			<tilt>0.136907119666502</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>176.155700188483</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaWdnZ3BTbGdGcU80RzFCWG85SEZnRUtwL1B2RWNHdk5ZcGFhd3ZVSFkzbzRwZHQ5VVlGRnB2aTFiOWV4cGpYd01ZZ0FncmlsdjIvUjRnN1ZVbnh0RCtCRmZUQ1hycC9YWW5rTG9kbVJ6aEhqcDgxeGY3WHhrN3lYTFo3TGFBdEdBQmRnY0svMDNxdURvZ3lOc3ZNZ2NVYXQranI2RmVOUnVkazlMOFFKTG5tL0xOb0diTVFQMW1HK3hPR1g4MGxZUkdLbnh4SytGTll0NXE1ZWEveHBMbkFINVptWndBcCt3VHdwT2pLUUxrbDVlbUQ1ZzdoTDQ4cDExSkFoSWRnSzA9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaWdnZ3BTbGdGcU80RzFCWG85SEZnRUtwL1B2RWNHdk5ZcGFhd3ZVSFkzbzRwZHQ5VVlGRnB2aTFiOWV4cGpYd01ZZ0FncmlsdjIvUjRnN1ZVbnh0RCtCRmZUQ1hycC9YWW5rTG9kbVJ6aEhqcDgxeGY3WHhrN3lYTFo3TGFBdEdBQmRnY0svMDNxdURvZ3lOc3ZNZ2NVYXQranI2RmVOUnVkazlMOFFKTG5tL0xOb0diTVFQMW1HK3hPR1g4MGxZUkdLbnh4SytGTll0NXE1ZWEveHBMbkFINVptWndBcCt3VHdwT2pLUUxrbDVlbUQ1ZzdoTDQ4cDExSkFoSWRnSzA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaDhkSGpzc2VNQWRMMUlvUjdudDREbXNnUHpOQ3Ewd2lJbjM4cGZodHd6Y2tRVjc3ZWxpb2Y1eTRaUEQyLVBFTjBwX09pZjVYTFcwUTJSZjM3U2NuZzRnaUp0Z1FBaDBPb3hJTzl4aVNWcmFfQzRwRWhUTlJFS0NJRDRxYkprc1RCcGRLdElNYVVGNGFRNHJueG5oYkxMZE82NnJhQWJEdHFxRDgxS2hWWERMRFhyd3NrMEVTQk5ZLXBZMHJTM3JUekRjUE80N2tYdmw1ZXpxa05VMi1taUptaldaT050ekFnOUdUNWRnblhLRjJlZEgtNm1kRFBmZWtycVBkVkIzc2xNSDVjdnJ5ZFY3NXhaP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjdfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZh8dHjsseMAdL1IoR7nt4DmsgPzNCq0wiIn38pfhtwzckQV77eliof5y4ZPD2-PEN0p_Oif5XLW0Q2Rf37Scng4giJtgQAh0OoxIO9xiSVra_C4pEhTNREKCID4qbJksTBpdKtIMaUF4aQ4rnxnhbLLdO66raAbDtqqD81KhVXDLDXrwsk0ESBNY-pY0rS3rTzDcPO47kXvl5ezqkNU2-miJmjWZONtzAg9GT5dgnXKF2edH-6mdDPfekrqPdVB3slMH5cvrydV75xZ?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaam9mckFwYStidVc3MjVWYUhLWW1qYjBCRVRGVTdZWVp1aWpCTDUxQWFxZjJ6NGw0VlpyM1FKWXRYSmdrdnh4N3RKb1YzOStGY1ZwQXREbU9CVCsvMjJ6KytTSkU3bmJybjBBcHUzTXFDNWdOWFFzQnVhTjNKYit0UnlKZ05XVXEwZmhvditJcnpXOHl0Wm8yU0VnUnJNQVRybFVtcXh4MjlrMGV4S3RCOWlSdGVpOXJiN2JCbGwrQmxwUFkxcm56MUtJVE12U1JOT3VPck1icEdRR3crZnZieXg2czQ3Z29CNStkTTdReHZNbGhSMEdSY05TL2FUVk5jWlg1QVRSeEk9">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaam9mckFwYStidVc3MjVWYUhLWW1qYjBCRVRGVTdZWVp1aWpCTDUxQWFxZjJ6NGw0VlpyM1FKWXRYSmdrdnh4N3RKb1YzOStGY1ZwQXREbU9CVCsvMjJ6KytTSkU3bmJybjBBcHUzTXFDNWdOWFFzQnVhTjNKYit0UnlKZ05XVXEwZmhvditJcnpXOHl0Wm8yU0VnUnJNQVRybFVtcXh4MjlrMGV4S3RCOWlSdGVpOXJiN2JCbGwrQmxwUFkxcm56MUtJVE12U1JOT3VPck1icEdRR3crZnZieXg2czQ3Z29CNStkTTdReHZNbGhSMEdSY05TL2FUVk5jWlg1QVRSeEk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaEJlWU5ZNnRzbV84WVRpRkl0S21qX1kyaC1HZ0c5V3N4bjJMaHQ1UmVWa2RGT3ZSY0pqZ0F4ZjZQdHlkOVVjOWpjN2VaZnlJSlBYNndEOHpJR19uX0p6em1Dd2NsMFRodWhJSFZPSjJQVjZSY09QWXVpTHpad2lMQWZ6ck1GLU0wdkxZYmFnLTZRN1pud3plSVk5c19aX0lHY0pEcUJNZlVNQ21CZWRGSWhPdlpTNWEySGhDcXlyNFZlRmxvY3ZPajZyOHV1cmpqNDZOZDg4SzdSTEZkeEdZbXNpNmo3WlVDZHNaQnhBYWdKRGh3QWZ6MUlybm9UNGxWd1BLa2NIOUVYZEM5NUFmSjUxYkVZP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjdfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhBeYNY6tsm_8YTiFItKmj_Y2h-GgG9Wsxn2Lht5ReVkdFOvRcJjgAxf6Ptyd9Uc9jc7eZfyIJPX6wD8zIG_n_JzzmCwcl0ThuhIHVOJ2PV6RcOPYuiLzZwiLAfzrMF-M0vLYbag-6Q7ZnwzeIY9s_Z_IGcJDqBMfUMCmBedFIhOvZS5a2HhCqyr4VeFlocvOj6r8uurjj46Nd88K7RLFdxGYmsi6j7ZUCdsZBxAagJDhwAfz1IrnoT4lVwPKkcH9EXdC95AfJ51bEY?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35406780441026,7.893800206207874,0 98.3540922095732,7.893890255225633,0 98.35410244730093,7.894043673724292,0 98.35403897845028,7.894259550103551,0 98.35387150521808,7.894528867270279,0 98.35370179117614,7.894804576819006,0 98.3535956082526,7.894943079189889,0 98.35353207742756,7.89505615386834,0 98.35340137374476,7.895173023972107,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="081030F5A242705E66EB">
+		<name>walkway28_footpath</name>
+		<LookAt>
+			<longitude>98.35365907487892</longitude>
+			<latitude>7.894174847612001</latitude>
+			<altitude>35.00178700408011</altitude>
+			<heading>4.375715681125942</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>120.3874525737592</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaalNKL1ZtbGhzZGNFUWRpazR3L1g0MVpVdUhPZUtOWFZNR08zR1I4bmtsMlpWWjZXaksrWkhad0U5b3VHMTB6VGlLTlduRzYxRFNKall5SCtMY2RZQU9ZaURtMHVLRkxFV09HNUJ1Q3NFQWxxUFB1VE0yajBDTThtc3B0R2VPbUdDVGZ2ckErT2dxNzExSllGcFkrdUlaZERIT3JLN3RmY3M3RCsxemMzOTNNS2lSWC9EWWwvRm42Q0lNVGhBMnFnVnZlcnhVNSsxKzAzZnIzSjd3MHJ4b3cxa05XTERnVnM3SE1kSUNVbmlmU0lBOHF1eVR6aWNISWxxb0FUKzBDdzg9_0">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaalNKL1ZtbGhzZGNFUWRpazR3L1g0MVpVdUhPZUtOWFZNR08zR1I4bmtsMlpWWjZXaksrWkhad0U5b3VHMTB6VGlLTlduRzYxRFNKall5SCtMY2RZQU9ZaURtMHVLRkxFV09HNUJ1Q3NFQWxxUFB1VE0yajBDTThtc3B0R2VPbUdDVGZ2ckErT2dxNzExSllGcFkrdUlaZERIT3JLN3RmY3M3RCsxemMzOTNNS2lSWC9EWWwvRm42Q0lNVGhBMnFnVnZlcnhVNSsxKzAzZnIzSjd3MHJ4b3cxa05XTERnVnM3SE1kSUNVbmlmU0lBOHF1eVR6aWNISWxxb0FUKzBDdzg9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaUNKdFRiZ1N4V3E0TjFxS2NHeUszUWNaVjZheTNUckdsbE1Na0VsYmdsUG80X1k1VTBQZEZkd1JWa01hc2lFRjdJYVc5d1o2S1VjOVdieWJYNnp1Y01jSERnZjlhUTVXcW9ZWmNYMkp6VUVvTmIzNEtDU0hSRHkxNmZXMVZ3SVBCNGoyd29aNmVuNW5UcFJ0dGE0MVNlbnRkb1VQbHo2NkNTbDJJdzB3TzdNTW1KOXRnWlZzZDhRQ2c3YUlzZDktYi1EekZMWkdUczk5MkJyWTNUZ0pKb1cxSkNiZElsRDE3Zjl6QU1xa1FGQVF0STNxeDJfSzR1ZjEzVnNzUkkwVWFGdFNLNENSTHRWSG81P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjhfZm9vdHBhdGgxKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiCJtTbgSxWq4N1qKcGyK3QcZV6ay3TrGllMMkElbglPo4_Y5U0PdFdwRVkMasiEF7IaW9wZ6KUc9WbybX6zucMcHDgf9aQ5WqoYZcX2JzUEoNb34KCSHRDy16fW1VwIPB4j2woZ6en5nTpRtta41SentdoUPlz66CSl2Iw0wO7MMmJ9tgZVsd8QCg7aIsd9-b-DzFLZGTs992BrY3TgJJoW1JCbdIlD17f9zAMqkQFAQtI3qx2_K4uf13VssRI0UaFtSK4CRLtVHo5?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaXJXejJsbE9ZVHB6SzdnMmk4UTlUTVBsemlDK1N4dVp4R0EwNmhwSzF0enNiUFJXMjFmK3ZRV1I4VTIwaGwyMTlBWU1YcTdvRkR5cWVOUThNVDlhWm5EWGxPb3MwbWJTVGZQbGNTY0dNRGRXRW15NDJIc2xRcEh3NS92M1JLZ2l1M0xXZWxQY3g4SnIvSFk4QlA3OGNncmlhWHNLQmdsVFBKcTEwYmM5NzNWY1AxdUdYM0JPMXNJK2dLUmlsRVFJMVljVVVVQ1VkYmxRNkdwNFVla0E5eHcvOGdNWStmMVgxSW1uYURMYXBiUHFYdGhGb29VYW5jRVJPdkxVcm5WdEE9">
+				<ex:extension>base64;IpAFCo0FCosCEogCQUJrSkFaaXJXejJsbE9ZVHB6SzdnMmk4UTlUTVBsemlDK1N4dVp4R0EwNmhwSzF0enNiUFJXMjFmK3ZRV1I4VTIwaGwyMTlBWU1YcTdvRkR5cWVOUThNVDlhWm5EWGxPb3MwbWJTVGZQbGNTY0dNRGRXRW15NDJIc2xRcEh3NS92M1JLZ2l1M0xXZWxQY3g4SnIvSFk4QlA3OGNncmlhWHNLQmdsVFBKcTEwYmM5NzNWY1AxdUdYM0JPMXNJK2dLUmlsRVFJMVljVVVVQ1VkYmxRNkdwNFVla0E5eHcvOGdNWStmMVgxSW1uYURMYXBiUHFYdGhGb29VYW5jRVJPdkxVcm5WdEE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaajl2S190WXNkTnhsNE9Gdk5lczdjXzNFamk0eUZtOGZwNklyTFlwQTZyQmtQNVF0VW9RZEsyZkg1S0MyZXFpbTZGcDFiU3FBV1FwNkstbTcwbGhjVEdPOElmX2tSYmF2Z0szcWtTbVN3S1U4Y1dQaGhnTkdOdUdydDU0QkZWdlNPZXZlMVBCc1dpblA1dEFqUnhiZ1B5bGh2aVZmazdOcF90OHJKVFQzSGxQWktkT3RwLTdQN3lScmVDbnFxZVFpeXRQelozWnVfLXRkVm41UGhpVktQM0lzOEdjcUQtZ3JkVEtuakhPNHBsNEtYeE5IaEVsMVFqS2pLekctVnZHaFVPbDJ6VkxjX0g4RWlsP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhN3YWxrd2F5MjhfZm9vdHBhdGgyKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZj9vK_tYsdNxl4OFvNes7c_3Eji4yFm8fp6IrLYpA6rBkP5QtUoQdK2fH5KC2eqim6Fp1bSqAWQp6K-m70lhcTGO8If_kRbavgK3qkSmSwKU8cWPhhgNGNuGrt54BFVvSOeve1PBsWinP5tAjRxbgPylhviVfk7Np_t8rJTT3HlPZKdOtp-7P7yRreCnqqeQiytPzZ3Zu_-tdVn5PhiVKP3Is8GcqD-grdTKnjHO4pl4KXxNHhEl1QjKjKzG-VvGhUOl2zVLc_H8Eil?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35377326852449,7.893962357053177,0 98.35380863316135,7.894056264239208,0 98.35396935969968,7.894180408140969,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="00EDCE2F3642705EF014">
+		<name>walkway29_footpath</name>
+		<LookAt>
+			<longitude>98.35330970825517</longitude>
+			<latitude>7.89425831843023</latitude>
+			<altitude>36.12006879110505</altitude>
+			<heading>4.375715681113602</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>119.2691681710494</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaVV0UDBXejlKRVBxc1pKN0tpMDdOM21WU3hsRjhYWnZXa0hWS3AwU2JYWmZJL2JXTzkyTGFQa1BGMnZJSXdiMzYra3lpaVZTNmJWN3Z2Z1Y4V3VzeDlTeUptT1BMTUt1UklmdktHcHNRcWQ3QW1Rc1NRaDA0U21HdWprSDBscmo4WHVmZ3I3QzJ0L2ZIU1l1SExtU3FZR014bDh6VmwvS2lqSyt1NUZaaUJFM1ZnYmtLSFdNVk5PaFBMNWFuOHJ3Um5CQkgyZWNVckhzVHo3ZDlhMFBUYWcrVis1blNMNXBsU2NTbzFLczZVRjZVTWpaeVpjUEYwdFVyS3IraVZIRVE9">
+				<ex:extension>base64;Io8FCowFCosCEogCQUJrSkFaaVV0UDBXejlKRVBxc1pKN0tpMDdOM21WU3hsRjhYWnZXa0hWS3AwU2JYWmZJL2JXTzkyTGFQa1BGMnZJSXdiMzYra3lpaVZTNmJWN3Z2Z1Y4V3VzeDlTeUptT1BMTUt1UklmdktHcHNRcWQ3QW1Rc1NRaDA0U21HdWprSDBscmo4WHVmZ3I3QzJ0L2ZIU1l1SExtU3FZR014bDh6VmwvS2lqSyt1NUZaaUJFM1ZnYmtLSFdNVk5PaFBMNWFuOHJ3Um5CQkgyZWNVckhzVHo3ZDlhMFBUYWcrVis1blNMNXBsU2NTbzFLczZVRjZVTWpaeVpjUEYwdFVyS3IraVZIRVE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaEh5MldpdU1kcWlQb1UzbE02NUp0OUctalh1TGVTRUZFYWl1ODFJY1ZJZ1luUXlFYUZxOWYtdUd4VHhxTFIzNjkxN2dnSVZKQ2lMRzBjeFhKNHpYQjBsU1V2aW85cThvOUsyNTF6d2RPRXRWaWtmaDdQa2psY1VoQnliaTlUQXhrVGFfQ1dScGtxenJYWGYwZ2dVcktBUEVqdGhaZTlacGFyTXR3ODVzekFuUXY0UXFBLTZsUHE4RWJmUEVpOEdJcXlWclZqWW5YSzNDZDJKUlNqbHZZZklYRFlVeDktMUM5Vzg2T1pybTRhTHlSQUhBeEZjWkN5OGdlcS1XeXViSXcyUFdYT2FUNmVCR0dpP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhJ3YWxrd2F5MjlfZm9vdHBhdGgoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhHy2WiuMdqiPoU3lM65Jt9G-jXuLeSEFEaiu81IcVIgYnQyEaFq9f-uGxTxqLR36917ggIVJCiLG0cxXJ4zXB0lSUvio9q8o9K251zwdOEtVikfh7PkjlcUhBybi9TAxkTa_CWRpkqzrXXf0ggUrKAPEjthZe9ZparMtw85szAnQv4QqA-6lPq8EbfPEi8GIqyVrVjYnXK3Cd2JRSjlvYfIXDYUx9-1C9W86OZrm4aLyRAHAxFcZCy8geq-WyubIw2PWXOaT6eBGGi?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35380875945289,7.894055124436052,0 98.35328495937894,7.894377299555645,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0F6510D49D42705FF5F3">
+		<name>walkway30_gate_building6</name>
+		<LookAt>
+			<longitude>98.35245326147627</longitude>
+			<latitude>7.893480237849865</latitude>
+			<altitude>37.02103263492375</altitude>
+			<heading>4.375715681020737</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>81.97770295234479</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaTNhWVlxTzhNdmc0OXk5b0kzbWszcDNCaEhkdTdlZnI2elVEYkpXMkZoRENiMU9IWVhqOWQ3NUh1UFFhSno4cUZaMThXWEJ6eXBvN2hKMEpGV1Qwb1JGajg0NHlZNjhyWGU1TFJKYXMvd0g0TDRrMEJSS2x5MDBZUnFrVjQxbENxQXd0MGVBOTJtNHc1RUZKMEhRRjhuNnFWNzZaM0xOenM0d3gyQ0pseW9kUGgrbGpEaXNJYVEybEdSS0F1alU4K2JhUXhnSnB5YXByVm9Jck9MSjRMTUpjbFdXcnRGcFJINVRDRGRkdFRLcHVjcnFNQVFrUXp3YWlQSDk2UjFJVW89">
+				<ex:extension>base64;IpUFCpIFCosCEogCQUJrSkFaaTNhWVlxTzhNdmc0OXk5b0kzbWszcDNCaEhkdTdlZnI2elVEYkpXMkZoRENiMU9IWVhqOWQ3NUh1UFFhSno4cUZaMThXWEJ6eXBvN2hKMEpGV1Qwb1JGajg0NHlZNjhyWGU1TFJKYXMvd0g0TDRrMEJSS2x5MDBZUnFrVjQxbENxQXd0MGVBOTJtNHc1RUZKMEhRRjhuNnFWNzZaM0xOenM0d3gyQ0pseW9kUGgrbGpEaXNJYVEybEdSS0F1alU4K2JhUXhnSnB5YXByVm9Jck9MSjRMTUpjbFdXcnRGcFJINVRDRGRkdFRLcHVjcnFNQVFrUXp3YWlQSDk2UjFJVW89EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaDVFUks0V1lzRnFjcWtxdHA1VjQ4UTliUGNVck1YQW9FSXBCS0ZQTG1sdU9wd0NNZm1qMDZIS3Q4bU1sNi1leGdqNS1mSHpqV3Zjd1BiS2VXb2psd0Z1bENzVFg1MnktY09XXzF5LWhpOFM2OVVSeWJocmhFTXRYd0w1NC1BWXdsWXBtc0xzZVlnMER4MURQNjBhUVFHaGd1R0o2X1dnWjNJN2pvTndsYzhuUnFGZEYzeHFmX0JYYnFVUUtpR3VaQWxwZEUwVng2WUgwMWFUa0FWMDFKMVU1VmYwWlJBUFdvTzFRcGdzMVg5ZGM4d25JY09KYVZFcTQtOWVqMzI4dWo1aVhjZFNNY3M2dlNyP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghh3YWxrd2F5MzBfZ2F0ZV9idWlsZGluZzYoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZh5ERK4WYsFqcqkqtp5V48Q9bPcUrMXAoEIpBKFPLmluOpwCMfmj06HKt8mMl6-exgj5-fHzjWvcwPbKeWojlwFulCsTX52y-cOW_1y-hi8S69URybhrhEMtXwL54-AYwlYpmsLseYg0Dx1DP60aQQGhguGJ6_WgZ3I7joNwlc8nRqFdF3xqf_BXbqUQKiGuZAlpdE0Vx6YH01aTkAV01J1U5Vf0ZRAPWoO1Qpgs1X9dc8wnIcOJaVEq4-9ej328uj5iXcdSMcs6vSr?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35258784597346,7.893443921532529,0 98.35268848485669,7.893388752377648,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="07DE05C508427060E001">
+		<name>walkway31_footpath1_building5A</name>
+		<LookAt>
+			<longitude>98.35274805717088</longitude>
+			<latitude>7.893148333164342</latitude>
+			<altitude>36.3544314820311</altitude>
+			<heading>15.29779269022248</heading>
+			<tilt>2.260017180197789</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>199.6308419800335</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09EE1BF09342E446FA9F</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaam4xTklyV0xVS3h3U3FaMkF6ajN2WjRnZkFjN2RyYXBTRGxsVHJLSWpmcDdqaHRQRENPZW9aY0l0eHRlNGo0a1VPQUtTOE5CMFlFc2tNZEFVZEJTOS9NbTJwVHJveHV1WFZ3STJGZTBXWUpMY2dnNEQ3RE9FV3JDZ0RYTzVtRUluTE1iWTJ3TFZhdk94R1NCZ0VZY3l6WCtBRkpwMVdLZEN4NGhWMUhaejRvYUhQd0RqdVpqa0Q5V1FSK2dzVWJKdUVvQU5aRWtKNGRWOUZyTjg2cmNxdFBPMVJtaGMzNm9TYVBWL0xOSElVRDVsdi9Ec0I3TWd4K0xwUC9ISkJBR2c9_0">
+				<ex:extension>base64;IpsFCpgFCosCEogCQUJrSkFaam4xTklyV0xVS3h3U3FaMkF6ajN2WjRnZkFjN2RyYXBTRGxsVHJLSWpmcDdqaHRQRENPZW9aY0l0eHRlNGo0a1VPQUtTOE5CMFlFc2tNZEFVZEJTOS9NbTJwVHJveHV1WFZ3STJGZTBXWUpMY2dnNEQ3RE9FV3JDZ0RYTzVtRUluTE1iWTJ3TFZhdk94R1NCZ0VZY3l6WCtBRkpwMVdLZEN4NGhWMUhaejRvYUhQd0RqdVpqa0Q5V1FSK2dzVWJKdUVvQU5aRWtKNGRWOUZyTjg2cmNxdFBPMVJtaGMzNm9TYVBWL0xOSElVRDVsdi9Ec0I3TWd4K0xwUC9ISkJBR2c9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaakc4VXJva0J2bnkxNTJoYmNZVGZYOGlWZ2M2cVM3aTRzVEFNVjk3TDdRQUdLb0ZLOWtoQk8zWmNPR1l4T3h6YURtWVl1bER1VEV5QnpTeE1YZV9lNmR6Y3FLR3lSbDlxUkExS0lJeDdkWjVxeWMydnl4dUlUcjZ3bllSdVJ0YS0tUjhPWm5zN29EYkl2QVJ4ZFV1QkdlaWVyZjJGaExzOU5PMU5TT1FlRmduZEF6MGdKcmV0N1ZIb1dJbHFScUJkSlVrQ0RpcE1uRTFOOWJvQ1Rqam5IOHUxMnQ5azk4RlgxdmFLNXBFcEhOYzlWTlZReFBGd2dWM2VXcnhzb3lPYml3ZGhYM1JIa1c2cjk5P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Gh53YWxrd2F5MzFfZm9vdHBhdGgxX2J1aWxkaW5nNUEoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjG8UrokBvny152hbcYTfX8iVgc6qS7i4sTAMV97L7QAGKoFK9khBO3ZcOGYxOxzaDmYYulDuTEyBzSxMXe_e6dzcqKGyRl9qRA1KIIx7dZ5qyc2vyxuITr6wnYRuRta--R8OZns7oDbIvARxdUuBGeierf2FhLs9NO1NSOQeFgndAz0gJret7VHoWIlqRqBdJUkCDipMnE1N9boCTjjnH8u12t9k98FX1vaK5pEpHNc9VNVQxPFwgV3eWrxsoyObiwdhX3RHkW6r99?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaanBnOCtNV0dNOHhLZWI4WjFieWo1MmpaWUIxc3h4cERNcWRlOGUwZVpCTkhveks3RkxHZGwxMDU4cnpWNHA0TjlOSFRzcVozYkhDMVBQYnF6Q2lXbUtDQmd6QU1aODJZRmVEMUdqWWM2TnJaY2JwTkFWTTB4N2dIMGxGbFlUZ3lHaUVZVVJBa0liUUhkK0ZNbFZFRFo1MlZ1L0YydkNsQ052UGo2RUI4UHFmSXZlVUdKUDlRVmRoQU9DZjhLOFdUTmJBRkJuVDNhK0s4M3VtZlpWNWM1eFdQTHNLTUd0UDlIakZ3WVE1Y0NHMUtKRG10Vnd3THVJbWVtMlZoNlROYnc9">
+				<ex:extension>base64;IpsFCpgFCosCEogCQUJrSkFaanBnOCtNV0dNOHhLZWI4WjFieWo1MmpaWUIxc3h4cERNcWRlOGUwZVpCTkhveks3RkxHZGwxMDU4cnpWNHA0TjlOSFRzcVozYkhDMVBQYnF6Q2lXbUtDQmd6QU1aODJZRmVEMUdqWWM2TnJaY2JwTkFWTTB4N2dIMGxGbFlUZ3lHaUVZVVJBa0liUUhkK0ZNbFZFRFo1MlZ1L0YydkNsQ052UGo2RUI4UHFmSXZlVUdKUDlRVmRoQU9DZjhLOFdUTmJBRkJuVDNhK0s4M3VtZlpWNWM1eFdQTHNLTUd0UDlIakZ3WVE1Y0NHMUtKRG10Vnd3THVJbWVtMlZoNlROYnc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaVJEWjcyUGZfbmJUVXVCMzhOcVRoc0RlZUFpOVlYMFFtRzdfbUJTUnpmTUMxZTBQMVVTcVVBRllfZV9wM0tGUkoxR0FCMXA3akdEbXdGaUdtWXFTR0Rsc2JHOXhRbVM3bmlhMFhXLTAwXzdIQ1FKVzdfdGR5TllnNjA0Z3hBOFVuejdNdWQ4SmtfckJUUkMzUExxWklvbk4wSDFaVk5NVm5OcHktWjYwYjViM2dDVWQxZXhJU1JRekgtbTFwMG5MVVltV3lpaHllcmhRUXNHSUhWSVJfUEswTjlRMzFoQVBLUnVSdGMyRjhGOWstNjlXdnVMUTlfaVZDbnZwQUQ2dld1YXQ0YTJkV182SHRRP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Gh53YWxrd2F5MzFfZm9vdHBhdGgyX2J1aWxkaW5nNUEoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiRDZ72Pf_nbTUuB38NqThsDeeAi9YX0QmG7_mBSRzfMC1e0P1USqUAFY_e_p3KFRJ1GAB1p7jGDmwFiGmYqSGDlsbG9xQmS7nia0XW-00_7HCQJW7_tdyNYg604gxA8Unz7Mud8Jk_rBTRC3PLqZIonN0H1ZVNMVnNpy-Z60b5b3gCUd1exISRQzH-m1p0nLUYmWyihyerhQQsGIHVIR_PK0N9Q31hAPKRuRtc2F8F9k-69WvuLQ9_iVCnvpAD6vWuat4a2dW_6HtQ?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35262825969654,7.89281411357649,0 98.35260041165935,7.892977087293002,0 98.35268570020662,7.893053658601046,0 98.35289947005735,7.893055589701021,0 98.35294594579206,7.893058477562241,0 98.35309293961853,7.893407607265045,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0E9A6C6CD34270046DE1">
+		<name>cover_way1_footpath1</name>
+		<LookAt>
+			<longitude>98.35190067449494</longitude>
+			<latitude>7.895984791496724</latitude>
+			<altitude>29.79814315267333</altitude>
+			<heading>10.02657820720314</heading>
+			<tilt>0.3052026185793939</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>207.6358053589138</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1661A18A4342E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaHlQODVXblFQYVFubkFaYlVDQXVMbWRaRFRMM3Q2eUxka1BNSERmUlI3aFlLWk54VDdCNXY1blkxNVlmUHg3ZVZZakpOSk8rb3R2RmJFeFJJWE1RRFZqYzJOcmZrbm1tVUNqT1o0NGFFRmdNSmxiOFZYVjl4eVpMbFV2ellPWXdqcEcwalNIN0t6TVhuOC96Q2R6WjAvanFvWlFEenBVUUU2U3ZOUHZucFVOa0FLbXh3dUtDWHhXc0RVUDBkMWRuUGxIRGJQck5vbUdKeWM3UTRtc3o2U1VZdTZIR1I2Z2xqT29JTU0xK3dHbGtCWTUrYjVTV1ZPdG5QcEIrOFRnWUk9_0">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaaHlQODVXblFQYVFubkFaYlVDQXVMbWRaRFRMM3Q2eUxka1BNSERmUlI3aFlLWk54VDdCNXY1blkxNVlmUHg3ZVZZakpOSk8rb3R2RmJFeFJJWE1RRFZqYzJOcmZrbm1tVUNqT1o0NGFFRmdNSmxiOFZYVjl4eVpMbFV2ellPWXdqcEcwalNIN0t6TVhuOC96Q2R6WjAvanFvWlFEenBVUUU2U3ZOUHZucFVOa0FLbXh3dUtDWHhXc0RVUDBkMWRuUGxIRGJQck5vbUdKeWM3UTRtc3o2U1VZdTZIR1I2Z2xqT29JTU0xK3dHbGtCWTUrYjVTV1ZPdG5QcEIrOFRnWUk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaajlMdEU5UmFuZHVEcW0zSVlLWElHQ1FneFJkOEx4ODRiaGRDQjlpVVZHd0VXM2thYno3cFNPUThtQ255QTlCVUY5bDNEWjE4bDlMZFhLempnM09fRFU1amtnaWFkX2xPYnlXQU1qakJUc1k1d2s5elVMNWE3M0tpcVpETGtYZEhtVWNiVWdvdDlGRDlYdzZHODZfU0JJT2FDT1M2WS03aUZwLTEwaFdNSHM1X0h2Y3R1RUFBZTFKOVoxU3E5bldOSlBjQXQxcng2YUVwTVZkZmpfdlpVTHJ0cmQ1LTVMeWkzR3JRRGRsR2kzTlUtNHQ1eVZGc2U5YTd3QlFlNElDakVCdWhRTGlycXBXVE9aP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXkxX2Zvb3RwYXRoMSgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZj9LtE9RanduDqm3IYKXIGCQgxRd8Lx84bhdCB9iUVGwEW3kabz7pSOQ8mCnyA9BUF9l3DZ18l9LdXKzjg3O_DU5jkgiad_lObyWAMjjBTsY5wk9zUL5a73KiqZDLkXdHmUcbUgot9FD9Xw6G86_SBIOaCOS6Y-7iFp-10hWMHs5_HvctuEAAe1J9Z1Sq9nWNJPcAt1rx6aEpMVdfj_vZULrtrd5-5Lyi3GrQDdlGi3NU-4t5yVFse9a7wBQe4ICjEBuhQLirqpWTOZ?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaFVqS0I5clJISUVIbFhMQTVsZTZEN2hNeUVaWHpNNlRaUUZlTDFrc29Jc0tBUERHRkNOZUx5NzF4dFFwUHBja2dyK2tiejlaaTU3NGxSSmd4cEx2eVdveWRKWGpuNXh5ZTFmY0pGaThCQjZxUm5kYlRKdllFeDFoUlhVQ2NzOHNzc01LM00xckxrZUNlb0RHTU1yOXEzempyTzZ4N2RycUxqbjVmV3pNTE1FOXMrMDlHQW5HNUIxYUM0bmcyaUlNRVJFQ0xXbXMrUzFoU1hPdXZMNXVVQlRQb2RoUk9DYUtFdGU3SXZXamR6dmQ5QlpxS08xQm45aDZ4LzQ2TlY4aWM9">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaaFVqS0I5clJISUVIbFhMQTVsZTZEN2hNeUVaWHpNNlRaUUZlTDFrc29Jc0tBUERHRkNOZUx5NzF4dFFwUHBja2dyK2tiejlaaTU3NGxSSmd4cEx2eVdveWRKWGpuNXh5ZTFmY0pGaThCQjZxUm5kYlRKdllFeDFoUlhVQ2NzOHNzc01LM00xckxrZUNlb0RHTU1yOXEzempyTzZ4N2RycUxqbjVmV3pNTE1FOXMrMDlHQW5HNUIxYUM0bmcyaUlNRVJFQ0xXbXMrUzFoU1hPdXZMNXVVQlRQb2RoUk9DYUtFdGU3SXZXamR6dmQ5QlpxS08xQm45aDZ4LzQ2TlY4aWM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaFNsUkhFUHlxUjNRSktQV0laWXJsb25SUjRQUzI5NnNkb1ROZndSdDg4YmZ4VV84aktxMzZwS2JzN2dKSl9ETXZ0eFk2YTBybTRZWkY5V0RIVFh1TGZTb3cwWDNPbmVxckxfc1BMVEM0VEFPQnRKMmM3bWZOZTR3S0p3aVJUcXZTdEMyTzZ3VDI3RTdPV1lnTlFuX1JPSzlVeURKeXJsMXVFUnoyRlA3a1ZXeldOMHItODBJblVTQ1UtT2VSMVFMM3FmS3BsSUdRN0J4QURsdUJqeDFRaFlRV0NabmgxZkpnZlhCZE1iR24zc1czNGJhTUFSeERBUGk3MlZTdklZSXdwZ2g0bnpzUmd4cmx1P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXkxX2Zvb3RwYXRoMigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhSlRHEPyqR3QJKPWIZYrlonRR4PS296sdoTNfwRt88bfxU_8jKq36pKbs7gJJ_DMvtxY6a0rm4YZF9WDHTXuLfSow0X3OneqrL_sPLTC4TAOBtJ2c7mfNe4wKJwiRTqvStC2O6wT27E7OWYgNQn_ROK9UyDJyrl1uERz2FP7kVWzWN0r-80InUSCU-OeR1QL3qfKplIGQ7BxADluBjx1QhYQWCZnh1fJgfXBdMbGn3sW34baMARxDAPi72VSvIYIwpgh4nzsRgxrlu?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35331041027649,7.896208358631534,0 98.35336116964959,7.89605328344122,0 98.35335344375579,7.895532208712073,0 98.35318038727564,7.895471616712067,0 98.35272428529986,7.895452105540809,0 98.35209806266231,7.89545936429585,0 98.35183694647009,7.895686206822714,0 98.35155993041623,7.896099724292845,0 98.35173954483709,7.896218048014109,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="038ED663E9427009748B">
+		<name>cover_way2_footpath</name>
+		<LookAt>
+			<longitude>98.35382672322065</longitude>
+			<latitude>7.893406434786718</latitude>
+			<altitude>34.50925425818212</altitude>
+			<heading>17.54689415403282</heading>
+			<tilt>1.40289979413388</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>260.6050565421538</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaC9BUHV5bjkvYm5UTjN0ZlNqbGJiVGFyWTZvWTBXNkxQT0pBREI2WlNXQThoc3UxTWdBeVlPc2t6WkI1VjJGakRUUXdjSVZNc1Q5b0tqR3FzanVaWldKVXNjRm9NaS9RRU5vZHZrRzgyYUZTS0hBWkhwQWxKSTRxdjd3emVSMVNxSlNCR1h1NXRmcmZaZXp5RnF6dlNpbDZJZDhVZ3lwT0NwamxsR3BEZTBxeldzRW00NnZEMFZTZ0hXL2swU1JFL0NBTDNQN1Q0Z1JVQ0lnWExqM0JJanhkRHVVTVZXWncvalpwbHVjSUkyZ2pybjFmS0YyQVNDUks2dWFMR2x3UXc9_0">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaaC9BUHV5bjkvYm5UTjN0ZlNqbGJiVGFyWTZvWTBXNkxQT0pBREI2WlNXQThoc3UxTWdBeVlPc2t6WkI1VjJGakRUUXdjSVZNc1Q5b0tqR3FzanVaWldKVXNjRm9NaS9RRU5vZHZrRzgyYUZTS0hBWkhwQWxKSTRxdjd3emVSMVNxSlNCR1h1NXRmcmZaZXp5RnF6dlNpbDZJZDhVZ3lwT0NwamxsR3BEZTBxeldzRW00NnZEMFZTZ0hXL2swU1JFL0NBTDNQN1Q0Z1JVQ0lnWExqM0JJanhkRHVVTVZXWncvalpwbHVjSUkyZ2pybjFmS0YyQVNDUks2dWFMR2x3UXc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaVFLXzk5RnFpWkwwZ1VtSzgxVndNMmZma1AyU005TUc2SW51NDE0SkVTU1l5b0FLWGlZNFNVaTNwYjVWSmxfcnZpX0xYUFdqdmhabUhuMThCYjE0VlNVYUZsWFdmX29NMWR5UzNFeVZ4MTRGb2FORnVLRTBPdWZhbjJhMzdyT3dqeXRKaUwyTWRwUHVKV1FjaTBzdTM2aTllSFBELUZrWDQtQnJlcTNZTHRxWnhEMGRKSWpCa1U5czJMVmptMWJwM0RYMi0teElNUEhsX2xpNnkwdFppY3h2QUtwdHotRHV4TWNLUzlaZi1jUE5lMU9TYmJGaXVxeWpSam00blJseTYwSHNvNjZ0WTBGZ1FRP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXkyX2Zvb3RwYXRoMSgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiQK_99FqiZL0gUmK81VwM2ffkP2SM9MG6Inu414JESSYyoAKXiY4SUi3pb5VJl_rvi_LXPWjvhZmHn18Bb14VSUaFlXWf_oM1dyS3EyVx14FoaNFuKE0Oufan2a37rOwjytJiL2MdpPuJWQci0su36i9eHPD-FkX4-Breq3YLtqZxD0dJIjBkU9s2LVjm1bp3DX2--xIMPHl_li6y0tZicxvAKptz-DuxMcKS9Zf-cPNe1OSbbFiuqyjRjm4nRly60Hso66tY0FgQQ?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaak91bmtOK0w5MXlxdFpZVWp6Yk9kcDVndGhFNE1vSVQ2elZjSDVmYm1ZbDAwcXZ3MWFDblBtQ0ozT25jZ1BTakhxc3JnTnJKNFZMN3dqRVZsMEkrQUZUbGkxdHN5dlhqT1FCWU1ZMDJMaWtNcHZDa1Fza1dmb3ptU3p4NkxjdGZSZWRHazFoTyt6TmhqRFgxZzVIVTQ3Y2tBcERiODN3cGlNaXpER1FZWEg3YWk2M2tyLzJKTHRDU0M1bFdJSDJ6K1QzT25nUXoyU0M5MHFWb0tCY25CRUlrTTYydm5pblFCNFJhYnJoQjh4dDZQTCtQV0lUYXhiTGt3QldVOXNDODg9">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaak91bmtOK0w5MXlxdFpZVWp6Yk9kcDVndGhFNE1vSVQ2elZjSDVmYm1ZbDAwcXZ3MWFDblBtQ0ozT25jZ1BTakhxc3JnTnJKNFZMN3dqRVZsMEkrQUZUbGkxdHN5dlhqT1FCWU1ZMDJMaWtNcHZDa1Fza1dmb3ptU3p4NkxjdGZSZWRHazFoTyt6TmhqRFgxZzVIVTQ3Y2tBcERiODN3cGlNaXpER1FZWEg3YWk2M2tyLzJKTHRDU0M1bFdJSDJ6K1QzT25nUXoyU0M5MHFWb0tCY25CRUlrTTYydm5pblFCNFJhYnJoQjh4dDZQTCtQV0lUYXhiTGt3QldVOXNDODg9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaakZDc0l4ekM4eUFhZlZyTjJNWG0wYjlTNzFjejl6Q2diWmpFNHF1WjdpRlVwam02TWs3RlZ2MWZaZHIyQ2FZLWxHZ2JVS0NKdEVPVkMzUjJlX1hsRl96TkR3WlhEb2J2YlhSZWZBOWdRdEpLQnVneHBTelc3YTU3RGpDcl9WLW9QR0RVdU9IZ3FGRU9qWVJGd21OeXJwN3BpZi1OTDVHYWdiVkw4aTY3WEpwMkhKZ1VxcFFGSWdQbGYxbmNxem45bHY3VUowZnZDcm5pbC1WUnA3cy1BY0d6WFlHakZmUUdRckgyTEpLU1pNZ0ZHcmptQVhOVWZ3bTVTZGlaUWlDLVFLRHhVRkFxZDJFUkwwP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXkyX2Zvb3RwYXRoMigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjFCsIxzC8yAafVrN2MXm0b9S71cz9zCgbZjE4quZ7iFUpjm6Mk7FVv1fZdr2CaY-lGgbUKCJtEOVC3R2e_XlF_zNDwZXDobvbXRefA9gQtJKBugxpSzW7a57DjCr_V-oPGDUuOHgqFEOjYRFwmNyrp7pif-NL5GagbVL8i67XJp2HJgUqpQFIgPlf1ncqzn9lv7UJ0fvCrnil-VRp7s-AcGzXYGjFfQGQrH2LJKSZMgFGrjmAXNUfwm5SdiZQiC-QKDxUFAqd2ERL0?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35380650116294,7.895731861081254,0 98.35386291703999,7.895658372289292,0 98.35374086528732,7.895545718876982,0 98.35368897293615,7.895421948395151,0 98.35368074240105,7.89528244669582,0 98.35371265802767,7.895146564083531,0 98.35401462518375,7.89463607166214,0 98.35396444642301,7.894614776976333,0 98.35417408664179,7.894279719293248,0 98.35422462936867,7.894083725263669,0 98.35423206001758,7.893934453305496,0 98.35418512003675,7.893743147779344,0 98.35409684082029,7.8935811629866,0 98.3540015558943,7.893428042791854,0 98.35383716367244,7.893174508567045,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0B8B5EDFA042700A1F44">
+		<name>cover_way3_gate_sportscomplex</name>
+		<LookAt>
+			<longitude>98.35339505248481</longitude>
+			<latitude>7.895235782309446</latitude>
+			<altitude>32.69917407914297</altitude>
+			<heading>17.5468348444858</heading>
+			<tilt>1.402900192292333</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>262.4156674265396</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ1Z3QW4yK3c5amphUkU5RmxXNVdHVzJQV0JSNGdoSDVSdUppQlNLdkVnYmt2NUFxZUhiUnlFVEFkSGdjQmNvT1ZDR2FEcGNvWTBLTE5ZUnBDQTZFdE9ocUhjQ0E3L2hKaHkrL0U5bEJXNG9IcTVPbjExNjlReW52akZUUVB1V1ZWd29xenpYb1JLZThxVjN0eldGZWlaK1RvR0FoY0dEN0ZQa24zY0xIVGhhdVFUZzc3OCtHbS9tTXNuWmJOTzF2akl3Q0xHVzJaQXZ6YVdHQ3p6azRZYW56czFRTXBvTkh3UnVmTW5GVVFEQSs0YVZESkdZeEhpUTN5SkU3dmhpcXc9">
+				<ex:extension>base64;IpoFCpcFCosCEogCQUJrSkFaZ1Z3QW4yK3c5amphUkU5RmxXNVdHVzJQV0JSNGdoSDVSdUppQlNLdkVnYmt2NUFxZUhiUnlFVEFkSGdjQmNvT1ZDR2FEcGNvWTBLTE5ZUnBDQTZFdE9ocUhjQ0E3L2hKaHkrL0U5bEJXNG9IcTVPbjExNjlReW52akZUUVB1V1ZWd29xenpYb1JLZThxVjN0eldGZWlaK1RvR0FoY0dEN0ZQa24zY0xIVGhhdVFUZzc3OCtHbS9tTXNuWmJOTzF2akl3Q0xHVzJaQXZ6YVdHQ3p6azRZYW56czFRTXBvTkh3UnVmTW5GVVFEQSs0YVZESkdZeEhpUTN5SkU3dmhpcXc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaUo3NXdVTDdSZHA1NnIwNk4wLVk1V2dSNEgwUzdreTdxT1hLY0t3Zml1NV9mSXFNcms2OEpmczVHUmxYUHk4OG53ZmNZUnRKWnVfcG55V1ItVEJCZlk0MlN4bF9WQlVFVzhEaGhMLTd2VHFiTnUtNk1PbDBEaFVRRWJlSHRjZ2lNOWpRLW9PNWdGYXRoNENoZFVPQWMzbWQxc1loNGJPSjZyak1fT3BzakFnbFk2NDNKbWtuZzBEN1pBeHlMVFhSajdaaU9GSllhVmhobjdWTDJldmxUV2pVOGRQVHkzNWNiTTVzMS1hWWVweGFFR2NEX0sxNXhIRS1zb01TcnNEQkk5dzNQYm5PeF9oSGx0P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Gh1jb3Zlcl93YXkzX2dhdGVfc3BvcnRzY29tcGxleCgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiJ75wUL7Rdp56r06N0-Y5WgR4H0S7ky7qOXKcKwfiu5_fIqMrk68Jfs5GRlXPy88nwfcYRtJZu_pnyWR-TBBfY42Sxl_VBUEW8DhhL-7vTqbNu-6MOl0DhUQEbeHtcgiM9jQ-oO5gFath4ChdUOAc3md1sYh4bOJ6rjM_OpsjAglY643Jmkng0D7ZAxyLTXRj7ZiOFJYaVhhn7VL2evlTWjU8dPTy35cbM5s1-aYepxaEGcD_K15xHE-soMSrsDBI9w3PbnOx_hHlt?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35371159430964,7.895151588534588,0 98.35378516765782,7.895181409764936,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="093302C0854270154746">
+		<name>cover_way4_gate_studentdorm</name>
+		<LookAt>
+			<longitude>98.35415649104365</longitude>
+			<latitude>7.893074797349966</latitude>
+			<altitude>35.22358972505427</altitude>
+			<heading>42.30148384240641</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>218.1281191682865</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaDh5K3BhZUs5R25qdEk4Wis5dDNCSTVGQVNkTU1JV2hiQXFCbWNGbWVjTlBpY20rZHAxSXVqWUVoUG9CeHprMU9GSGM2U3BlT0xHSklJVS9UVUh4ZUZ5VGJNblZKNTdXUzN5KzRydGVCaHFCMDc5RStPUG9ZdityWnlFcmFEVGtDUThwWGI5ZHI1NlFubTR0SVJuZEptUzByUlRIbGt2bDEybXptUTJ2TkRiNmg5UlBsOFJUVXZFRnRDQUVhNGM0d2lXSExCTTJXSTluankwazJ5ZDMvOTFraXcvV0JBcEJDNjEvOTAzUDUraEcxdDRTNEtocEN1QmwvbDBVUzNPK0E9">
+				<ex:extension>base64;IpgFCpUFCosCEogCQUJrSkFaaDh5K3BhZUs5R25qdEk4Wis5dDNCSTVGQVNkTU1JV2hiQXFCbWNGbWVjTlBpY20rZHAxSXVqWUVoUG9CeHprMU9GSGM2U3BlT0xHSklJVS9UVUh4ZUZ5VGJNblZKNTdXUzN5KzRydGVCaHFCMDc5RStPUG9ZdityWnlFcmFEVGtDUThwWGI5ZHI1NlFubTR0SVJuZEptUzByUlRIbGt2bDEybXptUTJ2TkRiNmg5UlBsOFJUVXZFRnRDQUVhNGM0d2lXSExCTTJXSTluankwazJ5ZDMvOTFraXcvV0JBcEJDNjEvOTAzUDUraEcxdDRTNEtocEN1QmwvbDBVUzNPK0E9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaXBUOV96WEFMY041eEpZUmdEZndoSU9ubW8tdHBuNVpPRkhqM1hNRzMtSVd0dFdKLUh6N3JwMW1EeHBBVGV3NGlVYWxkejZBaHJSWGhQTzhiQ0MtaFM1Y3JmQnBOWjU2ZFBiNkVzX0QwTHlhRHZRUWd1YzdkSVU1NjVoU0ZQOWJ4MnFvY184Z2FLSXhZQlhLTmxFcWNldGlIdmRZN0gzZ1VuOEVrS1hfcmc4c3VYYzBGeHhCNFBoeFRSdDE4WC1YMFlpZkhHbVdnTmU5emNsQnNyYWhiNUkyZ3NYbnNXTVIteWZ2MkNCX1hGbWJCRktUSGNmNkhYUXhMNndxR3RVc2tPOGdBMkxUZ3ZYOEdoP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghtjb3Zlcl93YXk0X2dhdGVfc3R1ZGVudGRvcm0oAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZipT9_zXALcN5xJYRgDfwhIOnmo-tpn5ZOFHj3XMG3-IWttWJ-Hz7rp1mDxpATew4iUaldz6AhrRXhPO8bCC-hS5crfBpNZ56dPb6Es_D0LyaDvQQguc7dIU565hSFP9bx2qoc_8gaKIxYBXKNlEqcetiHvdY7H3gUn8EkKX_rg8suXc0FxxB4PhxTRt18X-X0YifHGmWgNe9zclBsrahb5I2gsXnsWMR-yfv2CB_XFmbBFKTHcf6HXQxL6wqGtUskO8gA2LTgvX8Gh?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35383543006313,7.893177684415612,0 98.35456664602576,7.892730221848385,0 98.35454752891742,7.892687155847062,0 98.35462850872152,7.892630608085629,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="028B6A079D42701843CC">
+		<name>cover_way5_footpath</name>
+		<LookAt>
+			<longitude>98.35211878151962</longitude>
+			<latitude>7.892664155374153</latitude>
+			<altitude>35.49400410089559</altitude>
+			<heading>39.07838468286367</heading>
+			<tilt>0.1928196540778748</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>216.0418107395162</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaanFITms2d0U2eWFWVEFxd3R3UmtHblFsTyt5dlJPR0lzZ3czbWVZVTByekMraWV6VjNmV2dnY2hTWE1BMHRzZVFSa1c2L2llSnpVdE0wT1QwT3VXOUhsblhibWMwZEJnN3JjT29SQk82VFFocG10aXhHOFl6M05yT1JQVjgwTGYrSVFVSmQ4Ujh3WDBDeWNsSE9NV0puTVRHRXVGNW92b2hjam1zZkVmZ3EyTmVZcmZobGliOGhCaGxuZ041UzUxaGhoWFo4ZGhXQUtWMENJQ1dmVmg0eGxJU1Q2VTJnREY5UmZiT2luZ3BEaG9lUnhHTk4wSitxeUU4cFlkQ1hkVTQ9_0">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaanFITms2d0U2eWFWVEFxd3R3UmtHblFsTyt5dlJPR0lzZ3czbWVZVTByekMraWV6VjNmV2dnY2hTWE1BMHRzZVFSa1c2L2llSnpVdE0wT1QwT3VXOUhsblhibWMwZEJnN3JjT29SQk82VFFocG10aXhHOFl6M05yT1JQVjgwTGYrSVFVSmQ4Ujh3WDBDeWNsSE9NV0puTVRHRXVGNW92b2hjam1zZkVmZ3EyTmVZcmZobGliOGhCaGxuZ041UzUxaGhoWFo4ZGhXQUtWMENJQ1dmVmg0eGxJU1Q2VTJnREY5UmZiT2luZ3BEaG9lUnhHTk4wSitxeUU4cFlkQ1hkVTQ9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaGlqWjZYa0hqQWR6R2xoUERTbldJVG1sUGlta2dCbWJ1TWJkNGlhTnloaUxPaFJPMFF1OTFFa1ZJQ0xNeWl1azJsSGxGNTZadDhJaWx5VTJCR2lvZTFfWUo1MTVwT3dmc3RrWWxCREZzTklXSC1aMk9xSXM0WDRENVluYXNsQmF2MDZMUDRKajFRanozTDdlZWFDSjVMMmFnSEhDMDZxNU56aHFmU2JDSTgtVlF0VC0tZ3Y0S2ZxY0hoeUJQVkZrc3FFNk1QaWtHakRJZWFPQXFpVEpSZ0lueGRKeUVNclREQmpYTXJoZXZycl9nVGVVV083LXZtREJTRzdZa1BCZWRHX3dGNzFEMThWRGlBP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXk1X2Zvb3RwYXRoMSgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhijZ6XkHjAdzGlhPDSnWITmlPimkgBmbuMbd4iaNyhiLOhRO0Qu91EkVICLMyiuk2lHlF56Zt8IilyU2BGioe1_YJ515pOwfstkYlBDFsNIWH-Z2OqIs4X4D5YnaslBav06LP4Jj1Qjz3L7eeaCJ5L2agHHC06q5NzhqfSbCI8-VQtT--gv4KfqcHhyBPVFksqE6MPikGjDIeaOAqiTJRgInxdJyEMrTDBjXMrhevrr_gTeUWO7-vmDBSG7YkPBedG_wF71D18VDiA?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaFppM1E2Z2ZpU09yWktGWnRQU28rSEd4c0RrY2M4ZkYyWDJhdmhpRU9SSzZPQTVDNlcxMnNrc2VpWUZjNjJoWW1JeHJpQVZSVnJPL2k4WFZBOUpqeU9RNkhYZEhTOUtxVzVaRjZ5L1pyVnZRamJVVy83eXBVL2VQZXloUnJlZUF4eWp6anJ6UlpLZFJVUVVFZ3ZsY3h5UUZoOHBaWUl1MXFmUlVkZ3NVY0puY1dLazQ3RHZhTk9QYVdoOU1IY2QzakZ2N3ZPVUVEZFV5OHR4WldsblE3dlZCR1dMampKM2Z0TU54NUZnaEFLYUZMejEyckVSZ3lIOWVJZkpyT2xQMGc9">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaaFppM1E2Z2ZpU09yWktGWnRQU28rSEd4c0RrY2M4ZkYyWDJhdmhpRU9SSzZPQTVDNlcxMnNrc2VpWUZjNjJoWW1JeHJpQVZSVnJPL2k4WFZBOUpqeU9RNkhYZEhTOUtxVzVaRjZ5L1pyVnZRamJVVy83eXBVL2VQZXloUnJlZUF4eWp6anJ6UlpLZFJVUVVFZ3ZsY3h5UUZoOHBaWUl1MXFmUlVkZ3NVY0puY1dLazQ3RHZhTk9QYVdoOU1IY2QzakZ2N3ZPVUVEZFV5OHR4WldsblE3dlZCR1dMampKM2Z0TU54NUZnaEFLYUZMejEyckVSZ3lIOWVJZkpyT2xQMGc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaVA5RTNWRjlJWmJlWjhqU2Jid0Jtc1lTbWZCbjA0Qm1JX1l1dUJTTUhQZGRLRUpmcWtpV1d1UzI3NUZsVkR1T1B0bmZTaG1sNmE4bkZvcGp6ajY4aFUyRFNOc1pmTEVFaVJkSTZiRm1HcTR0RTItcGtSbnc4a004eVhfVU9uYlpyZE9wQ3FhME1XdkFOcjFUdkdWZkJocnBoUzIySGNIUjZhYmlfOHhqRTZXVEZRaUZ0V19hWkx4SGpuNmtBUFJQelIxVFRvOERId3c5OWpwSm92M3dGRzZaWTV0LUphalFTNWU4UXJtWEVZeEUwT0FIZjFkYXlYUWUxQmJKbVVqc2I3akt4QUNZbzhNeUdGP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXk1X2Zvb3RwYXRoMigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiP9E3VF9IZbeZ8jSbbwBmsYSmfBn04BmI_YuuBSMHPddKEJfqkiWWuS275FlVDuOPtnfShml6a8nFopjzj68hU2DSNsZfLEEiRdI6bFmGq4tE2-pkRnw8kM8yX_UOnbZrdOpCqa0MWvANr1TvGVfBhrphS22HcHR6abi_8xjE6WTFQiFtW_aZLxHjn6kAPRPzR1TTo8DHww99jpJov3wFG6ZY5t-JajQS5e8QrmXEYxE0OAHf1dayXQe1BbJmUjsb7jKxACYo8MyGF?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35367117508584,7.892991399581502,0 98.35352746603937,7.892883009403787,0 98.35314001877418,7.89278299769069,0 98.3523088523762,7.892640975131925,0 98.35197608252052,7.892668243598322,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="04CE14CE9242701CBBF0">
+		<name>cover_way6_footpath_facultyhousing</name>
+		<LookAt>
+			<longitude>98.35143755176334</longitude>
+			<latitude>7.892463989119373</latitude>
+			<altitude>38.08405486035012</altitude>
+			<heading>23.50109915452424</heading>
+			<tilt>6.687908091228809</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>490.3846012637952</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaXl2Y3gxd1o5b0NIRHREREw1M212RU54WjNBMVVVL0MwM00xREhCTlFWUS80UFhCOWNZdjFnV3NFQ0lNUzkwWnBmQmNkSFFIbU1tU1JlNFJsUjlZSXZnNWFUZGFQWC9SUnZYbVg3clBQZ1czWld2RHRycVpwVXBETEQ2Nm95aWhqQUpmeVhjYnMyeDFZZDR3ZDdwdTB0TTRNeW5lRUxpZWlFWlVRU2pZVG93U2c1cXBHQm9NTy9nZTFiMkcrVWlWUnFTblhZa0lKQjNuQXhkN29PMTlWZzMrazFmRllZNlJzeVpTeDFqYk9xalVhZkFYNEprb2VTTk9RL24vUnV2OWM9_0">
+				<ex:extension>base64;IqAFCp0FCosCEogCQUJrSkFaaXl2Y3gxd1o5b0NIRHREREw1M212RU54WjNBMVVVL0MwM00xREhCTlFWUS80UFhCOWNZdjFnV3NFQ0lNUzkwWnBmQmNkSFFIbU1tU1JlNFJsUjlZSXZnNWFUZGFQWC9SUnZYbVg3clBQZ1czWld2RHRycVpwVXBETEQ2Nm95aWhqQUpmeVhjYnMyeDFZZDR3ZDdwdTB0TTRNeW5lRUxpZWlFWlVRU2pZVG93U2c1cXBHQm9NTy9nZTFiMkcrVWlWUnFTblhZa0lKQjNuQXhkN29PMTlWZzMrazFmRllZNlJzeVpTeDFqYk9xalVhZkFYNEprb2VTTk9RL24vUnV2OWM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaExfWDJDYjNYZFRDTFRKYzZwZUZVSDVBbWtybUxxTjlzaE5BYzVSaDNZSk1hRGZ5QXl1UkRlSTB2VWplbWNQdWtxb3AxUkFYazB4TERNbmUySjYxUllZY1lQZUFzRzBiZ0pkNTdFUWtONEVSd2ZDZzY2enpjQVZFNFJuUGJVN0JRaFRpTjVqLUhaTUJyb1Y2UTlRcU9DYzlPMllVcnYzd3NxQ2pqM1RXX3pnbld4S2NBSWdEWXBDNVBaWlN2RF8wN2FqNUJqd2o5dDM0MTZoUkVTSlNKN1MtTjBZemNYRXZmZkR6NDU3WFRVcERKcHVXQV9hbXc0Tl9xZTJ1RjhSTzlzRVBNNXhVNkVNdEx3P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GiNjb3Zlcl93YXk2X2Zvb3RwYXRoX2ZhY3VsdHlob3VzaW5nMSgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhL_X2Cb3XdTCLTJc6peFUH5AmkrmLqN9shNAc5Rh3YJMaDfyAyuRDeI0vUjemcPukqop1RAXk0xLDMne2J61RYYcYPeAsG0bgJd57EQkN4ERwfCg66zzcAVE4RnPbU7BQhTiN5j-HZMBroV6Q9QqOCc9O2YUrv3wsqCjj3TW_zgnWxKcAIgDYpC5PZZSvD_07aj5Bjwj9t3416hRESJSJ7S-N0YzcXEvffDz457XTUpDJpuWA_amw4N_qe2uF8RO9sEPM5xU6EMtLw?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaUJrOWlhMkRnMTdPeERLRXN1TzRHSVRuN3pOME52K2F3bVczOWZGdGxoRElnQU16azVFQkNPeUxiSHAvd1lDeThKRnlDaWdKMFJLYm05VGExZVdVM0pod0IvKzJpWVNQWFg4ZVdhb0s1bm1FYU9pK1FGdGxQQTdIVXpoa2dkTXI1NGY4cmNYSE85dEY0WUpsK2tHeXUxNllRZi9RUXh2WGd1alJXM2RLNGp0NHdBQVV5b2pTT09ZNFRNVDlhVDJzMERIdFI4SGczRlNFK2RlQm9GVXA3T0FSR2NzUGtRbm1LQ2pLUWRHMGs2dVFCbXZGN3RBWW1TOTRIYng2ZEZCa1k9">
+				<ex:extension>base64;IqAFCp0FCosCEogCQUJrSkFaaUJrOWlhMkRnMTdPeERLRXN1TzRHSVRuN3pOME52K2F3bVczOWZGdGxoRElnQU16azVFQkNPeUxiSHAvd1lDeThKRnlDaWdKMFJLYm05VGExZVdVM0pod0IvKzJpWVNQWFg4ZVdhb0s1bm1FYU9pK1FGdGxQQTdIVXpoa2dkTXI1NGY4cmNYSE85dEY0WUpsK2tHeXUxNllRZi9RUXh2WGd1alJXM2RLNGp0NHdBQVV5b2pTT09ZNFRNVDlhVDJzMERIdFI4SGczRlNFK2RlQm9GVXA3T0FSR2NzUGtRbm1LQ2pLUWRHMGs2dVFCbXZGN3RBWW1TOTRIYng2ZEZCa1k9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaam9adVUtbXN2RF95YW1zdkdFc3FoWmdjYWFUUFlTLVJzQkZpSi1uMG12R2JBNV85bGlWSFdVUmpkbTJCdklPTjdnSEhsNWdYSjU5Z2RhdmN2U0lrVmRxSFZmSmRTT1RhS08yQmZaU2o0ZndSWUxJY2JTMVdYMlljQkJBdElqcWwwYklrbm1JNTRya1o1NklYdk1hVGNFNlNnZU9mV01MNkNHUG1BYnA2OFhSRG9SbUpQWEhUN1o4aDlweVNwTG5oQmxYOUxUa3duSWFlRTRQYmhMR2J4TDZPay02dVo5UkpNcWl4UktzMzg3WHQ2cUM3MC1PRm1BVS00eTM1c2pzcjJCYzl4QTgzMzMyamdVP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GiNjb3Zlcl93YXk2X2Zvb3RwYXRoX2ZhY3VsdHlob3VzaW5nMigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjoZuU-msvD_yamsvGEsqhZgcaaTPYS-RsBFiJ-n0mvGbA5_9liVHWURjdm2BvION7gHHl5gXJ59gdavcvSIkVdqHVfJdSOTaKO2BfZSj4fwRYLIcbS1WX2YcBBAtIjql0bIknmI54rkZ56IXvMaTcE6SgeOfWML6CGPmAbp68XRDoRmJPXHT7Z8h9pySpLnhBlX9LTkwnIaeE4PbhLGbxL6Ok-6uZ9RJMqixRKs387Xt6qC70-OFmAU-4y35sjsr2Bc9xA83332jgU?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35196224903513,7.892299334537208,0 98.35177662791793,7.892060970769664,0 98.35150279956154,7.891889237772126,0 98.35141425740917,7.891607047013744,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0209D4703D4270301629">
+		<name>cover_way7_Pond</name>
+		<LookAt>
+			<longitude>98.35156312965758</longitude>
+			<latitude>7.89259982617957</latitude>
+			<altitude>37.55866141939227</altitude>
+			<heading>23.50108338334865</heading>
+			<tilt>6.687622747685388</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>217.9209577852089</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaamhuTTdWTy85RXJYeUcvcHREWHU3WS9NNUZSaVB5aGljSDR1M1BzNCtvQUVYb0V1NGRkcXBiK1cxcStrUGRpTWpXWTMvZjFzYjQyUTVtNzY4aHF4WTBxcmNxUE9kU0Yzc3hmanFiYysrTm9adGV0VW5UdlcvRXRrYWY2ZWhRbFh4RXlNeTQ2NkJDYUJoWmlIYjF1TXYvb3hZakFVbWkwZFpQLy9lUHpEYkxYb2lnTVYyeTkvSFR3M3NlN0h1eVVkaXMya3ZuSW0zUU5zT2lKMm5MQUJPUFdrNG5uTHV3dWpCTmJLRFZaaTZsZzJaZ1RSeDQxN25TVFFxbk1Rck1zb3M9">
+				<ex:extension>base64;IowFCokFCosCEogCQUJrSkFaamhuTTdWTy85RXJYeUcvcHREWHU3WS9NNUZSaVB5aGljSDR1M1BzNCtvQUVYb0V1NGRkcXBiK1cxcStrUGRpTWpXWTMvZjFzYjQyUTVtNzY4aHF4WTBxcmNxUE9kU0Yzc3hmanFiYysrTm9adGV0VW5UdlcvRXRrYWY2ZWhRbFh4RXlNeTQ2NkJDYUJoWmlIYjF1TXYvb3hZakFVbWkwZFpQLy9lUHpEYkxYb2lnTVYyeTkvSFR3M3NlN0h1eVVkaXMya3ZuSW0zUU5zT2lKMm5MQUJPUFdrNG5uTHV3dWpCTmJLRFZaaTZsZzJaZ1RSeDQxN25TVFFxbk1Rck1zb3M9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaHNYU2RaM2stdFp3Sm1BdTFGdTgxenNGQndwR3J0MGpzRGpvZmdvN1hhc3NGOUw3ZlpVMWRCMFRqZmR1NTY4YlFTN1hBMF9PVXVQamphT2RzSmxoTFNEU1dHX0VnQ2tHckVBdW5nRUNrWW5lY1IxVklMcnpIdWxpcGRqeF9OdG5rb0tzODlwRzFpaXI4SmhDd0RFcGxjMnA1SC1oQlE2SU5JVEd1bTM4U1M3UUNiLXlFZ0lqQUFzeUZnaVBDRTlOQ25yUzJzOExwbDNsd0RQdGlHUWg1TUpGcC1rSDh3dXZCTHFDWk5aQUNFNzNBZnpwUW96dXdQZGd6YkV5empxSldMTnhrZHAzMmRlaXUxP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Gg9jb3Zlcl93YXk3X1BvbmQoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhsXSdZ3k-tZwJmAu1Fu81zsFBwpGrt0jsDjofgo7XassF9L7fZU1dB0Tjfdu568bQS7XA0_OUuPjjaOdsJlhLSDSWG_EgCkGrEAungECkYnecR1VILrzHulipdjx_NtnkoKs89pG1iir8JhCwDEplc2p5H-hBQ6INITGum38SS7QCb-yEgIjAAsyFgiPCE9NCnrS2s8Lpl3lwDPtiGQh5MJFp-kH8wuvBLqCZNZACE73AfzpQozuwPdgzbEyzjqJWLNxkdp32deiu1?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35167110718626,7.89271837862012,0 98.35156233587797,7.892564110703655,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="02AB583BA04270326144">
+		<name>cover_way8_footpath</name>
+		<LookAt>
+			<longitude>98.3511339938479</longitude>
+			<latitude>7.894187445780047</latitude>
+			<altitude>41.98903335611427</altitude>
+			<heading>23.50105202194566</heading>
+			<tilt>6.687922184541835</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>503.8423962008529</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ2hZL2w1SGNqSGZlOFdRYTNhYzhQRFJGckt1cFhKVDVBb1ZSaFIxTGh6OWhJOHdWRnZHckduQ0pJc0hMbUNSd1JXSUFuWDZuMUUxRjRSdXpoSmJkZTFGa09SVC9iT1JObmpCVmpMaEhkMDlxOVgzT3ozUStDc05NSjRDcXY0QWV6MDVMYndPOWRJNXdPSzNaSng2bW9CUDlXaWtJVjFVSG1kQ2I2LzVleSsvaGt0c2xobGZLczFuWDhtbEY5SjQvNHpJZSsvd21wNnpiK0h3NjFZanlzZVpDbmN0SFNsRER1Vlg1QmJlUklPcG83QzZjblplVHlFaWFxdk82UjdvYXM9_0">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaZ2hZL2w1SGNqSGZlOFdRYTNhYzhQRFJGckt1cFhKVDVBb1ZSaFIxTGh6OWhJOHdWRnZHckduQ0pJc0hMbUNSd1JXSUFuWDZuMUUxRjRSdXpoSmJkZTFGa09SVC9iT1JObmpCVmpMaEhkMDlxOVgzT3ozUStDc05NSjRDcXY0QWV6MDVMYndPOWRJNXdPSzNaSng2bW9CUDlXaWtJVjFVSG1kQ2I2LzVleSsvaGt0c2xobGZLczFuWDhtbEY5SjQvNHpJZSsvd21wNnpiK0h3NjFZanlzZVpDbmN0SFNsRER1Vlg1QmJlUklPcG83QzZjblplVHlFaWFxdk82UjdvYXM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaDhNdGxKZW81Z0gybE85QkxNYWFsak03eGs0U2ZKaklOelgtckhZTjRJbklGLVo4elBoR2FlZThUdjlUa1dJRkxlUldPTTRIM3hOd0otTmlNT1R4Wm1KQnlqaGctNUZtVFpIbVNUTl80R3JyUW0wTUFrM0dvdHhfVlhYS1laUktsT0I5Z2ZvY3ZiQVd1MURjS05UM2ZKNW1wRDVEaHZWLU5EdXhEY2dBTmtYQmE3eUxVamc5Q19CNEhQTm1ra3JHMV9aMGNRZlM4YTBOeUQ2a1V3eEhJQktYR25FNXBhMm85c3p5ekVUMDB6VS1rVTlZQk9lS1p6Y1FxVmo1SGxDeW10MUZsLVNQNlV0MU5mP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXk4X2Zvb3RwYXRoMSgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZh8MtlJeo5gH2lO9BLMaaljM7xk4SfJjINzX-rHYN4InIF-Z8zPhGaee8Tv9TkWIFLeRWOM4H3xNwJ-NiMOTxZmJByjhg-5FmTZHmSTN_4GrrQm0MAk3Gotx_VXXKYZRKlOB9gfocvbAWu1DcKNT3fJ5mpD5DhvV-NDuxDcgANkXBa7yLUjg9C_B4HPNmkkrG1_Z0cQfS8a0NyD6kUwxHIBKXGnE5pa2o9szyzET00zU-kU9YBOeKZzcQqVj5HlCymt1Fl-SP6Ut1Nf?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaakZoNDdXM3lrVkVJeGRuanVYQmRSS2UrNkJOUjZnYStIRDNsMHhkZnphOS9VeGJEMnBzZkJ5WGtYRXRvd1NYdGpaV0k4L1hINXEyMEwvcGh0WkVlME15RnRwL0hiYjJYL1VTZEZhblZiUVVEVmNJUWxYY3dNcCsyOXJTdXJIVTZvejllUlV3czVrSTYxdHJ4cmpFekFJaWNKM1FVaEEwYlhEdVFJWDVsQnFOV3RnbWpSQ0pDVUVrdU9WOEQxeHZXdFA4c1VIczZ6VHRsOG13aU1GOVpURFFienBYaUdyc1JUVlZBaDM5a2dHbGNjV1NzRWE1bFA5aEVSK2hRMnZadnc9">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaakZoNDdXM3lrVkVJeGRuanVYQmRSS2UrNkJOUjZnYStIRDNsMHhkZnphOS9VeGJEMnBzZkJ5WGtYRXRvd1NYdGpaV0k4L1hINXEyMEwvcGh0WkVlME15RnRwL0hiYjJYL1VTZEZhblZiUVVEVmNJUWxYY3dNcCsyOXJTdXJIVTZvejllUlV3czVrSTYxdHJ4cmpFekFJaWNKM1FVaEEwYlhEdVFJWDVsQnFOV3RnbWpSQ0pDVUVrdU9WOEQxeHZXdFA4c1VIczZ6VHRsOG13aU1GOVpURFFienBYaUdyc1JUVlZBaDM5a2dHbGNjV1NzRWE1bFA5aEVSK2hRMnZadnc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaDMtQVJyOWUtbWd0UnlzTWVlWF90Mjd5RXlrSC15SzFQdjJrcGRPLVNKaHpKeEg0eW9JNUswSEJTM0VSQnkybXdMWHNDblQzZUJZNk9HMzZMT0x4eFEwTTItdXFJa1YzMlU1SFJFSmhxUjctWHdZRWlhaDQ4Sm9Cb0VnbVFQNkJBNW5zem00d3c4RW9LQVFuSVhRc01SOE14Yjdfd0VQNEVtWmxXZGRSVzlVSlUzQW1xNmo4WjNLdTVSY1N2bF9uVDAwVkNLdC04NEhRY0s2WjhuaFM1MDVIMFc0ZzF5MlVoZ05xWDdoUVV5bFRGV1hKM1drN29iWFBpTjc1aVdxejhHLUM1SGh2TlBHbDNNP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXk4X2Zvb3RwYXRoMigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZh3-ARr9e-mgtRysMeeX_t27yEykH-yK1Pv2kpdO-SJhzJxH4yoI5K0HBS3ERBy2mwLXsCnT3eBY6OG36LOLxxQ0M2-uqIkV32U5HREJhqR7-XwYEiah48JoBoEgmQP6BA5nszm4ww8EoKAQnIXQsMR8Mxb7_wEP4EmZlWddRW9UJU3Amq6j8Z3Ku5RcSvl_nT00VCKt-84HQcK6Z8nhS505H0W4g1y2UhgNqX7hQUylTFWXJ3Wk7obXPiN75iWqz8G-C5HhvNPGl3M?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35064937659416,7.892645287754041,0 98.35067166739304,7.892862256143674,0 98.35071446595965,7.89308777073797,0 98.35145621884394,7.894582556119676,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="04DFA03503427045AE64">
+		<name>cover_way9_corridor</name>
+		<LookAt>
+			<longitude>98.353304096824</longitude>
+			<latitude>7.893790334201047</latitude>
+			<altitude>36.40296561840998</altitude>
+			<heading>14.19084378674849</heading>
+			<tilt>0.1369063962563606</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>145.1560666527803</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaWEzTUIvbDJYald0S1dzUEdwQk9xVzZLMGUrOVZrTlZUa3BrQVc0clVSSFVXYVZlRFpHTlVlV2EzbFE3bVlHMnZ4RGpneHlZY3lkaXM4MndHSG1KQUUyU0M3ZnpSbGo5SWY1MkJVQzhtWEUzUmtCU2V0TkhtWGt5WmtuZUNGcHhvR3A2aVdTSE9jdE1Bb0hxT0NwVVBGNDNqcG1VWGtsUmV3UHBMSFBZNzhueWtIZVZJazRtSTRlRy9FekxHT2pnQ0xiUHN6OTViRWNQLzNubnlaSjBIYmhyWWtiNzRTMkN5aW5iWDY5bTVEYkpOZHRUOGlsUUszVUo5TGgzbWF3Q2s9_0">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaaWEzTUIvbDJYald0S1dzUEdwQk9xVzZLMGUrOVZrTlZUa3BrQVc0clVSSFVXYVZlRFpHTlVlV2EzbFE3bVlHMnZ4RGpneHlZY3lkaXM4MndHSG1KQUUyU0M3ZnpSbGo5SWY1MkJVQzhtWEUzUmtCU2V0TkhtWGt5WmtuZUNGcHhvR3A2aVdTSE9jdE1Bb0hxT0NwVVBGNDNqcG1VWGtsUmV3UHBMSFBZNzhueWtIZVZJazRtSTRlRy9FekxHT2pnQ0xiUHN6OTViRWNQLzNubnlaSjBIYmhyWWtiNzRTMkN5aW5iWDY5bTVEYkpOZHRUOGlsUUszVUo5TGgzbWF3Q2s9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaamVsb05YbF9OTXR1UUNXdlVscVd3bzZtWmcxM0NvUFVqOFM2WVdxY3VrUzJBRTFIZkctSndET3R2ZmZlY0JTLXdiNGFrSFMwTkpNN3k1eU8wQmpfazNGUmk1Vk1pa1FHNHgzZlpqXzlGZTRETmlGNzE1MjFlVDFFckVKSmVCZ25EUmJWWFdfMVozU1M3dWdEZUk3U3dvVnZGT0JTcGtGZDhOcmxMUWJuUElUVEEtNjI1NUFacFZFNGZlNG4yLWVKamhQVi1sb0tOQ2xwYUxMUnlKNnlmSTFEeXBPc2FDcDIyR2JYM2hFOUMtSkc4QVhDRjdLM2ZOaThrMkwzV016dGlwbFVwWi00eGVHaEJQP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXk5X2NvcnJpZG9yMSgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjeloNXl_NMtuQCWvUlqWwo6mZg13CoPUj8S6YWqcukS2AE1HfG-JwDOtvffecBS-wb4akHS0NJM7y5yO0Bj_k3FRi5VMikQG4x3fZj_9Fe4DNiF71521eT1ErEJJeBgnDRbVXW_1Z3SS7ugDeI7SwoVvFOBSpkFd8NrlLQbnPITTA-6255AZpVE4fe4n2-eJjhPV-loKNClpaLLRyJ6yfI1DypOsaCp22GbX3hE9C-JG8AXCF7K3fNi8k2L3WMztiplUpZ-4xeGhBP?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaFNYdm1BVWxmWVBYdTI5Tmgxb3lwS2ZUK1ZUTlE2NmxDSm9iQ1dOUTJqcnd4aVVBQTNtaEVQN0IvTjR0TkVzMkJJOWdyNUs5Qmk1ci9ncWR5T2ZlZHBtdGZMQXRzcDJJazB1MnpsV01iRHorUHdGME9tYXBubkRxOWFGbU8rckJXQVFTUVJnSm1udGZwdGNJQnowZXZWZ0FOcGRwZk9JL0lwWVRBWU5LSVh6RDg3NTZOdWhLc1RrR1Q0bXhUbXNGb1ZtK0VWOHdLVVhMMkh4ZmwwM0cvM00yUkpsdkV3Q1JLYjJjVjVlOTBWMFQwRmFkYmgraEFTbGM4SEw2RS9XMVE9">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaaFNYdm1BVWxmWVBYdTI5Tmgxb3lwS2ZUK1ZUTlE2NmxDSm9iQ1dOUTJqcnd4aVVBQTNtaEVQN0IvTjR0TkVzMkJJOWdyNUs5Qmk1ci9ncWR5T2ZlZHBtdGZMQXRzcDJJazB1MnpsV01iRHorUHdGME9tYXBubkRxOWFGbU8rckJXQVFTUVJnSm1udGZwdGNJQnowZXZWZ0FOcGRwZk9JL0lwWVRBWU5LSVh6RDg3NTZOdWhLc1RrR1Q0bXhUbXNGb1ZtK0VWOHdLVVhMMkh4ZmwwM0cvM00yUkpsdkV3Q1JLYjJjVjVlOTBWMFQwRmFkYmgraEFTbGM4SEw2RS9XMVE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaENXRzRnRE5FelJHSHVRVmhTM2hUalJrZ3FIR2RTZC01bWRyVnZFRUVSUHlMU3p1NGJCSTNzTlVwNkZHOXpOeXV2enF2X2pUdEhFRUtnUkRyN2h2c1ZqLVFQM2N3QUNfUkxDUlJlTWo2Q2pic1daX1g4WkF0SC1IYkhnLU03SFNNTHZaaUt1SDM3cjZDYzVBcUhBeEJvYVEtaHZNRzlEcnNUNE5iSDRsUUl5d1o4Tm9QcnI1U1VaeE5Md2NRNXF4VkQ0QmFEblR6MnZFM19JSEwyRHc2dm1IUE52dWgtN0txT2N2UGYwOXo5ZUlRRGRmRm1nMnhIYTExS2R5eUpZV3dLTjVOOG9fTjZDZzZ1P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXk5X2NvcnJpZG9yMigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhCWG4gDNEzRGHuQVhS3hTjRkgqHGdSd-5mdrVvEEERPyLSzu4bBI3sNUp6FG9zNyuvzqv_jTtHEEKgRDr7hvsVj-QP3cwAC_RLCRReMj6CjbsWZ_X8ZAtH-HbHg-M7HSMLvZiKuH37r6Cc5AqHAxBoaQ-hvMG9DrsT4NbH4lQIywZ8NoPrr5SUZxNLwcQ5qxVD4BaDnTz2vE3_IHL2Dw6vmHPNvuh-7KqOcvPf09z9eIQDdfFmg2xHa11KdyyJYWwKN5N8o_N6Cg6u?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35166861844125,7.894639874912659,0 98.35200506865354,7.894421301840706,0 98.35207250179093,7.89443273870186,0 98.35221655147711,7.894342991577136,0 98.35255540637765,7.894139675580553,0 98.35270633381052,7.89416666973702,0 98.3530438970719,7.893975199913651,0 98.35305834831031,7.894004565198221,0 98.35335742569772,7.893832852377927,0 98.35388705828167,7.893510289233289,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0BA031D18A427053C36C">
+		<name>cover_way10_corridor</name>
+		<LookAt>
+			<longitude>98.35309468313602</longitude>
+			<latitude>7.894728909552196</latitude>
+			<altitude>33.95671495227587</altitude>
+			<heading>14.19083553348169</heading>
+			<tilt>0.1369102694909015</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>326.8366459670506</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaEMyQVNrOHBWdEprSndGenBBcjlVWWZhYnNSZHZyN2tteVRud1FLKzcvejZEV1owc05jdElxbXQxaFkra3g5ZExzV1JkZXFoMlI0VWNueVBlQlI1MXk2TlJGTTVhVHVzUkVMRFVwT1dSMGdSVjRFdkxCTGtFWjc5VTBKc2k0aTBtd1NKVmNXeGM2d2VPTmx4aGJXanM1NzkzZlJUTmNKNHRvYXYwOHhtS1hMTHVoWVlWV2RFeGtUWmI1VC9MQ25vUmhUcnFpNndsaWdkeTB4dEpnSUZGVTVKemQ4RG05aC8xZmtVc2FMNjRHWGVBb080RTVERkFMYXlvKzZJS3JldzA9_0">
+				<ex:extension>base64;IpIFCo8FCosCEogCQUJrSkFaaEMyQVNrOHBWdEprSndGenBBcjlVWWZhYnNSZHZyN2tteVRud1FLKzcvejZEV1owc05jdElxbXQxaFkra3g5ZExzV1JkZXFoMlI0VWNueVBlQlI1MXk2TlJGTTVhVHVzUkVMRFVwT1dSMGdSVjRFdkxCTGtFWjc5VTBKc2k0aTBtd1NKVmNXeGM2d2VPTmx4aGJXanM1NzkzZlJUTmNKNHRvYXYwOHhtS1hMTHVoWVlWV2RFeGtUWmI1VC9MQ25vUmhUcnFpNndsaWdkeTB4dEpnSUZGVTVKemQ4RG05aC8xZmtVc2FMNjRHWGVBb080RTVERkFMYXlvKzZJS3JldzA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaXRBWk9NWThNaEMwLThvSHcwQXY5UlhnLXZJUGQzelQ5R1ZMclViOUNwMW51MEM3UEZPS0l6SUFFVFF4ZU5CZ0ItYUFja3V4N05PVTdhRnBXSjJBVWlKRGFKN1d3NmJJRjluVEYxUEt4LTAwTXdhVEkwaGZyNzg3dzlvUkl1U3NLQ3pNcTI2eU9pOEItOENqeVpKTU1EeXVCRy1oMVBZNTNwOUl3TzNfb1hJelRMZmxVV2VPRVJMYXR3dGRZcTNpQ0V6SlRrVlVsdW1GY1RRY2tZc0RxUWc3dFZnYUFhOHpOdFNfbElaaXZVSVd4TG5rYmNLUFdFLThPTjVVWmxJZmlndUdUQ0wtWmd4aUhBP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhVjb3Zlcl93YXkxMF9jb3JyaWRvcjEoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZitAZOMY8MhC0-8oHw0Av9RXg-vIPd3zT9GVLrUb9Cp1nu0C7PFOKIzIAETQxeNBgB-aAckux7NOU7aFpWJ2AUiJDaJ7Ww6bIF9nTF1PKx-00MwaTI0hfr787w9oRIuSsKCzMq26yOi8B-8CjyZJMMDyuBG-h1PY53p9IwO3_oXIzTLflUWeOERLatwtdYq3iCEzJTkVUlumFcTQckYsDqQg7tVgaAa8zNtS_lIZivUIWxLnkbcKPWE-8ON5UZlIfiguGTCL-ZgxiHA?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ0VPcVBOaVJ2amMzbmVTRjdNNENuNkhhSTJYSFdETE1JT2hTYVdJalpwWlZEV29SeVlwRmJJNmhxeHVrZ0dmRWQ0d3hZRUkyL011c2hrR3ZrTE1hU2ZKd3NtanBRTEw0QndRUEdqek9oQWVtNURuVE9kWXlJY3ZNMVVLbHlVdWNZODVYd1E4MkdGUkthakM0M0R2YmRxSktUaGxVd2FtQWViUENJcXlkQmlZQXFYZnNuL1hhWVRZem81endTQ0I1dDdhUE9WcjMxOFBNVVBnNDY2N0lLdklhM1J2VUs1a04rVzRQQmdjT1g2Wm5GeVBPZVh0ZzIwaFJlUmRNTWdBZ3c9">
+				<ex:extension>base64;IpIFCo8FCosCEogCQUJrSkFaZ0VPcVBOaVJ2amMzbmVTRjdNNENuNkhhSTJYSFdETE1JT2hTYVdJalpwWlZEV29SeVlwRmJJNmhxeHVrZ0dmRWQ0d3hZRUkyL011c2hrR3ZrTE1hU2ZKd3NtanBRTEw0QndRUEdqek9oQWVtNURuVE9kWXlJY3ZNMVVLbHlVdWNZODVYd1E4MkdGUkthakM0M0R2YmRxSktUaGxVd2FtQWViUENJcXlkQmlZQXFYZnNuL1hhWVRZem81endTQ0I1dDdhUE9WcjMxOFBNVVBnNDY2N0lLdklhM1J2VUs1a04rVzRQQmdjT1g2Wm5GeVBPZVh0ZzIwaFJlUmRNTWdBZ3c9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaXlZQmo2TnpxR1loZ3k4UWRhbmJrck1iYlNKdWZ3aEhicmFXZlFqM2FYSmtUcEdObldNQ0g3Ymdtek4zYlBJTTY1a3hsQ05fWnVjWVhPVlpOdDJxelZGY0JjVUdzR2lSNXhiUXdaNTJLUVdzZHRJTDduc3pvX1NLcVgzWFF6NDVJVUFCekxHVmNwbEdTTVBiNWx6UzJxMFFOMTlCME5CYjlWOUU4dGJUbVVsUXlJek9aYWpXUXpWWFFfQ3FZSllnUWpzYUlQRGM3NU9VSHV4NW1jb1dRdFVoM2kyeFV1Q2R2SDBtWDdwUTdvYnljUER6X3BhZlpBdlV3WUlZUE1zYnlmSC0xR1YyUlcxS01UP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhVjb3Zlcl93YXkxMF9jb3JyaWRvcjIoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiyYBj6NzqGYhgy8QdanbkrMbbSJufwhHbraWfQj3aXJkTpGNnWMCH7bgmzN3bPIM65kxlCN_ZucYXOVZNt2qzVFcBcUGsGiR5xbQwZ52KQWsdtIL7nszo_SKqX3XQz45IUABzLGVcplGSMPb5lzS2q0QN19B0NBb9V9E8tbTmUlQyIzOZajWQzVXQ_CqYJYgQjsaIPDc75OUHux5mcoWQtUh3i2xUuCdvH0mX7pQ7obycPDz_pafZAvUwYIYPMsbyfH-1GV2RW1KMT?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35233051215089,7.892788342744707,0 98.35244845337307,7.892992077651409,0 98.35356473685852,7.894837108907068,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="020D2C4588427054B2FC">
+		<name>cover_way11_footpath</name>
+		<LookAt>
+			<longitude>98.3534412221308</longitude>
+			<latitude>7.894476905766889</latitude>
+			<altitude>35.02207208176216</altitude>
+			<heading>14.19088314427028</heading>
+			<tilt>0.136910239201837</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>325.7712876124788</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaamFSWlVqdkRSUWtCZ3dSZTNpZVptaHJCWFhsekQzbjN0ZGNiV2hTQm1MYXNkdDNHdEduMGI3OWRIUTNDd0JqY1N1dHkzSzBJTXJzVHAxaWR1WUMydWJHRy9SNXB4U3F5SGVTMU9nYXY2OTRYS3AxaXZBQ2ZjQlRPY2lLSmg4Q3BHK3VZb2VSbzg2bk4yUlZ4VEJndzVIaUZwNXZFQ3RjdlFoejZ4N2lLN01OaHA0c1l3cUgvK1g5WHF3V2wzT3VLNGFUeUdVVUFJd3E1NDdmdkE0TmRJdjJKazloOHp0aU4vSXZLVGl6SHdncVhNbmx1REpMa0dISUJ4RWhENXgxS0E9">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaamFSWlVqdkRSUWtCZ3dSZTNpZVptaHJCWFhsekQzbjN0ZGNiV2hTQm1MYXNkdDNHdEduMGI3OWRIUTNDd0JqY1N1dHkzSzBJTXJzVHAxaWR1WUMydWJHRy9SNXB4U3F5SGVTMU9nYXY2OTRYS3AxaXZBQ2ZjQlRPY2lLSmg4Q3BHK3VZb2VSbzg2bk4yUlZ4VEJndzVIaUZwNXZFQ3RjdlFoejZ4N2lLN01OaHA0c1l3cUgvK1g5WHF3V2wzT3VLNGFUeUdVVUFJd3E1NDdmdkE0TmRJdjJKazloOHp0aU4vSXZLVGl6SHdncVhNbmx1REpMa0dISUJ4RWhENXgxS0E9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaakxiLU8tZmtJaTJQWXI3d201ZXNsbURJSTJpaUNra1NkSzBzdXJEZlV0YWhlNDk0WUczTUQyaXl0bUR5RlNfQnRya2xOV3daakI5RnBXN05DdzVhaGxCNlQxR3hTNy11OHk2dGo5cVRqY2hyMmlFbVBsMzhMaFB0bGdDMy0xbXNGaHhVX09PakJCWndFdVNfblBsVFhJUWR3Y0RhTmlyc3gxbF82TUpzdGlTVjNtU3VzSi0yRC1RNFVNSTZLaTF0QUloVXdvYmp1d1NNMlZJeHBOdG9LVXA4TmRSRWwxbDBLcXUyQ3dPdTVsblZLdXd2WXZXNEh2bGFVTlhrTFhfWXN5STB0Ymh1ZUNhNGRsP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXkxMV9mb290cGF0aCgB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjLb-O-fkIi2PYr7wm5eslmDII2iiCkkSdK0surDfUtahe494YG3MD2iytmDyFS_BtrklNWwZjB9FpW7NCw5ahlB6T1GxS7-u8y6tj9qTjchr2iEmPl38LhPtlgC3-1msFhxU_OOjBBZwEuS_nPlTXIQdwcDaNirsx1l_6MJstiSV3mSusJ-2D-Q4UMI6Ki1tAIhUwobjuwSM2VIxpNtoKUp8NdREl1l0Kqu2CwOu5lnVKuwvYvW4HvlaUNXkLX_YsyI0tbhueCa4dl?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35355954535618,7.894832592805114,0 98.35398347640501,7.89415455870664,0 98.35399958148383,7.894046263960468,0 98.35398518858037,7.893851130941137,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="01EBFD8AFB427055B234">
+		<name>cover_way12_corridor</name>
+		<LookAt>
+			<longitude>98.35272437604183</longitude>
+			<latitude>7.89379938461536</latitude>
+			<altitude>37.04259170251397</altitude>
+			<heading>14.19078467699095</heading>
+			<tilt>0.1369101796246278</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>323.7507572106916</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaGZHUlVYeHBGakJ0WU1PYjZ5bjVxWmk3dDN6d3hIMEd0UmJWQlpGa0NlZzFkWjVTQWpnTGcyZjMvbTAzR1NZanZRRU5QMG9rWlkydDRjTjZtdmFEUmFMRWhmWXhCNGRhZTE3NWRVaUZ1bkZYZjZaVGo2eXM2NkRwbWVSbzljYkx2VmZxVUJKbS9sWUVKOVZxOU11QlJoWDR4SHZQcnVsU1Y4Z004d3JzVUNLcEdCTGpqaEczaW9qVkZZdXBObW9WMmVjTUQ2YUR6dUNnQ0Q2cmFNQW9udkkvOHlhMEJSeFNEZzhYcnRaSmsrVnN4R3AzR3h5enF2VWd2cWI5bFE2dDg9">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaaGZHUlVYeHBGakJ0WU1PYjZ5bjVxWmk3dDN6d3hIMEd0UmJWQlpGa0NlZzFkWjVTQWpnTGcyZjMvbTAzR1NZanZRRU5QMG9rWlkydDRjTjZtdmFEUmFMRWhmWXhCNGRhZTE3NWRVaUZ1bkZYZjZaVGo2eXM2NkRwbWVSbzljYkx2VmZxVUJKbS9sWUVKOVZxOU11QlJoWDR4SHZQcnVsU1Y4Z004d3JzVUNLcEdCTGpqaEczaW9qVkZZdXBObW9WMmVjTUQ2YUR6dUNnQ0Q2cmFNQW9udkkvOHlhMEJSeFNEZzhYcnRaSmsrVnN4R3AzR3h5enF2VWd2cWI5bFE2dDg9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaXZhNnNFMEg5RDhQNXgzaTNiU0U4VUgxLXY3YTdMdk1WaE9WQjdkNkJDNFBMRi0tSjlTOHNHTmlZYWF3TnlINUUtY0lxdkluVjhDZDYyOE94M3AxdTlwSU9zREg2dVJoY1F5V29IVjZvakFjdXViUVlEMkNyQW1uLVd2ZEJLblJ2ZmlqTDdxV2JacHo4Q19oX04tbzNKNHJkLTVLUzBfVGtWcENYMmxRVWtCWXh3LVBNb0lCMGdDc1RTXzYyQW1VdEJLajV0b0ZiZGRucDZqYlY3NjFHcTV4cWlOT0o0S2szb0swNmZ5Y3cxSTNneERrVWhfM1hINkJDWGs2MWpJcUdJZTI0TjUtc0NocU9iP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXkxMl9jb3JyaWRvcigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiva6sE0H9D8P5x3i3bSE8UH1-v7a7LvMVhOVB7d6BC4PLF--J9S8sGNiYaawNyH5E-cIqvInV8Cd628Ox3p1u9pIOsDH6uRhcQyWoHV6ojAcuubQYD2CrAmn-WvdBKnRvfijL7qWbZpz8C_h_N-o3J4rd-5KS0_TkVpCX2lQUkBYxw-PMoIB0gCsTS_62AmUtBKj5toFbddnp6jbV761Gq5xqiNOJ4Kk3oK06fycw1I3gxDkUh_3XH6BCXk61jIqGIe24N5-sChqOb?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35280736031972,7.893583114334573,0 98.35359450401171,7.89309411014254,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0E488B422542705626BC">
+		<name>cover_way13_gate_building2</name>
+		<LookAt>
+			<longitude>98.35235142639603</longitude>
+			<latitude>7.893907129159314</latitude>
+			<altitude>37.18979876996332</altitude>
+			<heading>14.19070968148212</heading>
+			<tilt>0.1369077486820101</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>210.7516395736457</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaDBsbmtiQWJaRHVnemY2NHgzak1lUlhpejgwQUNDZ3lBcmRpNkYvR1VWOUFDUUlnZkkyRU11eDN5eWxxZnpGR1htTGI5dlBZbktiWVZubXBvQm0rT2VnWmtiSmZBRjI5U2RtWjcwcGd0cjFyc3N6NnRIN3RIS3FBdXFDeXVQcjBsQXlMUnVnSGU5NzBURy9QRllxUVFuaDUyaEtudjVvZjI3ZklCOTBTejZ4dFljd0Q0NFZnbUpmc1htVUdmbmVSczdaWHhHOTVwYXEzNnl2Z1BpbDhlUzdXVUQ4TFVBZ2czK3k2SFIxMXJSRHFiVlVFZDVObnBlbkplejV0RjdLL0E9">
+				<ex:extension>base64;IpcFCpQFCosCEogCQUJrSkFaaDBsbmtiQWJaRHVnemY2NHgzak1lUlhpejgwQUNDZ3lBcmRpNkYvR1VWOUFDUUlnZkkyRU11eDN5eWxxZnpGR1htTGI5dlBZbktiWVZubXBvQm0rT2VnWmtiSmZBRjI5U2RtWjcwcGd0cjFyc3N6NnRIN3RIS3FBdXFDeXVQcjBsQXlMUnVnSGU5NzBURy9QRllxUVFuaDUyaEtudjVvZjI3ZklCOTBTejZ4dFljd0Q0NFZnbUpmc1htVUdmbmVSczdaWHhHOTVwYXEzNnl2Z1BpbDhlUzdXVUQ4TFVBZ2czK3k2SFIxMXJSRHFiVlVFZDVObnBlbkplejV0RjdLL0E9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaFU4bWhQTjhxMkdlOElxbFFSY1VuRVQwU3drTlhxTDFhcUd1Zm1TazU1dFFfc3JYNUU1VmRHX3ZVTkZYMmNhaXA4RURvWDN1Y1lHNUNHMmZzVkE2VnhtSTZuYndkQVV6eUpNZDczbVlzY2RpVzVfZy1QNHNDM2hjczQ2MUdDWjJ6Sk9tbFV0Y1JGRllnSGRFQWt6c053REFDa2ZKbG1HaGVBZWJnOWJWVmZ3VE1GNWVsMWJlQjNLRzFYTmZoUlhMOG12bDg4TUwyZDBoY3VlNE82NzRsOUFBSnhvSmo0ajRkbmpHM0xTM24tRzgwcF9EcGhVU2hwbFplWk41Ujk0NzYxWXZWOEE1SExWbWhaP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghpjb3Zlcl93YXkxM19nYXRlX2J1aWxkaW5nMigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhU8mhPN8q2Ge8IqlQRcUnET0SwkNXqL1aqGufmSk55tQ_srX5E5VdG_vUNFX2caip8EDoX3ucYG5CG2fsVA6VxmI6nbwdAUzyJMd73mYscdiW5_g-P4sC3hcs461GCZ2zJOmlUtcRFFYgHdEAkzsNwDACkfJlmGheAebg9bVVfwTMF5el1beB3KG1XNfhRXL8mvl88ML2d0hcue4O674l9AAJxoJj4j4dnjG3LS3n-G80p_DphUShplZeZN5R94761YvV8A5HLVmhZ?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35282469330872,7.893608627584248,0 98.35231891860373,7.893897364270352,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="05C439D4154276755F7E">
+		<name>cover_way14_corridor</name>
+		<LookAt>
+			<longitude>98.35258563405793</longitude>
+			<latitude>7.894159291488912</latitude>
+			<altitude>35.1805484180137</altitude>
+			<heading>17.54715649577323</heading>
+			<tilt>1.402901638090656</tilt>
+			<gx:fovy>30.00000001614087</gx:fovy>
+			<range>403.1209396742635</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaEhYZG1UWFo2UzNMVUJzcGxwOVNzLzFuZWZqQXRqV0NyaEJBUTIxSXc2cHRydUtXVFN4NzhOVWt6ZWlFK3hPWUYzck5HVTlFVEtlUjU2SFM1YVQ1OU5ZMEtaMi93Yk5vSyt0Zk42OXRBVittSTgyQ2ZDNm0rcEs0dUM0eHJRUEhnNjBPMWZ5NzRoYkNIMnRMLzhIN1p6NTRpdE5WMTZiRmFvUEllUXRSSHNLeklDem9FY25vamEwWm5hNzUwRUg5d2RkajZKYUtvK1FVMkE4SE5TcVRmeEIwWVZTM24yVHdPZ2VHdUhTcGxVTk1xVmozN2IvdlYvWDVSRCtOWVk1WmM9_0">
+				<ex:extension>base64;IpIFCo8FCosCEogCQUJrSkFaaEhYZG1UWFo2UzNMVUJzcGxwOVNzLzFuZWZqQXRqV0NyaEJBUTIxSXc2cHRydUtXVFN4NzhOVWt6ZWlFK3hPWUYzck5HVTlFVEtlUjU2SFM1YVQ1OU5ZMEtaMi93Yk5vSyt0Zk42OXRBVittSTgyQ2ZDNm0rcEs0dUM0eHJRUEhnNjBPMWZ5NzRoYkNIMnRMLzhIN1p6NTRpdE5WMTZiRmFvUEllUXRSSHNLeklDem9FY25vamEwWm5hNzUwRUg5d2RkajZKYUtvK1FVMkE4SE5TcVRmeEIwWVZTM24yVHdPZ2VHdUhTcGxVTk1xVmozN2IvdlYvWDVSRCtOWVk1WmM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaWRFb2g5S043bkxya0RWNzduSWdqcWNrZk9xOHVqR3hUM1VFUnczTkw3YU42MTJqSndGY3JpUmpYalh0TEt3UC03c01uOXlPNU9RLTRvem94UlhQdTlnU2FaY0xvS2RvSVV6VzFDekpxTkZld1pDOVJ5SGRvZ2hYams0WmNPMDVRVWtnNFFjUmFldTBfcDY0cGRJSUdhc093VUllaWQ4dXd1SmxRVmd6TXpsdjc2RWtla1U2Q1p4clQ4UVpCeFRrZHdESFpEOXlUOHBfNkJKN0VuRG1sLUdpXzYyZW1sU3ZveHM3dWVvdTBiOTFKMVptUE5YNW81d2RDMk1VTkV2Q0xYN25NbTR0QldFeDQ1P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhVjb3Zlcl93YXkxNF9jb3JyaWRvcjEoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZidEoh9KN7nLrkDV77nIgjqckfOq8ujGxT3UERw3NL7aN612jJwFcriRjXjXtLKwP-7sMn9yO5OQ-4ozoxRXPu9gSaZcLoKdoIUzW1CzJqNFewZC9RyHdoghXjk4ZcO05QUkg4QcRaeu0_p64pdIIGasOwUIeid8uwuJlQVgzMzlv76EkekU6CZxrT8QZBxTkdwDHZD9yT8p_6BJ7EnDml-Gi_62emlSvoxs7ueou0b91J1ZmPNX5o5wdC2MUNEvCLX7nMm4tBWEx45?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaEgyZEw5RGNGcWJwamVjQUxzcU9DOVdYbityS2NKL2VmTEtiZE5zVER2TVFQWCtLQlhQVExWWU1GeUdwRGFmdVlTaW03Vi9QV2VLSE0wc0l6cjI3M1RDMmQ5MnJOenZYRi9IWFZtdEFYQzdUN0QzcXliZTRSUTc5N2dvdjcybDdyc2pmNWtHT0wvUEF0bWlKbDFuUFI2YUUxc1BWd0cwM1lWdUViUlI3V1hBKzh1d1lNMHpVNkdVN1dEUStsTHN0dU02SlFESVMzM0gxcy9vNnFmTnU3VjRSTFdaYXpLV0ZpSXVzR2ZWRjBNbUNhU1IrZk9kUFppZ28vbThmVisvNEU9">
+				<ex:extension>base64;IpIFCo8FCosCEogCQUJrSkFaaEgyZEw5RGNGcWJwamVjQUxzcU9DOVdYbityS2NKL2VmTEtiZE5zVER2TVFQWCtLQlhQVExWWU1GeUdwRGFmdVlTaW03Vi9QV2VLSE0wc0l6cjI3M1RDMmQ5MnJOenZYRi9IWFZtdEFYQzdUN0QzcXliZTRSUTc5N2dvdjcybDdyc2pmNWtHT0wvUEF0bWlKbDFuUFI2YUUxc1BWd0cwM1lWdUViUlI3V1hBKzh1d1lNMHpVNkdVN1dEUStsTHN0dU02SlFESVMzM0gxcy9vNnFmTnU3VjRSTFdaYXpLV0ZpSXVzR2ZWRjBNbUNhU1IrZk9kUFppZ28vbThmVisvNEU9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ09vWlRvSXhiWVZZU1daYW1aYnNCd3ROYWtuQzhfcnZvVmtCaDJiLUdjMkhGLXlxRVdVREdPaWtudlQ2cE5sZVFvOW5TX2dKR0gyYjBkUmxPdG1heERoa3lsSXdQQXVYTF9FRWxudFNHWkE5SzVIQ1VMU1RKSEFSUFhJRnl6LXNSLU9RaXVSaFVsMHJxNnJCS08wbmdhc0tjQXV3QU1yRlFHTXRVWVkzd0pLVGpxNnFWY055VUhsYkd5U1MzNUd3ZnA3MnJCanJKVk1XaFgxUGhBNGNyQlVTRE9KdFJLYmluOXltZGNPdTFYOWY1dHY0VFo4dmktbjlOMlFfXzFiSVBzRFNBOTIzS0VnbXI3P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhVjb3Zlcl93YXkxNF9jb3JyaWRvcjIoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgOoZToIxbYVYSWZamZbsBwtNaknC8_rvoVkBh2b-Gc2HF-yqEWUDGOiknvT6pNleQo9nS_gJGH2b0dRlOtmaxDhkylIwPAuXL_EElntSGZA9K5HCULSTJHARPXIFyz-sR-OQiuRhUl0rq6rBKO0ngasKcAuwAMrFQGMtUYY3wJKTjq6qVcNyUHlbGySS35Gwfp72rBjrJVMWhX1PhA4crBUSDOJtRKbin9ymdcOu1X9f5tv4TZ8vi-n9N2Q__1bIPsDSA923KEgmr7?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.3528930301966,7.893526056565292,0 98.35337079068908,7.894324822218516,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="04C5448B9C4270579E80">
+		<name>cover_way15_gate_building5A</name>
+		<LookAt>
+			<longitude>98.35225997478821</longitude>
+			<latitude>7.894117969806119</latitude>
+			<altitude>35.84701408154134</altitude>
+			<heading>14.1907180649924</heading>
+			<tilt>0.1369090191203767</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>270.4550958956679</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaajRhN1pLd1V4Q25lOEpnVnA5ZmhMelJ4aWpHL216ejRJNGx1Ynl0b3RhY3UwTitxSFI2N3hPN0JqVnVCZkdOQzFOQS9VT2FKQTN2TW5raUhpODJmWmVFY0NpcnZYanpwSmwwM00xSTJwNTNob25IbktLZ1FzZ3FjcmxEdEM4TUNVSWQwMXB1L0NIOGpPL2R2VUhrZUt3YVRaQUFpQlFDTHRmUU1ZYTUveGJqNHFtK0NxOWordStOUnNnVU9rL0pGaHdmSjFETHFuc1NOMW9LQWZCUTZhRmpjY3NodDBVcjVvZml5NHMvOFdsNzREQmFhdUpPdmVrbElhbU9aWVkvYkk9">
+				<ex:extension>base64;IpgFCpUFCosCEogCQUJrSkFaajRhN1pLd1V4Q25lOEpnVnA5ZmhMelJ4aWpHL216ejRJNGx1Ynl0b3RhY3UwTitxSFI2N3hPN0JqVnVCZkdOQzFOQS9VT2FKQTN2TW5raUhpODJmWmVFY0NpcnZYanpwSmwwM00xSTJwNTNob25IbktLZ1FzZ3FjcmxEdEM4TUNVSWQwMXB1L0NIOGpPL2R2VUhrZUt3YVRaQUFpQlFDTHRmUU1ZYTUveGJqNHFtK0NxOWordStOUnNnVU9rL0pGaHdmSjFETHFuc1NOMW9LQWZCUTZhRmpjY3NodDBVcjVvZml5NHMvOFdsNzREQmFhdUpPdmVrbElhbU9aWVkvYkk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaTRjUTBHMnRKRndhSGJRYUU2UkttZnRkaXNGMmVJc21ueVl1YlpuT0NIaDhoOUtiMlZOZWViQ2J2VUNjdUxTNGFEM3V0WldPMkptTTQtcHRFY0N4eHVxamo5N2J6NklucEpvMVNjSUhERXp3eERWbVExc0p4UFZobjhVRHJNMV9Oc3FJcldqczdKVUxiaHpEeV8wWlBXZ19vck9fX2syMUt5eU0yVkZxM3ctdkRJdjhLdFhsSEhBb3F4SDMxZGl1aXdMMndqS2pScElXYTBFbGpmUEFNTnYtVmRhM25vN21RY0NScGpiYk5RY3g5T3JwY3ViYlJwVjROVmR4S0IyalVxSVdJWmpmM1NRTDdEP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghtjb3Zlcl93YXkxNV9nYXRlX2J1aWxkaW5nNUEoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZi4cQ0G2tJFwaHbQaE6RKmftdisF2eIsmnyYubZnOCHh8h9Kb2VNeebCbvUCcuLS4aD3utZWO2JmM4-ptEcCxxuqjj97bz6InpJo1ScIHDEzwxDVmQ1sJxPVhn8UDrM1_NsqIrWjs7JULbhzDy_0ZPWg_orO__k21KyyM2VFq3w-vDIv8KtXlHHAoqxH31diuiwL2wjKjRpIWa0EljfPAMNv-Vda3no7mQcCRpjbbNQcx9OrpcubbRpV4NVdxKB2jUqIWIZjf3SQL7D?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35291260773542,7.893762633759957,0 98.35320405750718,7.893592931294108,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="006EC567204270580CE1">
+		<name>cover_way16_corridor</name>
+		<LookAt>
+			<longitude>98.35225997478821</longitude>
+			<latitude>7.894117969806119</latitude>
+			<altitude>35.84701408154134</altitude>
+			<heading>14.19071806499116</heading>
+			<tilt>0.1369090191123904</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>270.4550958956679</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaXB0TmRjY1pZbnlKcTBSMlBxcUJKWEVCWWk0dWFxWWJHZnFJSmxqYnMvS2lHekd3a3NRdzdUNEQrREcxZWd6ak9qYXc3L0JxWWY4Qll5WW1DQ3ZMOFB1TGdEWDJidktFWWxxemVxUUxHM1N3elQ1R3ViWEg2VjhCUU1WZ1N6dGV1cDRaOGNKazJhY3ZOSDhWYmNwdnB1c2d0cUdwaS9WT1NQZDV5QlV3TDk3M2JIUnkwMzIyaTJzaDd6VGdqTGhkdzA1d3NDUi9kN0JnblF3VFkyMFAxQmNmRDdZcDhraWh4YUdxaWF0NFRRMm1DMnB0TndWdllVTDM3Tm1SR2l2KzA9_0">
+				<ex:extension>base64;IpIFCo8FCosCEogCQUJrSkFaaXB0TmRjY1pZbnlKcTBSMlBxcUJKWEVCWWk0dWFxWWJHZnFJSmxqYnMvS2lHekd3a3NRdzdUNEQrREcxZWd6ak9qYXc3L0JxWWY4Qll5WW1DQ3ZMOFB1TGdEWDJidktFWWxxemVxUUxHM1N3elQ1R3ViWEg2VjhCUU1WZ1N6dGV1cDRaOGNKazJhY3ZOSDhWYmNwdnB1c2d0cUdwaS9WT1NQZDV5QlV3TDk3M2JIUnkwMzIyaTJzaDd6VGdqTGhkdzA1d3NDUi9kN0JnblF3VFkyMFAxQmNmRDdZcDhraWh4YUdxaWF0NFRRMm1DMnB0TndWdllVTDM3Tm1SR2l2KzA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ3VxeU1LR1ZrWEI5YXFrZ0ZzMzZJYWQ2ZDlTN2hPV2FyU0tVRlVERzlWY2VSWFA2QUVBNGZmclYzWV91YmJSdGI2RjFLakdKSGRtUlpldmRJQmtwaEEtSjVwTTlzemgxeXd3aDFPYnBWN2k0QzhEcUl1YW5OWjBnVWZ4bnEwU2NjQXBkWkxhaUx1TlY1alh2MFYxb1RkamM0bWVwMnFzU1g3aUI1eGpQZTZrcFlfeHNDQjJkTUhmUDdfajRSaDFIUktRUDBpQ1pFbTJIWm1lb2pTNXRRWXh6RU90OHpHdU5HYWwteHhpVjY1ZVJORmtDb21SajVpLUgxVU9rbnZPRGlQVm9FU3llWHVZTzFqP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhVjb3Zlcl93YXkxNl9jb3JyaWRvcjEoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZguqyMKGVkXB9aqkgFs36Iad6d9S7hOWarSKUFUDG9VceRXP6AEA4ffrV3Y_ubbRtb6F1KjGJHdmRZevdIBkphA-J5pM9szh1ywwh1ObpV7i4C8DqIuanNZ0gUfxnq0SccApdZLaiLuNV5jXv0V1oTdjc4mep2qsSX7iB5xjPe6kpY_xsCB2dMHfP7_j4Rh1HRKQP0iCZEm2HZmeojS5tQYxzEOt8zGuNGal-xxiV65eRNFkComRj5i-H1UOknvODiPVoESyeXuYO1j?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ0orVWViZzB6UFhoQUhkZ2pMYkNiaDFZVmVWZFFxcGVuZ3NMOEh0SWg5clpUUWJHQVNkYklpUFpjUVUwVlE0ckRHUDBMQUFqUklrRkpKZE5IZTlZOHJzVFIwbmxjWktyVkhmSlhrMVVDUVJxZ0FZL2pqcmhjZ3VOcldVTWZXWWhYN1ZaeUJJZld0WmNCdTZPOWw2TUtRdnZhK040Q1l2TXpvRkE1ZDVxYnFRTkRYZS9NWDlKVEFCaFV2Ky96VTFmMGo3Wms5ZDZwQmR5NTdvZUR3bzhHWGQvQnlxWDJRMmpVWGJDckxJS2tGWFBJRkRMckJPcHFrekl4MFF6UHRHVTQ9">
+				<ex:extension>base64;IpIFCo8FCosCEogCQUJrSkFaZ0orVWViZzB6UFhoQUhkZ2pMYkNiaDFZVmVWZFFxcGVuZ3NMOEh0SWg5clpUUWJHQVNkYklpUFpjUVUwVlE0ckRHUDBMQUFqUklrRkpKZE5IZTlZOHJzVFIwbmxjWktyVkhmSlhrMVVDUVJxZ0FZL2pqcmhjZ3VOcldVTWZXWWhYN1ZaeUJJZld0WmNCdTZPOWw2TUtRdnZhK040Q1l2TXpvRkE1ZDVxYnFRTkRYZS9NWDlKVEFCaFV2Ky96VTFmMGo3Wms5ZDZwQmR5NTdvZUR3bzhHWGQvQnlxWDJRMmpVWGJDckxJS2tGWFBJRkRMckJPcHFrekl4MFF6UHRHVTQ9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ2kzSEV2cVRnTHMycHpfSmk3TW9NT3Nqd2VmRmdvdFF2cGl1SmRYU2ZsWjJJRzQ0NGNFRGhoZ2tOSjRVZmJicXR2aW5NZWlJMTljbXdocUVfR01pOEdaeTJXelhWUzhIbU9ILU5PVlNCOEVxWXZ1c3JPRWR4OG5sUk01TTRMVjF0WVF3c01LbnM5MDRQazA4MmxNSE1oeXpMTWxYUXBCTXZQd2J6OUIyQzI5NFdBaHF3SFhraXpRbnhLTXdPVUNLaTJzUjlaSjZmQkIwYm15X0FJT2NBeE93aHdwbV9YUFN6dHE2b2liQkMzZk55SGpVeEdyQmU4cUtoeFhPcmpKSEtWa1V5b3U2cFo4UVJPP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhVjb3Zlcl93YXkxNl9jb3JyaWRvcjIoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgi3HEvqTgLs2pz_Ji7MoMOsjwefFgotQvpiuJdXSflZ2IG444cEDhhgkNJ4UfbbqtvinMeiI19cmwhqE_GMi8GZy2WzXVS8HmOH-NOVSB8EqYvusrOEdx8nlRM5M4LV1tYQwsMKns904Pk082lMHMhyzLMlXQpBMvPwbz9B2C294WAhqwHXkizQnxKMwOUCKi2sR9ZJ6fBB0bmy_AIOcAxOwhwpm_XPSztq6oibBC3fNyHjUxGrBe8qKhxXOrjJHKVkUyou6pZ8QRO?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35334885757152,7.893836128998437,0 98.3530903069108,7.893404661167556,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="09F963AB26427058E687">
+		<name>cover_way17_gate_building</name>
+		<LookAt>
+			<longitude>98.35178078676263</longitude>
+			<latitude>7.89473080738111</latitude>
+			<altitude>33.86809308110042</altitude>
+			<heading>14.19061092554112</heading>
+			<tilt>0.1369065512225605</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>156.1320042503939</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaFFXK2RQbDBZNG1OYi9ZejU1T3Rzb29MNExpWXlWbFRvMityYm5ZOEhlakgzcXJDNXFZTFlpRjJCbGdCMmJvaFdCWUFRTm95bmxkTk1hQmdEc2JMS0RCanRYaG5XL3ZCclNvKzNuTGJ1aVkrK2gwNi9Hc3VjOGdIVm90clFoRG1MQndMeDk5eFVScWZqL1BkWWp3Rzk1VE1pZ21NTk5wVTRCN1BIY29pZ28vTGJRSm5CRWxSWDZYQWRaL0lTSmsrWGREMi8zZEFIL3R5blJJblZXdWpGWk5iWEpiOXdobmJhTk5LNEhRN0ZrQVhSVHdaUDY4QXZWMWs2aVhXMnRXcEk9">
+				<ex:extension>base64;IpYFCpMFCosCEogCQUJrSkFaaFFXK2RQbDBZNG1OYi9ZejU1T3Rzb29MNExpWXlWbFRvMityYm5ZOEhlakgzcXJDNXFZTFlpRjJCbGdCMmJvaFdCWUFRTm95bmxkTk1hQmdEc2JMS0RCanRYaG5XL3ZCclNvKzNuTGJ1aVkrK2gwNi9Hc3VjOGdIVm90clFoRG1MQndMeDk5eFVScWZqL1BkWWp3Rzk1VE1pZ21NTk5wVTRCN1BIY29pZ28vTGJRSm5CRWxSWDZYQWRaL0lTSmsrWGREMi8zZEFIL3R5blJJblZXdWpGWk5iWEpiOXdobmJhTk5LNEhRN0ZrQVhSVHdaUDY4QXZWMWs2aVhXMnRXcEk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZzhxWUVlZXRld2YzVTFqTFAzcjFxanJZSl94dUFDMTF3VVpqVGdnRXRRQy1mRW5PN3RTOFFXZlVqMlAxbXRjTzRpVlFOVUdMX21sSW1jQ0lUMEFZQ0dhdVRBYmRhZ1ViZERIU2RYZmhpdDQzMk1pMmJPNVA5Vi0teWhQc0o4eDJkWlVsUERYcUlaVWhNT0EyODNuN3JBendoY1hvYVg5cmtHTHpBb2Jxb2duTGVoS09lR3BGRnpIcWpWMHo0ZHdLU1ZZR0hlSUhxMGx2dmppYnR1YnZQX245eFNCTlllUkRmNC11TDN6WUYzNXpBajAwRnZqeVdVeEFfTVVzWjltZ2hLazM1bzA2Qy16VlpXP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghljb3Zlcl93YXkxN19nYXRlX2J1aWxkaW5nKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZg8qYEeetewf3U1jLP3r1qjrYJ_xuAC11wUZjTggEtQC-fEnO7tS8QWfUj2P1mtcO4iVQNUGL_mlImcCIT0AYCGauTAbdagUbdDHSdXfhit432Mi2bO5P9V--yhPsJ8x2dZUlPDXqIZUhMOA283n7rAzwhcXoaX9rkGLzAobqognLehKOeGpFFzHqjV0z4dwKSVYGHeIHq0lvvjibtubvP_n9xSBNYeRDf4-uL3zYF35zAj00FvjyWUxA_MUsZ9mghKk35o06C-zVZW?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.3522156861636,7.894341017439029,0 98.35219772311984,7.894503261862218,0 98.35214578576122,7.894540931621901,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0F87D49B164270593074">
+		<name>cover_way18_corridor</name>
+		<LookAt>
+			<longitude>98.35219235921824</longitude>
+			<latitude>7.895127807015344</latitude>
+			<altitude>32.63765010077407</altitude>
+			<heading>14.19066744388221</heading>
+			<tilt>0.1369065761269231</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>157.3624334676061</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ21ZVStyME90ZjhHZ1lOQXU1Mk9tZXRtREtjRzVFb1dQNDM2OFFySEZDOEF2Z0paK09iZ2ZBY1BFRkdJb2VaSzJMZVJXYUt5N2VuTlYvWjVITmpFdEdQZUJsWjhQdEtaN3g5OFhVbW1aUnBZMGppZENhUzdpNkl2bjRBRTFhS3NpeW1QUFpNZUgwdTFKL3FFTjhES1FLdTM5R2EvN3JhaTFRTEFzUVJBZXBqODk2bFVDM0Iyb2JrTkkvNnovaCs5d1RJQ3A0Z3pVVmY4TmxsWkFJbFRHY3MzK1gweXRHOG93dEI1R2cvVms3NjV5Sm9lTDlsbUJFSG9XeTF4RFdwRUk9">
+				<ex:extension>base64;IpEFCo4FCosCEogCQUJrSkFaZ21ZVStyME90ZjhHZ1lOQXU1Mk9tZXRtREtjRzVFb1dQNDM2OFFySEZDOEF2Z0paK09iZ2ZBY1BFRkdJb2VaSzJMZVJXYUt5N2VuTlYvWjVITmpFdEdQZUJsWjhQdEtaN3g5OFhVbW1aUnBZMGppZENhUzdpNkl2bjRBRTFhS3NpeW1QUFpNZUgwdTFKL3FFTjhES1FLdTM5R2EvN3JhaTFRTEFzUVJBZXBqODk2bFVDM0Iyb2JrTkkvNnovaCs5d1RJQ3A0Z3pVVmY4TmxsWkFJbFRHY3MzK1gweXRHOG93dEI1R2cvVms3NjV5Sm9lTDlsbUJFSG9XeTF4RFdwRUk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaDRqSkFXLXpLVUZweWZXWnlyUlUydUZ0YkVwRlY2WHN4M0U5Nk5sUTh2dzkzd09OQk1qcHBoaHdPQmdPbUwyMUx4dnBMem5fOUdFOWY3LTIzRmc0MnQyamVZVllzYlVxVTg5QWV2LXlKMEw1WE5tWndkMHdfcUN3UmJwdjFFdlphdkpqUlhRRm5jb1VLM0kzM2FZUVlaaTRfbHVrSnlzT2tkaDd3cWN5RE5jZDdfUTlWNjN1OUpxTDdFYW9lSFBxN1JEOExQVXcwQ25QTnJobWpiWTRtWV95QmZFNUNRNDNuOFMwZGpmb2ZRQmJ0ZjYtbUFQQnZxVU9HSEFJc1dMcGJTX2dod1JxSnZFQWJkP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9GhRjb3Zlcl93YXkxOF9jb3JyaWRvcigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZh4jJAW-zKUFpyfWZyrRU2uFtbEpFV6Xsx3E96NlQ8vw93wONBMjpphhwOBgOmL21LxvpLzn_9GE9f7-23Fg42t2jeYVYsbUqU89Aev-yJ0L5XNmZwd0w_qCwRbpv1EvZavJjRXQFncoUK3I33aYQYZi4_lukJysOkdh7wqcyDNcd7_Q9V63u9JqL7EaoeHPq7RD8LPUw0CnPNrhmjbY4mY_yBfE5CQ43n8S0djfofQBbtf6-mAPBvqUOGHAIsWLpbS_ghwRqJvEAbd?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35219731058518,7.894503652957912,0 98.35263611043092,7.89525867199408,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0345697077427059C124">
+		<name>cover_way19_gate_building7</name>
+		<LookAt>
+			<longitude>98.35254294288509</longitude>
+			<latitude>7.894197648298984</latitude>
+			<altitude>35.43288554944051</altitude>
+			<heading>14.19071639075316</heading>
+			<tilt>0.1369050683918784</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>87.68834474260076</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaGhOUU5hYXhrOGUzRHJodUJVbUF1bStVTmVFenFxRzZhRS9QUWYxZ3JmQktJLzZ5OGtKRWNseTdFbWVpOSs2OEVwNFZwNlBDZm9RajZkRkVnNlQ4UlRmcFd4WWtRL0Z2OEdJeWM1U2VTWUtycE5nNVBFTENJYU04WGJ1Snk3aG9yMnB3VUFhQUdJeGtiZTczWVQrTVhMbkxIRXdQMkpPVmRuSExNMDNJQWJBeDNVbkRLRG5YRzdhWDJ6Skl5bDlUcXF2TW9WYjdFRWo1Vk1RYkVqT0NpYm1mcnR2RGwyazcrZEYzT0FlOCtyS0Nlbml6SHFzWlYvNTdYNmxEaS9ncGM9">
+				<ex:extension>base64;IpcFCpQFCosCEogCQUJrSkFaaGhOUU5hYXhrOGUzRHJodUJVbUF1bStVTmVFenFxRzZhRS9QUWYxZ3JmQktJLzZ5OGtKRWNseTdFbWVpOSs2OEVwNFZwNlBDZm9RajZkRkVnNlQ4UlRmcFd4WWtRL0Z2OEdJeWM1U2VTWUtycE5nNVBFTENJYU04WGJ1Snk3aG9yMnB3VUFhQUdJeGtiZTczWVQrTVhMbkxIRXdQMkpPVmRuSExNMDNJQWJBeDNVbkRLRG5YRzdhWDJ6Skl5bDlUcXF2TW9WYjdFRWo1Vk1RYkVqT0NpYm1mcnR2RGwyazcrZEYzT0FlOCtyS0Nlbml6SHFzWlYvNTdYNmxEaS9ncGM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaU1XRnY5by1Ca3VlTmZrVk9DbFNKbHpPeWxRNXFlc1JoTHYtWkVaTzBxN0ttaHAtZkhaWFJkRURGZXN5QjYwcE8weWlvUm5qYjgxekJ5UVRCNjE4ekQ4Mm5VVU5lYmdjbTRSaTRyb0tJcGxQVTdLX0lRU09wTkpFeFM3bzdKdHk4bTBRdG9mbkVpdlQ1NXBNX1k4SzRPemQ4Ymh3ZzVBbDR3bmU5QXhfUVhEdldmZ3EtMl92WUhmMGN1bHJZYnZ3d2dzZkFBSXN1M0ZydkJRb0JEMFZ6THlLU2FBVFVkdHhVTU1ocnphRFdnNFZiR25zeDZrUUZpbVpwVmtYQjloQS1EUDVNb0JBUFFpZ1NCP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghpjb3Zlcl93YXkxOV9nYXRlX2J1aWxkaW5nNygB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiMWFv9o-BkueNfkVOClSJlzOylQ5qesRhLv-ZEZO0q7Kmhp-fHZXRdEDFesyB60pO0yioRnjb81zByQTB618zD82nUUNebgcm4Ri4roKIplPU7K_IQSOpNJExS7o7Jty8m0QtofnEivT55pM_Y8K4Ozd8bhwg5Al4wne9Ax_QXDvWfgq-2_vYHf0culrYbvwwgsfAAIsu3FrvBQoBD0VzLyKSaATUdtxUMMhrzaDWg4VbGnsx6kQFimZpVkXB9hA-DP5MoBAPQigSB?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35267071632715,7.894158198021898,0 98.3526824794139,7.894200700473558,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="01C0E1202742705A0766">
+		<name>cover_way20_gate_corridor</name>
+		<LookAt>
+			<longitude>98.35254294288509</longitude>
+			<latitude>7.894197648298984</latitude>
+			<altitude>35.43288554944051</altitude>
+			<heading>14.19071639075316</heading>
+			<tilt>0.1369050683918784</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>87.68834474260076</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaTZyd2w0MFRpVEJkY2g4N0xIVUtUbTYyK0xqanQ2MXdTNjgxMXk3UFBnN2hPWkRXc0xteEQwWHh4OElTQ3pqT1hOSy9kYzBWMFFUR29jbWlWOVNuNmJpL0NRYUxRR0JlMzFReWp1UlZSbDQ4ZVQyd1pRUHR5bzdCeG93bVZGQkhjYmx5MW12aEY2T1pKTzdBdG5BR2xBNXJGcjl6WUZhZWk0ckh2b3o5cWtPR2lsQkR3M0RGZm90QUVpckhrdG0vTllYN3VRbkNnampSckx4R1B3SHo5YmRlSmMvZFB3NU82Z3hDcVgxYnlQMkhVUlRiNkJub21hQlQxWmVuQnk5dFE9">
+				<ex:extension>base64;IpYFCpMFCosCEogCQUJrSkFaaTZyd2w0MFRpVEJkY2g4N0xIVUtUbTYyK0xqanQ2MXdTNjgxMXk3UFBnN2hPWkRXc0xteEQwWHh4OElTQ3pqT1hOSy9kYzBWMFFUR29jbWlWOVNuNmJpL0NRYUxRR0JlMzFReWp1UlZSbDQ4ZVQyd1pRUHR5bzdCeG93bVZGQkhjYmx5MW12aEY2T1pKTzdBdG5BR2xBNXJGcjl6WUZhZWk0ckh2b3o5cWtPR2lsQkR3M0RGZm90QUVpckhrdG0vTllYN3VRbkNnampSckx4R1B3SHo5YmRlSmMvZFB3NU82Z3hDcVgxYnlQMkhVUlRiNkJub21hQlQxWmVuQnk5dFE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ0pKdk1KcDU1bWxEbUhkUGZ2VjBSLVp2azkySXpmd0p0MHhHUWViM3FPVWFvNFc1a3dSZVI5VEhnV0ZoQXFmYk9oSzlUTFJhc2VCdmdsRVVTb0pmakxSeGdIcENyQ0RlQ2tvd0xsVFJvaGppR3hoWG9BeWFndHpEODR3NGJqVUtNMkJNY1puTmVtTUR0eEV2aTdRZ3YzTEtnNUFNaUJYeFR0bnljUlhDQlBGTHMyM2NXMlpWNnFiam1TWVMzUTNuRHFBanBVc2syaUZTWkpjUWZyRHhPODRtTVJhTVVJWE1RVnZfdW00VVlFSUpKSnAyekdZbUlRVFR6OE4yX2h1TFV2b3VXcXVldnR2S0VzP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghljb3Zlcl93YXkyMF9nYXRlX2NvcnJpZG9yKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgJJvMJp55mlDmHdPfvV0R-Zvk92IzfwJt0xGQeb3qOUao4W5kwReR9THgWFhAqfbOhK9TLRaseBvglEUSoJfjLRxgHpCrCDeCkowLlTRohjiGxhXoAyagtzD84w4bjUKM2BMcZnNemMDtxEvi7Qgv3LKg5AMiBXxTtnycRXCBPFLs23cW2ZV6qbjmSYS3Q3nDqAjpUsk2iFSZJcQfrDxO84mMRaMUIXMQVv_um4UYEIJJJp2zGYmIQTTz8N2_huLUvouWquevtvKEs?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35273706268644,7.894150555020551,0 98.35269391435718,7.89407888223811,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="08325F513942705A58A8">
+		<name>cover_way21_gate_building3</name>
+		<LookAt>
+			<longitude>98.3526154344412</longitude>
+			<latitude>7.894086116205302</latitude>
+			<altitude>34.94107229513261</altitude>
+			<heading>14.19072635162127</heading>
+			<tilt>0.1369050785054758</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>88.18016760661523</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaakszODhTeEZhL3JUdWRIbWUzUDdGVzRDVlE2ZmpuSmdYV1Jya3pnZ0d5L2I5b1ZMc1RjVVNCYnk2Vkw3dEc1aTZYaEpBLytneE96WUZrMG00MHJFRDMrb3MyWFdJeXhmRTVVZEZQeDNiUTlFQm1rT0ZhVXV0ckJYejg4WFo3Zzgyeml5VXY1bDVDQnpqc2FSQitsNk8vcG13UENxaUN0QlhybG5qNVdoeU0rdDA5ZHdVU2RETVorSnFqWHFqSUlxWXJpaTNXaFV5dkxYeVNNcVJjaHVlOVdRSkZSSmtkaGNKeHN3TmYwSVpLOFprY1ZyN1VCS1dYaFVGNWdqa2hhSkE9">
+				<ex:extension>base64;IpcFCpQFCosCEogCQUJrSkFaakszODhTeEZhL3JUdWRIbWUzUDdGVzRDVlE2ZmpuSmdYV1Jya3pnZ0d5L2I5b1ZMc1RjVVNCYnk2Vkw3dEc1aTZYaEpBLytneE96WUZrMG00MHJFRDMrb3MyWFdJeXhmRTVVZEZQeDNiUTlFQm1rT0ZhVXV0ckJYejg4WFo3Zzgyeml5VXY1bDVDQnpqc2FSQitsNk8vcG13UENxaUN0QlhybG5qNVdoeU0rdDA5ZHdVU2RETVorSnFqWHFqSUlxWXJpaTNXaFV5dkxYeVNNcVJjaHVlOVdRSkZSSmtkaGNKeHN3TmYwSVpLOFprY1ZyN1VCS1dYaFVGNWdqa2hhSkE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaFJQeTYycE01NDBfZGp2TG1GSmxKaXF5MWRQeGtMb0hSSjJSekgyODNiYTdTZ0piYVdPVTEzNk9PUFAzQWpNbTNmZ3NRQVNyRTQwZXhwOXZWeUxvdVRqQU9ORTE1X2JDT0k3NUJGX2pLRUVoVDJWbkFLQ05sS0xmbXZSbzZyaFAwVjM4dWl0ME1SNm5WcjZTbEIzT1ktZExablJNbWRyOFN1ZHppV2NPcHBObjVQVUNIOHVOU1BZS2VVN2VVcVROVzVvbTdKclhEZWZhUWZoVEhxMjBKOEk4OC1YZk83am5sTC1iTHpKbXFabmt1c2l2Y3VSVGdtRGEyVkdSQTZDRHpUNXN4WWMtTFhVSnVTP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghpjb3Zlcl93YXkyMV9nYXRlX2J1aWxkaW5nMygB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhRPy62pM540_djvLmFJlJiqy1dPxkLoHRJ2RzH283ba7SgJbaWOU136OOPP3AjMm3fgsQASrE40exp9vVyLouTjAONE15_bCOI75BF_jKEEhT2VnAKCNlKLfmvRo6rhP0V38uit0MR6nVr6SlB3OY-dLZnRMmdr8SudziWcOppNn5PUCH8uNSPYKeU7eUqTNW5om7JrXDefaQfhTHq20J8I88-XfO7jnlL-bLzJmqZnkusivcuRTgmDa2VGRA6CDzT5sxYc-LXUJuS?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35290303047192,7.894055154970277,0 98.35286431642363,7.893991079833403,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0AFF8EF29A42705AAD10">
+		<name>cover_way22_gate_corridor</name>
+		<LookAt>
+			<longitude>98.35236690605613</longitude>
+			<latitude>7.893888353171709</latitude>
+			<altitude>37.29390691315749</altitude>
+			<heading>14.19069221819091</heading>
+			<tilt>0.1369050249159136</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>85.82732837400728</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaanhyM2VKcVRTVllHYjRkWjZxNDVPc205N0VFMnp4a2UwMy9QM2dXODZiVy92bUxKKzhucjR4T3RLRGY1cm5uZzBMbzBJUFhFVllxUmtqVDlrWi9tNzcxT29ZWnJmYTRpZXI2SnlaYThZRW9ydVpkOVdtTGwreWduSHNsZHQ2eGRScURWU0FBVlVLbHVuM2dmQnJacnhXNVFsbmJrNHlXQmNEWWFaUC96cTUvRjI5U0FPVVJmc0JTWGtqTEpVWWpaVXBrTXVCeTMwd25leHJCWTNKU3p4NHFoVU1YZ0g0U25kVXdLOXVNTlNIS3lid3BZWW1tckJmWVlOc3M1WHF3Mkk9">
+				<ex:extension>base64;IpYFCpMFCosCEogCQUJrSkFaanhyM2VKcVRTVllHYjRkWjZxNDVPc205N0VFMnp4a2UwMy9QM2dXODZiVy92bUxKKzhucjR4T3RLRGY1cm5uZzBMbzBJUFhFVllxUmtqVDlrWi9tNzcxT29ZWnJmYTRpZXI2SnlaYThZRW9ydVpkOVdtTGwreWduSHNsZHQ2eGRScURWU0FBVlVLbHVuM2dmQnJacnhXNVFsbmJrNHlXQmNEWWFaUC96cTUvRjI5U0FPVVJmc0JTWGtqTEpVWWpaVXBrTXVCeTMwd25leHJCWTNKU3p4NHFoVU1YZ0g0U25kVXdLOXVNTlNIS3lid3BZWW1tckJmWVlOc3M1WHF3Mkk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZzZSY1hQQ3VmX0ZvLWRHSDBJQUFXZkNnclc2YVVGd2g1UlpibHNlbHhhYUJFRnlGd19oeVpFVnktQzdEZ2RFWGl6V3BveTFOLVU0RmZiNHRJQVF4UHl5UW1wM1FTY0ZkWDVhQjczbXlFM0N4NDNJOHZQVF93Njk3NWQ5Q2kwRkpkMDdvZUNraGlOSDcyLTdmQUNiRnFqVnU4aHFHUkhZWFdrNm1sVmdtUGVjM202TjgwYnpmWVN2YWsyeHFGNGRKTDNIcjR0TjB5azBnbDFUcDhNSllBZ3JzTEo3MUlBcTRTYTdnVXdlTms1R2RWWnYyZmNkeHRSaHpqMF9KdkstTE0xUG1xTzJHQ0xFamVZP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghljb3Zlcl93YXkyMl9nYXRlX2NvcnJpZG9yKAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZg6RcXPCuf_Fo-dGH0IAAWfCgrW6aUFwh5RZblselxaaBEFyFw_hyZEVy-C7DgdEXizWpoy1N-U4Ffb4tIAQxPyyQmp3QScFdX5aB73myE3Cx43I8vPT_w6975d9Ci0FJd07oeCkhiNH72-7fACbFqjVu8hqGRHYXWk6mlVgmPec3m6N80bzfYSvak2xqF4dJL3Hr4tN0yk0gl1Tp8MJYAgrsLJ71IAq4Sa7gUweNk5GdVZv2fcdxtRhzj0_JvK-LM1PmqO2GCLEjeY?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.3525043774558,7.893789417519073,0 98.35254638627983,7.893849857855428,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0F273CC0EC42705AF41C">
+		<name>cover_way23_gate_building6</name>
+		<LookAt>
+			<longitude>98.35239713505248</longitude>
+			<latitude>7.893754623318016</latitude>
+			<altitude>37.3352939558246</altitude>
+			<heading>14.19069636964622</heading>
+			<tilt>0.1369050229778505</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>85.78593897595056</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ2VXcmxFK1JyM2d3Y1BqcTFrZjhuRXhaa1VIMUcyU0p3WXVMRG5DcUpGTWFFZW1zK2IwaHFzMVFHVkh0MGpBMHRic3BiYXdlcWpiYTdQNnJod0VMdXcrOHRyTnhZUytXaU42cXdxMTlQQ09NUGtoTHROS2ZrRXB6N1M4NDJmaW1OUUd6RVRXWGQrTlNhM3h1bk9QdSsyQmdHWnFDVmRXZVlhaUd0VmhzclpSOWI2SFloM1JaSmJ0aCtkRS9UWG8wQTc2ZDUwazhnRUJZMFNKUC8vWnZVZjlEQVpyLzZEaEJjL1V4dVY3eWdKY3ZqNnlxdTlDdFI0RnZOam05SGZqZms9">
+				<ex:extension>base64;IpcFCpQFCosCEogCQUJrSkFaZ2VXcmxFK1JyM2d3Y1BqcTFrZjhuRXhaa1VIMUcyU0p3WXVMRG5DcUpGTWFFZW1zK2IwaHFzMVFHVkh0MGpBMHRic3BiYXdlcWpiYTdQNnJod0VMdXcrOHRyTnhZUytXaU42cXdxMTlQQ09NUGtoTHROS2ZrRXB6N1M4NDJmaW1OUUd6RVRXWGQrTlNhM3h1bk9QdSsyQmdHWnFDVmRXZVlhaUd0VmhzclpSOWI2SFloM1JaSmJ0aCtkRS9UWG8wQTc2ZDUwazhnRUJZMFNKUC8vWnZVZjlEQVpyLzZEaEJjL1V4dVY3eWdKY3ZqNnlxdTlDdFI0RnZOam05SGZqZms9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaTVuU3psSlQwQmRZLXlDbWh1NmlnWl9nenRHU1JpVlA5bXB3aU41Z0Z3U3NPM1N1OGVCUDlUMGZGVk0xOUpVQ2t4REVtdWRtbWdSd3o1VlNaTkN6YUVHUUx0MkZiZ2huYk5Nb05qV3NZdHd2V2RoMDJYOU1xT1NvQWR5MUt1dGllZy1FTVhTLUp4VGF5UnFGQmpfWkFqWnZHaXNpOVRVNUJVamFOTkZKeDFWTlFhWV9LaEd2OTVLN2doaUJKejZlQ3NzMmpaeU9Ycml6N3k5aUNYeDQ2bkFCblA0c2VLekkzSG82SXN0aGxHc1pBZjZ2bHFkQmFIZ1BIVnpZS0xYdmtfeS1raDZkWV9lM3M0P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghpjb3Zlcl93YXkyM19nYXRlX2J1aWxkaW5nNigB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZi5nSzlJT0BdY-yCmhu6igZ_gztGSRiVP9mpwiN5gFwSsO3Su8eBP9T0fFVM19JUCkxDEmudmmgRwz5VSZNCzaEGQLt2FbghnbNMoNjWsYtwvWdh02X9MqOSoAdy1Kutieg-EMXS-JxTayRqFBj_ZAjZvGisi9TU5BUjaNNFJx1VNQaY_KhGv95K7ghiBJz6eCss2jZyOXriz7y9iCXx46nABnP4seKzI3Ho6IsthlGsZAf6vlqdBaHgPHVzYKLXvk_y-kh6dY_e3s4?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35256666501567,7.89375494711499,0 98.35244819595367,7.893556127433035,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0D4159E38342705C28EE">
+		<name>cover_way24_gate_building7</name>
+		<LookAt>
+			<longitude>98.3529838116408</longitude>
+			<latitude>7.894539108185706</latitude>
+			<altitude>34.0629213231943</altitude>
+			<heading>4.375715681244583</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>202.5240553529147</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaUZqN3pvY0dTbGl1WmxiY0hhMWJRQTBoalZqaWxSUWZBSjNZdWtOMmFqZ1c5MlMyTGdXUXRmNWt0VEV5QWZFSjV4b2F6aEZ1Qm5JajZRRFFPWFBOMDRleTg4ajQzTVdPUHJlaStxRTU5bGlaUU0xN2E0WHlSSGVpZUJSWklIN2dlNlM3Qm1ocXJ5M2JsZTlDVWFDYm1kL2tVVktna0RCckpJRFFLVi9id0UzQ2lLV1I1dWZnMGlFaUw5dFlHQUpwdE1jYWpmaGFja2I2a0c2aDZCZHFadVZjcFlBTkIwTnFENThxWVpUUXFyN25MN3FaUk5LeVR1RkJscEJpYzJkMmM9">
+				<ex:extension>base64;IpcFCpQFCosCEogCQUJrSkFaaUZqN3pvY0dTbGl1WmxiY0hhMWJRQTBoalZqaWxSUWZBSjNZdWtOMmFqZ1c5MlMyTGdXUXRmNWt0VEV5QWZFSjV4b2F6aEZ1Qm5JajZRRFFPWFBOMDRleTg4ajQzTVdPUHJlaStxRTU5bGlaUU0xN2E0WHlSSGVpZUJSWklIN2dlNlM3Qm1ocXJ5M2JsZTlDVWFDYm1kL2tVVktna0RCckpJRFFLVi9id0UzQ2lLV1I1dWZnMGlFaUw5dFlHQUpwdE1jYWpmaGFja2I2a0c2aDZCZHFadVZjcFlBTkIwTnFENThxWVpUUXFyN25MN3FaUk5LeVR1RkJscEJpYzJkMmM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaWhqQ2dXSFdwOVlsMW9zNDZfVVZJQmJUWm9pQzdMR256TmJDVkl4VTJ3MzR5S1RuSE8yNGVKd19FU0JXTlM3MnFQc2xYalcxUHVPSjAzekhoU0J1UEwyY2N0aXlBUnZuWVFOMWZQSFdTUXlUdG5zOU8ySjl6eXNuSGw2bkNXWE5KR0RNTTBJRXRZTjRBWWtZY281WGZWSHBPUkZKQThoU2dJWFFPNGRhXzlmZjE4LU1RQVVtTzgybG8xaG14TmxOR0NMVzRsUFJLRzNLdFFBT1FxMG9aNmdUZ3hiVERKTDh2TlFrUUFTV0N0NWxPSW5OcnlFblhnVFk4bWtvb2pfcUphY3RzQmxueGRZTlppP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghpjb3Zlcl93YXkyNF9nYXRlX2J1aWxkaW5nNygB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZihjCgWHWp9Yl1os46_UVIBbTZoiC7LGnzNbCVIxU2w34yKTnHO24eJw_ESBWNS72qPslXjW1PuOJ03zHhSBuPL2cctiyARvnYQN1fPHWSQyTtns9O2J9zysnHl6nCWXNJGDMM0IEtYN4AYkYco5XfVHpORFJA8hSgIXQO4da_9ff18-MQAUmO82lo1hmxNlNGCLW4lPRKG3KtQAOQq0oZ6gTgxbTDJL8vNQkQASWCt5lOInNryEnXgTY8mkooj_qJactsBlnxdYNZi?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35317308080094,7.894192224859565,0 98.35304965122965,7.894266955600109,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="04738E689B42705D5A0F">
+		<name>cover_way25_gate_building5A</name>
+		<LookAt>
+			<longitude>98.35332562884705</longitude>
+			<latitude>7.893516910857157</latitude>
+			<altitude>36.50880513138854</altitude>
+			<heading>4.375715681174048</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>118.8804334745874</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ2d0RmIwa1J4U3J6Y2pBbHdEM21xMC9TZ0trYkxZb1g4dEtWcVlraVJpQWRMd3hieWlCejJYUDVKemw0S1BSRitZRkM4alZ4Qzk1dzB3bnV1aVc0blVmMEdhVU9XM0VmcG5IMTFTNVQ1ci9QMkJGZVE5RFV6QmZTTnNRQVhyMVh1THNmUTZiSlFmbGdQSHhtbWlsRjVQRVhPOUtjYXFTYWlOeWVveHZmRS93bTFSSWtMUW5oMFdhemdxTmF0WUpTM3NEUXhqN3drTnpZWWM1WjVjR0MySUlVVjhsNEphdDFKbmxzRk1MWVJjU3krN3dMMEJYU0tZVlpmVG96d0xHd2c9">
+				<ex:extension>base64;IpgFCpUFCosCEogCQUJrSkFaZ2d0RmIwa1J4U3J6Y2pBbHdEM21xMC9TZ0trYkxZb1g4dEtWcVlraVJpQWRMd3hieWlCejJYUDVKemw0S1BSRitZRkM4alZ4Qzk1dzB3bnV1aVc0blVmMEdhVU9XM0VmcG5IMTFTNVQ1ci9QMkJGZVE5RFV6QmZTTnNRQVhyMVh1THNmUTZiSlFmbGdQSHhtbWlsRjVQRVhPOUtjYXFTYWlOeWVveHZmRS93bTFSSWtMUW5oMFdhemdxTmF0WUpTM3NEUXhqN3drTnpZWWM1WjVjR0MySUlVVjhsNEphdDFKbmxzRk1MWVJjU3krN3dMMEJYU0tZVlpmVG96d0xHd2c9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaalRFUlF5TUxNTTE5dUF3YzU5bjVtdDNUdDd2V19wRXYzcy0yYkdOMU0xNXlLVnd1dmhYYjZIVzNSb3VXQ0ozcm41M09BbFdhaEJ0QUQ3bVJVd2s0dl9CeG9DMTZ1NEoyQ0w4TnVfYnhfNU5oVFl1TzMwNzZKWWs1a1FaR2JkZXpyTGZNMGlBNDliRFVoMlhsNVV0dGJ6R2NpbGFWMThHOUwxaTh0U001MmE3T2FZRjJ1NmlNeUJqWVRXa1hWbGRKSHhQc2hWSlBOaWEtUVY1bHZyNU5sTVNVa2w2c0xaX3dCNzF4dFl4d19ReUJwU05Ud3dwVWZYejhMN1FzOTVsVndaZ210eThodWZzZkE0P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghtjb3Zlcl93YXkyNV9nYXRlX2J1aWxkaW5nNUEoAQ</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjTERQyMLMM19uAwc59n5mt3Tt7vW_pEv3s-2bGN1M15yKVwuvhXb6HW3RouWCJ3rn53OAlWahBtAD7mRUwk4v_BxoC16u4J2CL8Nu_bx_5NhTYuO3076JYk5kQZGbdezrLfM0iA49bDUh2Xl5UttbzGcilaV18G9L1i8tSM52a7OaYF2u6iMyBjYTWkXVldJHxPshVJPNia-QV5lvr5NlMSUkl6sLZ_wB71xtYxw_QyBpSNTwwpUfXz8L7Qs95lVwZgmty8hufsfA4?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35359650836104,7.893510497426313,0 98.35373005928139,7.893431888686107,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="03A7F1618B4274663A84">
+		<name>cover_way26_gate_building3</name>
+		<LookAt>
+			<longitude>98.35259394185434</longitude>
+			<latitude>7.893691299662865</latitude>
+			<altitude>37.33530684610081</altitude>
+			<heading>14.19076854444439</heading>
+			<tilt>0.1369051695810616</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>89.08888015591403</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C2F120B5942E446FAA0</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ0hJQWpTWjFzajkreUt0eHZVSHQ5NzZlU1hTOXhFcTRpcTlLeVdxcmVheW9saVZQY2MwNWhwUWRiNzBFZWxmQi80R3VVcXFLVXlVMCtBRWFLZ1kzb0V5SFc5bXRwRkJVY2Q5MGZzUHAva0hRdzVvVTFJZSt1Yzk5VERwVStxams0TnlMZFRINFAxZDNaMitZWmtVUkkxdkZIdjduUHNycnBvYnN2bjkvek5hQ1VSWWM1VWIxYnErUUtBb2w3cytzV3JaS3RXcU1Na08wcEgxUmtDdTdvWmdJUFQ2OUhxeTNtTmpEUmFpYkhtU1JBUmNLWGRCdmFFRVlYYTJmd1pxWjg9">
+				<ex:extension>base64;IpcFCpQFCosCEogCQUJrSkFaZ0hJQWpTWjFzajkreUt0eHZVSHQ5NzZlU1hTOXhFcTRpcTlLeVdxcmVheW9saVZQY2MwNWhwUWRiNzBFZWxmQi80R3VVcXFLVXlVMCtBRWFLZ1kzb0V5SFc5bXRwRkJVY2Q5MGZzUHAva0hRdzVvVTFJZSt1Yzk5VERwVStxams0TnlMZFRINFAxZDNaMitZWmtVUkkxdkZIdjduUHNycnBvYnN2bjkvek5hQ1VSWWM1VWIxYnErUUtBb2w3cytzV3JaS3RXcU1Na08wcEgxUmtDdTdvWmdJUFQ2OUhxeTNtTmpEUmFpYkhtU1JBUmNLWGRCdmFFRVlYYTJmd1pxWjg9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaakltNzhZbC1Vb1g2TVFmREE5Z0p2SzMySTQ3WnhRS29MWTI5azQ4SDB3elhkWmJZR2piR2JiTHJHcWM4TDFwQ3B2SjlEamJoUWxOWTRrZVJOS3R6SVpQdTZPWXhhVEdmSUJMajUzZ2w5d1FCdnRyQ1c4U2ZNYldBU0lpbmFaNzg3NFptRkxHcEhHN1dreVFRU3lLUkIwcjV2QW9tQUxkTk1jNnZLUWhIdTVPNXRZNWFaTlYyU1B0emhIWnRHV1pvV2ZFbFpjeVRhZTdKVnhQcldWdEt4WEpfUXh6a210YUxmNjlmWHpWZ0RvYlU0djNQYTNTVkZVS3BMd0ZvVThpZjZfNmNKdjhfNnBKZ2dYP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9Ghpjb3Zlcl93YXkyNl9nYXRlX2J1aWxkaW5nMygB</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjIm78Yl-UoX6MQfDA9gJvK32I47ZxQKoLY29k48H0wzXdZbYGjbGbbLrGqc8L1pCpvJ9DjbhQlNY4keRNKtzIZPu6OYxaTGfIBLj53gl9wQBvtrCW8SfMbWASIinaZ7874ZmFLGpHG7WkyQQSyKRB0r5vAomALdNMc6vKQhHu5O5tY5aZNV2SPtzhHZtGWZoWfElZcyTae7JVxPrWVtKxXJ_QxzkmtaLf69fXzVgDobU4v3Pa3SVFUKpLwFoU8if6_6cJv8_6pJggX?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<LineString>
+			<coordinates>
+				98.35263047627275,7.893719152033364,0 98.35265786148445,7.893756317494752,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+</Document>
+</kml>

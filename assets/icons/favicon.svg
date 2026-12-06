@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<style>.bg{fill:#4f46e5}.pin{fill:#fff}@media (prefers-color-scheme:dark){.bg{fill:#a5b4fc}.pin{fill:#1e1b4b}}</style>
+<rect class="bg" width="100" height="100" rx="22"/>
+<path class="pin" d="M50 10a26 26 0 0 0-26 26c0 20 26 54 26 54s26-34 26-54A26 26 0 0 0 50 10z"/>
+<path d="M37 40c0-11 8-18 24-18 0 14-6 23-19 23l-6 6z" fill="#15803d"/>
+<circle cx="62" cy="44" r="6" fill="#f59e0b"/>
+</svg>

@@ -1,0 +1,2799 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="1Ih7JW8DawsHLLIUoC8mrXugaRQz3WrSm">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>Campus POI &amp; Facilities</name>
+	<visibility>0</visibility>
+	<gx:CascadingStyle kml:id="__managed_style_13EE6920FF42E4473EC4_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2211&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_003196B64B42E4473EBC_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=e87abd&amp;id=2130&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0FDDB28DB742E4473EC0_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=303f9f&amp;id=2007&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_15C55C6F6F42E4473EBC_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=d32f2f&amp;id=2053&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_15C55C6F6F42E4473EBC">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_15C55C6F6F42E4473EBC_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_15C55C6F6F42E4473EBC_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_058BEC490742E4473EBB_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=d32f2f&amp;id=2244&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_058BEC490742E4473EBB_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=d32f2f&amp;id=2244&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0FDDB28DB742E4473EC0_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=303f9f&amp;id=2007&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_058BEC490742E4473EBB">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_058BEC490742E4473EBB_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_058BEC490742E4473EBB_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0DC3CDC3AA42E4473EC4_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ef5350&amp;id=2112&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_15C55C6F6F42E4473EBC_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=d32f2f&amp;id=2053&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_1B80A85F5A42E4473EC0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1B80A85F5A42E4473EC0_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1B80A85F5A42E4473EC0_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_003196B64B42E4473EBC">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_003196B64B42E4473EBC_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_003196B64B42E4473EBC_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_01E4D4D76842E4473EBF_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0FDDB28DB742E4473EC0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0FDDB28DB742E4473EC0_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0FDDB28DB742E4473EC0_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_01E4D4D76842E4473EBF">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_01E4D4D76842E4473EBF_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_01E4D4D76842E4473EBF_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0E5E971FDF42E4473EC6_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_00B4C8130D42E4473EC1_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2343&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_18D4A02D5242E4473EB9_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=42a5f5&amp;id=2336&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_24E99ED9F942E4473EC4_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=5c6bc0&amp;id=2155&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_1B6535F8F742E4473EC6">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1B6535F8F742E4473EC6_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1B6535F8F742E4473EC6_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_18D4A02D5242E4473EB9">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_18D4A02D5242E4473EB9_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_18D4A02D5242E4473EB9_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_0A5A07E42042E4473EB9">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0A5A07E42042E4473EB9_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0A5A07E42042E4473EB9_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_0E5E971FDF42E4473EC6">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0E5E971FDF42E4473EC6_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0E5E971FDF42E4473EC6_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_19F7B6AF3142E4473EC3_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2285&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0105FF41EC42E4473EC3_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=8d6e63&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1B6535F8F742E4473EC6_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=42a5f5&amp;id=2200&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0DC3CDC3AA42E4473EC4_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ef5350&amp;id=2112&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_19F7B6AF3142E4473EC3_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2285&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_19F7B6AF3142E4473EC3">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_19F7B6AF3142E4473EC3_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_19F7B6AF3142E4473EC3_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_21A905F7F642E4473EB8_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>data:image/png;base64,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</href>
+				</Icon>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0A5A07E42042E4473EB9_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2336&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0105FF41EC42E4473EC3_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=8d6e63&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_2C8674309042E4473EC0_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=66bb6a&amp;id=2331&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_21A905F7F642E4473EB8">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_21A905F7F642E4473EB8_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_21A905F7F642E4473EB8_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_1FBA29790442E4473EBF">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1FBA29790442E4473EBF_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1FBA29790442E4473EBF_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_2C8674309042E4473EC0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_2C8674309042E4473EC0_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2C8674309042E4473EC0_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_1B0A67DB0A42E4473EB8_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2174&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0A5A07E42042E4473EB9_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2336&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1B80A85F5A42E4473EC0_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffa726&amp;id=2010&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_21A905F7F642E4473EB8_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAQAElEQVR4AexdCXwV1dU/L3kJhIQkJKwSEQVBQHYrO7IvFkE2WRSsYqtFrBUqVStYsCqu4FpaRFnKUsGFpYhWC7V0sa64fKKiRVSQVSWsWeA7J8ngy8ube++8NzPvzszJ757Mcs9dzv/c+8/M3JmTFOAfRoARCCwCTACBdT0bzggAMAHwKGAEAowAE0CAnc+mBxsBsp4JgFBgYQQCigATQEAdz2YzAoQAEwChwMIIBBQBJoCAOp7NDjYChvVMAAYSvGUEAogAE0AAnc4mMwIGAkwABhK8ZQQCiAATQACdziYHG4FI65kAItHgfUYgYAgwAQTM4WwuIxCJABNAJBq8zwgEDAEmgIA5nM0NNgLR1jMBRCPCx4xAgBBgAgiQs9lURiAaASaAaET4mBEIEAJMAAFyNpsabARiWc8EEAsVPscIBAQBTxBAQUGXDDf94XZ7btoW1Lbc9qnb7cXrV+0JICev7si9+97dl1evYed4jbRSLrd2/V579797ILtO/cFWyrGuvgjk5J0xgHyak1+vrxu9zK9fcOGefe/uycqrM8aN9hJpQ2sCoMlf+P2BZ4pOHMs8dHDfq06TAE3+wu8OvFR0/FjGkW/3r2MSSGRo6VGWJv/hQ/v+Qj49/P3BF50mAZr83x/Y+7fiE8dqHv3+4ApdSMDMG9oSgDH5T5aWlvWxpLiohpMkYEz+0pLidAKrtKQklUmAkPCuGJMffRomK3Cb5iQJGJMfx2omtYdjN6Q7CZRNLuqsThI9+Y2+IbCOkED05DfaYxIwkPDeNnryGxY4RQLRk99oT3cS0I4AzCa/AajdJGA2+Y32mAQMJLyzNZv8hgV2k4DZ5Dfa05kEtCKAmrn5w+ieHwET9ssggfx6BZ0MkOPZ4uTvTff8OCDKLvvN6jBIINOlh0hm/eDzcgSy8uv1oXt+9GlYpI35xu1AH5GeLE82+Y3yOKbLbgdq5uYPN865tRW1I5xoooJO5FWvkbUzJSW1UKVuIoHvD+79W7wPBnHy98LJvxEHgnDyG30JhVIP1sysuds45q2eCFSrmbMLQikHVHqHvicS2Bjvg0HVyW/0Bcf24WoZmTuNYx22WhHAvl1fvFOrToPe4bT071XAIRLAB4OWSaBi8r+EA0Bp8ofTqu2r3eDMXt/s3P5/Kv1ineQhcGDHJ9tyG57VKzWt2h6VXuAYIBKwvDpgdfKH09ILcdz13r9751sq/XJLRysCIKPjIIEMKySATqC//Dz5CWyfymkSSK/2jYqJVknAL5OfsNGOAKhTTpEAT35CNxhSRgJnnNU71WYS8Nrkl3lbSwKgTttNAjz5CdVgid0k4LfJT6NBWwKgztlFAjz5Cc1gil0k4MfJTyNCawKgDiZKAjz5CcVgS6Ik4NfJT6NCewKgTkaQwCE6lgmuDpQ9GMypXf9XuNRn5YHfHn7aL0PXm/kGCYStrg7gGKJ3+3FMlb3eK7M+nJZ+CP/oaPG0X9ZXyvcEAVBHK0igFwKsukSY8f3+b+7HJ7yqS317cfL34aU+QtufQiSQQ0uEFh4M0hiyMPlpqa+Pbkt9Im96hgDIiAoSUH5PgMqoSDitGk3+3jz5VdDytg6RQK6F1QFVa8Npeq7zy/rvKQIgY+wmgTBPfoI1UGI3CYQ9OvnJ6Z4jAOq0XSQQ5slPcAZSiATq4ZVAWPF2wAyksKaT36y/0ec9SQBkRAQJKD0YpDKREgqFirPzag/jy/5IVIK1v2vHJ9ty8uoODYVSiuOx3OuTn2z2LAFQ5ytIQPnBIJUx5NSpU2kH93y9EY/vQamPwilYCNRGc2cd+ObLF0+dOpmG+5aSHyY/GexpAiADKkgg3geDOVjHLSj/Q5mP0hSFk78ROAvNewTlC5SZKPkolpJfJj8Z7XkCICOIBHCpZhXtxynVsdy1KB+hLEVpg8LJXwich+YsQdmOcgNKDZS4Eo61lTov9VkxyhcEgAbTJdwI3CaawljBFSjvoqxF6YbCydsI/Ai7vxrlQ5QJKORj3CSURmJppfdLUE/r5BcCGIQo56HYlUJY0SUoWypkCG7pHG44eQAB8lV/7OdfUf6LQhPWzrFOY20A1uv5ZCcoyQRjnION01XAOqz/PRS6OrDjLwhWxckBBFKxzstQ3kR5GaUfilNpvFMVu1mvHwiA3tEe6gJo52Mb9HyA7iEn4z49N8ANJw0QoMvxa7Af21D+jNIBxelEY47GntPtWKrfqrIfCMBtR9BT5McRaFo5+DVus1E4JQeBLGz2lyhEygtw6+YqDk3+Ydimp5MfCMDJy3+Rc+ndgTmoQEEe+V0CBMLFVLaGj+3tQJmLciZKMtLYZDRqZ5teJwB6GDNQBEiNrCw4txVdvYu0Esoz3iX4HGt5DMXNv0LYXKASXX09ihYT6ca1ho9llVLTFq2gRiZdYAjVaezRGBQq6ZzpdQIYheDS/R9uYqeLBg+BeSuehTr1G8RWsO8s/Qfj67E6ug9dids2KJzsQcBYw/8Uq5uCQljjxplUu159ePiZ56HXxbT4I2yDxh6NQaGSW5nxtON1ApBe/g8aNQbqF5wJc5evgowacb/7YQVbehI9BgvwuwQIQoIpeg2f3vdIsEpx8eoZNeChZc9A/YYFMHAkLSiI9TFXOgZRR9vkZQIoQFR7opim3Px86Nyr/B+/tGjXAWbPXwgpKa6ZTGvRl2Dn+F0CBMFCItycXMM37UooFIJZT/wRWnW4oEync+++QGOo7MD8F41BGovmGhrnuDYbHMCA6FnY/35Dh0M47Yc/Gn2GDIPrZ8xS7krtzEzo2+QcSMGBoVwotqLxLsHbmM3vEiAIMRJdOZFPCaOE1/DJZ4NbnA8NsnNiNBX71JSZs6HfsB9eKKWxE3kcuxTQGKQrPpNsvU9T5/XuoXnvxptnlefQ5X/53g+/f3LjNLj0iit/OCHY23/kCNTJyoT1V06AUa1bQXoqjVFBAXlWO1ThdwkQhIhE99GRa/iEUUS2td009NEVF3SGt6bdDmfn1Ybdh5QiyMEl464AGhvRrQ0cQZwUfbbKcdJvA6r0SPGEVwmgGdrXEcU00T1cu05dYubf+uAj8KOevWLmRZ9cufV9eG3HDpjVry+8POkncPUFHSEzncZstKalY3qaHfR3CegRu21r+Jnp1WBKj97w0a2zYOHYibBp+8fwxD83KzmlY/eecPs8cgdU+WnfpWvZ84AqGZVP0FikMVn5rAeOvEoAUsYdMGIUhEzu98N4W3DfomXQ+NzmSi667+//gM2f/w/q4C3BtB7d4JVrroLJnTtBbkbCLwMG8V0CW9fwc6pnwPQ+A+Hj22bDg8NGw5m5efDiRx/AzWvp+x+5exs1ORfuX7S80q1iZKlQKAQDRoyOPGW2Lx2TZgWTed6rBBDX5X8k0Nm5tWDeitUqD3ng5KlTcPOLG2Hbvn1lVWRXqwbXd+kEr0y6Cm7p1RMa1KxZdj6BX3Sj6ve4BHTV8zBiFPd3+Fj2dKqP9/Z3DxkOn824C+68eBjUySr3wfu7v4YJy56C0pMnT+ua7eTUyoNH/vwc5OTlmamUnR+kthogHZNllWn2y4sEIL3catysOTRv3VYK9ZnnNIEHlqyEdJzQMuWjRcUwZc162IvPBQzdjLQ0mNC+HWy8+kq4e2B/aJovHkhGOcGWLimuxfxtKCtQHH2DCet3I9Gl8WJsiNbwf4HbhNZim9apC0+MGg+f3nYnTOvVH2pWI8iwVkzfFB6CSxc+AYXHj+OROKWlp8P9i5cDjQGxJkDzNm3hbBxTEj2ys4NEx5HsRCr1IgGMkxmsyNhl1bTv0g1mPPwEhEKhsmPRr92FhUgC6+BYceUQcmG81RjWsgW8MOFyeHToEGh3RgNRNSp59LSRXjOlLxDXYgFaRcCNp5Kxhk9BViZiz9NQ4k4dChrB8gnXwPvT74BJnbtDejhcqa6jxUUw6qn58NV331Y6H+sgFArBb+Y+BnTvHys/1jnFdwI8dxXgNQKg/o6J5aDIcwNHKt2znS5y8WXjYNK0X58+Fu18uGcv3LLxZTiFtwXReqFQCPo0OQeWjRkNT44cDl0aJfyKOrHSJdjOlgqhV9PoHB5qmahv/bFntn2H3/XsJvDCpMnw71/eAiPbdgBa3sP6KyXyxaQVS+CNL3dUOm92cPXUm4Ge+pvlxzpPf1RCITIvVu7pczQ2aYyePqH7jqc6i2D2RClAMU30Ekejc6y/jn/drTNgoNrDHnhl+2fw0JZ/mfaBMmjyEwk8M34sDDi3acyBS3oWhK4CdI1LQFcstF5my3f4NMmHtGoDm6f8CjZdPw1oPV+E0+0b1sBz79HrAyKt8jxa1//5bXeUH1j4fSbeLrZsJ73Cp7HZw0K1SVf1GgFIL/9VJ3E08qFQCO547A/Q+kcXRmfFPH7qzbfguQ8+jJkXebJVvbowd8jFdr5LQM8FlmIb9AksPS/44SYYT7qc0rG9q1DomcWfcSudIahjmsrX8DuVreE/e9V10KXxOaa6RsbSN/4DD2x62TgUbumPw+wnFijd7sWqaOAo4rhYOZXOuXobUKnlOA68RAB0DzlKZGNKSiou2QhVRMWhWvXqMHfZKmhwZiOhnpE569VN8PqXXxqHwu1ZtXKdeJeAIhknIy5B5Br+U2i49UsuLGSkymv4V0JLxQ+3XvvsE5i8erlRjXDboNFZMHf5aqiWkSHUE2UOGD4KUlLpYkekBSMxl4gRN/onLxGA9NPLjt17JPzVX63adeBhXBrKqimP81GCS003rX8R/nfwW2VPG+8S0EtFHnyXoDYaSu9S0832XNxP6CGHsYZPL+8Ya/hYp1L6dN9eGLN4ARSVlkj1M3GJcN7yVZBft65UV6RAX5R27Cq9ws/HOjwTL9BLBCC9/B9k8eEfOipmanJeS7h30Z8gNepJcyzl73HJafKadfDdMfnSU2T5XLza8NC7BI6u4ddTINtI7A4ePQLDFj4OtI08H2s/Ff9iz3lqKTRtSXdOsTSsnRvks9sArxCAUvilr3Z+BYsff8xUNjz/vLK3O/fuBzffc7+S/s7vvoMb1q2H4tJSJf1Ipch3Ce4a2B8a16oVmR3PfnUsRM8GtuF2BUorlHgTlV2ChT9F+QVKQmv4zerUgydGXx5zDR/rVkr0F3/0oj/AZ/vLX8qSFZp29/3QtZ/6H2QaI6Ix9OVOpVu+odgvGrO4cS7ZUbNXCEAJ0KcfvAcemTHdVFYs+IMlzEZPuhbGXUcxPuTF3v56F8z466twSq4aU4PeJbi0ZQt8WHiF3e8SvI8NWn2XwFjDfw/LTkCh5y+4iS8Za/hbp8+ESZ26VVnDt1Lr5FXLYcvn9PxTXmrszybDmJ9eJ1eM0KAxIhpDi3CMRaib7dLkpzFrlq/Nea8QgPTy3ylEp945B3oOvFip+nUfbYM/vE5h6JXUYyqFQqFkvUtAi9yur+HHBMHk5JxXN8LSN/9jklv5dLf+A2HqXfdWPunuUdLGrBUzvUAAG4gN5AAAEABJREFUeWgQPQDEjfspJTUV7lqwSOnVYurdY/9+HTZ8/AntJiwuvUtAj7VpfSspa/iqID279W2YtXGdkvq5rVrDPQuXAN3/KxVwRsnuf1bjSC+9QAC0rpfUZZUaWVm4hLRKaYWB3kq7/eVXYOvub2xzmPEuwZqJV8Co81vZEZeAnogtxQ7Sa7rbcGvTGn5nePfmGaC6ho/tKqU3du6ASSsXl32UJStQFs9v5bNAT/5lug7n020TjV1HmrGrUi8QgBaXUvUaFpSRQIZCXMETJSUwZe162HWo0C4/ldVzTl4tmNW/r51xCWj9nqSs/nh+VV7DnwjN69IXzvHUFLvMFwcPwMin51f5/iKWthHPj3wVKz8J57QYuyK7dScAerWyp8gAN/NatOsAdyrGFTx49Cj8/IW1cLioyPYuOvAugeU+JrKGr9pY4YnjMAIn/57CQ9IioZSUSvH8pAXcUaCxS2PYndbiaEV3AqB7U6362HvIMJgy804lqLcfOABT129Q+jZdqcIoJQfeJYhqoeph9Hf4Vtfwq9YY+wx9z3/50oXwwe6vYytEnZ0yY1aleH5R2ck6pLE7JlmNq7RLHVTRS5aOlu9VX/mLm0A1ruA/v9gJd2/+u6P4Rb5LYFNcgir9FX2HX0XZhhO/WrMaXtom/9aCmqIv+2LF86M8DWSs3X2wsz6dCYACLHQUGUtx/9a+9ymsfW+7ksxdvExUnaW8WymuYI+LlMpQXMGl77yrpJuIEr1LQHEJnp9wOcwbcjHYEJcAaA1/xcSfmn6Hn0h/zco+vmWzLfH8zOoXnacxojqeaOwpPG+4ANtrhqJl0pkAxskQo1htDQsaQsOCM5Skdp18WZXK+eG0NLhv8XKg6EMqhYy4giq6ierQ57T9z22aUFyCyO/wR7RpD1Rnov1SKW8lnt9ZTcXx/FTai9ahMaI6nhri2FP8+lQ6lqP74daxpwlA8b1sx7DMpriCy1dDbl6+tA0jruDH+/ZLde1UiHyXoHtjeqVfXPuA5i1B9Tt8cU3Wc63E8yPMH175nDSen/VeWCtBgUIUSjABKIAUqdIRD4Qhe+kvb3OFuH9Yj6OJAkU8sFQ9ruD1a9ZViivoaOciKqd3CX7SUf65/k29+il9hx9RtS27VuP53Ye3c4S9LY0nUEl5vMDzZDXQWJaDL6sFAOxW0fUKQMqYisxrN14x67MjrmDMigNy0mo8v9spnl83WmHTAyDFEHRaPtDWkQCoT9KlE0XQXRshdsUVdK3DmjREb05OshjPb8i4KzTpfXk36I9RKESfUpQfm/ymMU1j2yQ7Oae16xDCQNQufHmCQjs1iiPuH9btaLI7rqCjndWkcjfi+Tlt6pkejheoIwFIL/8Vn7w67fcq9YdCIUfiClZpyCcn3Izn5zRkbsQLdMIG3QggHY0ciSJMh44cg1VLlzoiu77eJWxblnk6rmAj+RN3qqs8ruBXtBso+fv2T1yN50fgkm+dGjeHDh+jJmRCY5vGuEzPtXzdCIBCt0jX1J6857cw58ZrHZGPPvggYfDL4gqufBbU4wpusBRXMOEOJrkCiuc3dskCV+P5kcnkW6fGDY1JakMiNLZpjEvU3MvWjQCkl//uQZNYS+VxBZeBk3EFE+thckpTHD/1eH5hsDOeX3IsrtKqVmNcJwKgeHPDqsDl4ROde/eF6XMeVLLAiCtYFEdcQaUGNFAqKi2Byxb90UI8v/vASjw/DUxU6QKNcQoZpqJ7WsepHZ0IgGKoaQOMXYCPuvqnluIKzkwgrqBdfXaqHorn94/PKb6ovIV44vnJa9VCg8Y4jXUtOqMTAWj5ooQdXpr6u3vhokE/VqrKjriCSg25rGQlnl/3AYNgWnLj+TmNjja3AboQQFLj/jnt7ZSUFPjdH59OSlxBp21Tqd9qPL+7n1ys8h94VJrWVUebeIG6EADFTtNqecTukVMjKwseWr4qaXEF7bZHtT76j72TVi7xWjw/VfPi1bMULzDeRlTK6UIA2lwSqYAWrw7FL5iLJJBRg24DxbWUxxVcZ3tcQXGr9uaWxfN7iuL5ycOiaRjPz14wqtamxZjXgQAaIjY9UUwTffq5aNN/YPHm/zounbp1Ne2HHRkt2nWA2b9/Eui2QFbfwaPHYPKatY7EFZS1nWg+xfMb/tTvQTWe3+zfLwB6xTvRdkXlybdujKFFm15X+UScxjyNfVGXHc/TgQCkH0n0HXoptG7bBs5vc77jkoWX6k6j3ucS9biCn+4/4GhcQSdsNeL5ffjNLqXqKZ5f36HDlXQTUSLfujGGWrdtDf0uHSHrKs09GvsyPUfzqROONqBQufTp/6BRScdJwQxrKmVxBSf8RKmQG3EFlTqiqOSjeH6KFldVGziC4tlWPR91RnobEKVv+2GyCYBipVHwD1PD6p3RENp37mqa7+WMWx94GC7s2UvJBLfiCip1RqD0+JZNyvH8LujeE26f9zj48ad9l65Az3wktiU9XmCyCUDKgANGjIYQLqNJgPRkNsUVvHfRMqDoRioGuBlXUKU/0Trl8fyejT4d85ji+VFMRcIgpoLHT4ZCIaCxq2CGdA4o1BG3ivYEMGiU0qVU3AAku2C2EVcwP1/aFSOu4LZ9+6S6bitYieeXUysPyuL54dbtfrrZHgUKUWgvsARAl/4UK80Uo8bnNoPz2rQzzfdLBgWUePBPz0B6tWpSk44WFcOUNeuTElfQrHNW4/lRDEWy2aw+v5xv3qYtnN1MOMTJVFLoQDvR4sZxMq8ApMw3cKS///pHOrhdpy4w4+HfQygkDS0FuwsLkQTWKf2/vMg2nNiPJ55fh67dneiKlnUqjuHxyep8sgiA2pU+2g9VqwEbcB1cJ/nHpr875quLLxsLV0+drlT/h3v2wi0bXwaKqadUwAEluiW5esVioLf9VKon25yM50e+0WmsUF8gnT5ylaJDc4HmhFTRboWkNIpG9EARxv3DfJg/6zaYcdVYreTB36hNUOp/PPLz22aCasizV7Z/Bg9t+Vc8zdhSZsaGNfD8e+8o1dX/0pFAtikpx6lEvtFtvMyfdauKNTQXaE6o6NqqkywCSNolj63oOVBZKBQqiyvY5kcXKtX+1JtvwXMfqP0PPaUKFZWsxPM7v+MFMOvxPyrd3ig270e1SnPCLQOTQQD0IQTFRnPLRs+1Q3EFH1q2Cs6wFFfwS9fsfO0z9Xh+ZMNDy1ZDtYwM1/rn0YZoTqS73fdkEMBANFK+5oVKQU4UV3AexRXMzpbCUHLyJNy0/kVX4gpSPL8xixcox/Ojj5/y69aV2sAKQHNigNs4JIMApE//3QZB1/bK4go+rU9cQY7n5/hIcX1uuE0A9EiUYqI5jqRfGtAlriDH83NlRNHcyHSlpYpG3CaAodiu/GN4VOL0AwIUV3D8ddf/cEKw9/bXu8CJuIJW4vmNu3YyjPnpdYJecpYJAjQ3aI6YZNt/2m0CSMqTTvthc7/Gm5IYV9BqPD+Kgeg+Qr5p0dXbADcJQBr3r0ZmJsx7dgM88sJL2sodj85PykijACJW4wq++PEnCfd19da34Lcb1ynV0+z81nDPk0sgJTVVSd9uJfKNzmOHxnYGjnGJ3fSQnOaKRM2ebDcJQBr3r+fgIdCjdy/o1rOHttK+Y3t7kI+jlhpZWUBP1evUbyAtTW8I/ublV2Dr7m+kumYK9IbfNSuXKr1tWLtefZi34lmokZVlVp3j58k3Oo8dGtu9cIyLgMA8WgqkuYK7zic3CUB6aTPYh4E/7HZhvYYFZSTgdFxBjudnt+fK61P8NmBsubbzv90iAIp91lNkDsX9oyfeIh3OK0egRbsOcOf8hUC3BeVnzH9TXMGfv7DWUlxBiuc34un5WsXzM7fQWzld+vSDnDzpFf5FaBXNGdw4m9wiAOnHDn2GXgp+DQ7hhAt7DxkKN9xxp1LV2w8cUI4rSC8VXb50IXyw+2ulum+YMRvciOen1BkPKNEY7yePf0jzkuaM4xZRQ443gg1In/4rBk/AqjgZCEy84Sa4dIJ6XMF5//yXUdR0e8eLa+GlbWrfFgy7fCJceeNU07o4IzYCZrcBUdrjoo4dOXSDAJTi/nXo0s0RA/1eqZW4gh/tlUcSevurnUqQUTy/2x56VEmXlSojQGO9XkPpFb4r8QLdIAApk1HsNL/G/avsevuP6JLyvsUrVCLP2NY4xfO7f8kKvmWLE1Ea64qffEvnTpxdOF1MCwLwe9y/02g7tFMzJwdXBlZDrkJcwUS7YMTzy86tlWhVgS4/UJOw4U4TAMf9c2mYU4w91biC8XYpLT0dHvjTSqC24q2Dy5UjcF7bdkAxL8uPAEy2jscLdJoApJcwig9ETPDh05EIWIkrGFlOZT8UCsHtcx+HDl2CE89PBZdEdBQffEsfoCfSBycJgOqWLmUogpCIjYEqS3EFJ037te02l8fzu9z2eoNcoeIfP5pDNJccgcqxirG3FOOMYp3hbuzUsl0HaNSkaexMPhs3AtfdOkM5rqBKI27E81Pph990aOy3wDkgsYvmUA+JTtzZThKA9NLl4/e3Qtcz8lhsxqBbw3z42/o1cQ+K6IKbN6wDqpN9Zf9Y/eT9rRCNd4xj6a10jDJKp5wiAKW4f6WlpXDi+HEWBzAoLipSGgAqSlQX+8mZcUpzQMEH9HFQuoKeZRWnCIA+aaQYZ5Y7xAUYAUagCgI0lxyJF+gUAfCj4io+5BOMQEIIODKnnCKAxgmZyoUZgYAgYMFMR+aUUwTgVL0W8GJVRsBXCDgypxyp1FewszGMgI8RYALwsXPZNEZAhkBSCCAnMwxThp/N4jIGw7rXl40HGN6vJdw4oQuLCxhE4pxTs7rUN04oJIUA8rLT4cHJLVlcxuC6S86SjqHJ4y+EebcNZnEZg/xc+p85UvfYrpAUArDdCq6QEWAE4kKACSAu2LgQI+APBJgA/OFHtsJjCOjSXSYAXTzB/WAEkoAAE0ASQOcmGQFdEGAC0MUT3A9GIAkIMAEkAXRuMtgI6GR9Ugjgy73HoPHYV1lcxuDyu96Rjr2xU5+Bhhfdz+IyBjt3fSf1jRMKSSGAktJTsPvAcRaXMTh4SB4k5MB3R2HX3kIWlzEoKT3pxPyW1pkUApD2ihUYAUbAFQSYAFyBmRthBMoR0O03E4BuHuH+MAIuIsAE4CLY3BQjoBsCTAC6eYT7wwi4iAATgItgc1PBRkBH65NCADUz02HisHZCadaYIiGbQ5aWng5DRowWyjnNzjOvoCJHVkfzVq0rNM03/YcME/ajlfy/v0DP/oOFdXTs1MW8AxU5P76omRDT/l2bVGiab/p2qA1X9C8wlcGd6poXrsihvopwJVsrVE03rRAzUR2EuWnhigzynagOyqtQNd3QGCI9kaSli0P2n1uQaYqngXVWRti0D05mJIUA6uRlweI5I4TS68KzhXZnZNSAOx98VCjde/cT1kGZsjr6/XgoqQll+uw5wn4MHjFWWJ4yp9wyU6qGot8AAAcJSURBVFjHmIlXk5pQZt3QR4jp9Gt6CMtT5q/GNIGF09uayswrm5GaUKivIlzJVmEFmEmYieogzFFNmMh3ojooT1gBZtIYIj2R0FhEVdN0Udt8UzwNrOvkiknEtPIEM1ISLM/FGQFGwMMIMAF42Hncde8goGtPmQB09Qz3ixFwAQEmABdA5iYYAV0RYALQ1TPcL0bABQSYAFwAmZsINgI6W88EoLN3uG+MgMMI+JoAxl39M1jyl81CkeE77LLxwvJUf63sbGE1g4cMldZxVkGBsA4/ZZKthJtICDORzYS5qDzlke9EdVAe6YmExhDp+VV8TQD169aF1i3PEwpIfurk5wvLU/2pqanCWvJq5UrrSE9PE9bhp0yylXATCWEmspkwF5WnPPKdqA7KIz2R0BgiPb+KrwnAr05ju7yDgO49ZQLQ3UPcP0bAQQSYABwEl6tmBHRHgAlAdw9x/xgBBxFgAnAQXK462Ah4wXomAC94ifvICDiEgGcJoKSkGF579a+BkY/e3+rQELC/WuprkHxDY9F+FN2p0bMEcPTIEbjxmgmBkafnP+bOiLChFeprkHxDY9EG2JJShWcJIClocaOMgCICXlFjAvCKp7ifjIADCDABOAAqV8kIeAUBJgCveIr7yQg4gAATgAOgcpXBRsBL1jMBeMlb3FdGwGYEmABsBpSrYwS8hICXCaAQgab/dBEUmYn2eiVRX4PiF7KTxqJXfFOpn14mgBK0ZEuAZBva6pVEfQ2Sb2gslvnGa7+8TABew5r7ywhohwATgHYu4Q4xAu4hwATgHtbcEiOgHQJMANq5hDvkVQS82G8mAC96jfvMCNiEABOATUByNYyAFxFgAvCi17jPjIBNCDAB2AQkVxNsBLxqPROAVz3H/WYEbECACcAGELkKRsCrCDABeNVz3G9GwAYEmABsAJGrCDYCXraeCcDL3uO+MwIJIsAEkCCAXJwR8DICTABe9h73nRFIEAEmgAQB5OLBRsDr1jMBeN2D3H9GIAEEmAASAI+LMgJeR4AJwOse5P4zAgkgwASQAHhcNNgI+MF6JgA/eJFtYATiRIAJIE7guBgj4AcEmAD84EW2gRGIEwEmgDiB42LBRsAv1jMB+MWTbAcjEAcCTABxgMZFGAG/IMAE4BdPsh2MQBwIMAHEARoXCTYCfrKeCcBP3mRbGAGLCDABWASM1RkBPyHABOAnb7ItjIBFBJgALALG6sFGwG/WMwH4zaNsDyNgAQEmAAtgsSoj4DcEmAD85lG2hxGwgAATgAWwWDXYCPjReiYAP3qVbWIEFBFgAlAEitUYAT8iwATgR6+yTYyAIgJMAIpAsVqwEfCr9UwAfvUs28UIKCDABKAAEqswAn5FgAnAr55luxgBBQSYABRAYpVgI+Bn65kA/Oxdto0RkCDABCABiLMZAT8jwATgZ++ybYyABAEmAAlAnB1sBPxuPROA3z3M9jECAgRS0qtnPmO3hFJSugjahL0HjsD46S8I5W+v7xBVgXmhLLv7Hau+6pk1r8TGhKl6Zvaf0jMyV5hJZnbejcIKMLNGzdxFsdo3zoXDaTehmjD95pHNQkzvXrBFWJ4y7125AybO+cBU7lj0GakJhfpq9NvrWxX/C8HAzE3vfmuKp4H1vu+KUNM80ZxyAsuUouNHRtstp06eLDA3BeDw0ROwYt3bQtn+xX5RFZh3Ks3ufseqr6ToeHtsTJiKi46NKzp2ZKyZlBQfv0hYAWaWFJ+4LFb7xrmSkmIhqWIV8NJr24SYbvr3dlITyuZ39sCfX/3CVF7+725hecqkvhr99vq2RMH/ZLNIPvu60BRPA+vDx0pEVQDNKSew5FsAIeycGWQEgmA7E0AQvMw2MgImCDABmADDpxkBCwicsqCrlSoTgFbu4M54FAH5gxFNDWMC0NQx3K3kImCx9VUW9bVRZwLQxhXcEQ8j8AD2/Q0Uz6WUcFr6KRZzDFLD6SdlXk1JCZ9MDYdPmUlKamqptI5wWgn7wdwPycJGxf/o2yMovVFmo3yUkho+kaz+Wm03paS4iEWAwYljR6aiU4Wp+MSxtNKSkhQzOXa4cLSwAsw8fvhQNvtCv7Go4n90HyUigTtwp+XJ0pLqXvEl3wKgxzgxApEIBGmfCSBI3mZbGYEoBJgAogDhQ0YgSAgwAQTJ22wrIxCFABNAFCB8GGwEgmY9E0DQPM72MgIRCDABRIDBu4xA0BBgAgiax9leRiACASaACDB4N9gIBNF6JoAgep1tZgQqEGACqACCN4xAEBFgAgii19lmRqACASaACiB4E2wEgmo9E0BQPc92MwKIABMAgsCJEQgqAkwAQfU8280IIAJMAAgCp2AjEGTrmQCC7H22PfAIMAEEfggwAEFGgAkgyN5n2wOPABNA4IdAsAEIuvX/DwAA//+3bPRGAAAABklEQVQDAKnWgbThkar8AAAAAElFTkSuQmCC</href>
+				</Icon>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1BA819023042E4473EBE_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=424242&amp;id=2165&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_1B0A67DB0A42E4473EB8">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1B0A67DB0A42E4473EB8_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1B0A67DB0A42E4473EB8_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_0DC3CDC3AA42E4473EC4">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0DC3CDC3AA42E4473EC4_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0DC3CDC3AA42E4473EC4_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0E5E971FDF42E4473EC6_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_032F5CCA8D42E4473EB8_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=5c6bc0&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0D01BDAE4242E4473EBE_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=5c6bc0&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0D01BDAE4242E4473EBE_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=5c6bc0&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0D01BDAE4242E4473EBE">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0D01BDAE4242E4473EBE_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0D01BDAE4242E4473EBE_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_18D4A02D5242E4473EB9_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=42a5f5&amp;id=2336&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0105FF41EC42E4473EC3">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0105FF41EC42E4473EC3_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0105FF41EC42E4473EC3_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_1BA819023042E4473EBE_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=424242&amp;id=2165&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1B80A85F5A42E4473EC0_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffa726&amp;id=2010&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_2D220FBEB942E4473EBC_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=303f9f&amp;id=2387&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_01E4D4D76842E4473EBF_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1B6535F8F742E4473EC6_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=42a5f5&amp;id=2200&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_1BA819023042E4473EBE">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1BA819023042E4473EBE_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1BA819023042E4473EBE_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_2D220FBEB942E4473EBC">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_2D220FBEB942E4473EBC_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2D220FBEB942E4473EBC_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_1B0A67DB0A42E4473EB8_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2174&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_129AE92E6E42E4473EBB">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_129AE92E6E42E4473EBB_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_129AE92E6E42E4473EBB_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_2C8674309042E4473EC0_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=66bb6a&amp;id=2331&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_032F5CCA8D42E4473EB8_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=5c6bc0&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_13EE6920FF42E4473EC4">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_13EE6920FF42E4473EC4_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_13EE6920FF42E4473EC4_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_003196B64B42E4473EBC_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=e87abd&amp;id=2130&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_00B4C8130D42E4473EC1_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2343&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1FBA29790442E4473EBF_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2107&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_2D220FBEB942E4473EBC_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=303f9f&amp;id=2387&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_24E99ED9F942E4473EC4">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_24E99ED9F942E4473EC4_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_24E99ED9F942E4473EC4_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_00B4C8130D42E4473EC1">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_00B4C8130D42E4473EC1_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_00B4C8130D42E4473EC1_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_129AE92E6E42E4473EBB_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=303f9f&amp;id=2387&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_032F5CCA8D42E4473EB8">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_032F5CCA8D42E4473EB8_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_032F5CCA8D42E4473EB8_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_24E99ED9F942E4473EC4_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=5c6bc0&amp;id=2155&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_13EE6920FF42E4473EC4_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2211&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_129AE92E6E42E4473EBB_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=303f9f&amp;id=2387&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1FBA29790442E4473EBF_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2107&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<Placemark id="0255EB4E7F41E83DDA43">
+		<name>ประตูทางเข้า-ออก ด้านตะวันตกเฉียงเหนือ (North-West Gate)</name>
+		<description><![CDATA[<div>Type: gate</div>]]></description>
+		<LookAt>
+			<longitude>98.35143924436804</longitude>
+			<latitude>7.896141689750249</latitude>
+			<altitude>30.18618759832768</altitude>
+			<heading>150.2937885661082</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>197.2894872479083</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1FBA29790442E4473EBF</styleUrl>
+		<Point>
+			<coordinates>98.35137759690873,7.8961539905103,30.07365094319486</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CC9196BD241E840CB30">
+		<name>ประตูทางเข้า-ออก ด้านตะวันออก (East Gate)</name>
+		<description><![CDATA[<div>Type: gate<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35329111268177</longitude>
+			<latitude>7.895333919075682</latitude>
+			<altitude>32.86319224249475</altitude>
+			<heading>150.2940098320917</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>520.3308476749953</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1FBA29790442E4473EBF</styleUrl>
+		<Point>
+			<coordinates>98.35363627856404,7.895711806801883,33.05798106116706</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01BF70DD5241E80490DC">
+		<name>ห้องน้ำ อาคาร 1 คณะเทคโนโลยีและสิ่งแวดล้อม (Restroom – Building 1, Faculty of Technology and Environment)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคาร 1 คณะเทคโนโลยีและสิ่งแวดล้อม</b><br></div><div><br></div><div>ห้องน้ำอาคาร 1 อยู่ชั้น 1 ของอาคารเมื่อเข้าในตึกให้เดินตรงไป จะเห็นป้ายห้องน้ำอยู่ทางซ้ายมือ มีทั้งห้องน้ำชายห้องน้ำหญิง และห้องน้ำผู้พิการ ส่วนชั้น 2 ถึงชั้น 4 จะมีแค่ห้องน้ำชายห้องน้ำหญิงเหมือนกันทุกชั้น สามารถเข้าถึงได้จากบันไดหลักของแต่ละชั้น<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35203947792282</longitude>
+			<latitude>7.894501545950654</latitude>
+			<altitude>34.56908810942603</altitude>
+			<heading>359.9999991404968</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>570.2667073644262</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaWJYTHJvbDdMRExkMmNwMHRRQVkyU1FJN0QrdTVhdDd1WWNaWXNwYVd5VGt2ajhDNk9qZFpPSTJ4d284TUdHQzY4OTJvRGtjcWsvc0RMdVN4SkQyUVAvTjR3ais5cHVDTHhSVjdMZDZ4aVZCalFnaDRwejEydVRWNnpYc0ozQ1plK2xsR0k2Q1lYRG1aUWovUjROWFpjZlo4cWRyS216a3lEYzdtcytpbGJZMmI3VThIVGhXdkg3Mk92aHNDRHVWRDcrY003V1dTanVqVzBhYUFuNDdKSmJWQjd1NnRLRXBqVzk1Q2U2a3BobksxQ05Damlzb09za2FsTHVvS0Z3ZWs9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaWJYTHJvbDdMRExkMmNwMHRRQVkyU1FJN0QrdTVhdDd1WWNaWXNwYVd5VGt2ajhDNk9qZFpPSTJ4d284TUdHQzY4OTJvRGtjcWsvc0RMdVN4SkQyUVAvTjR3ais5cHVDTHhSVjdMZDZ4aVZCalFnaDRwejEydVRWNnpYc0ozQ1plK2xsR0k2Q1lYRG1aUWovUjROWFpjZlo4cWRyS216a3lEYzdtcytpbGJZMmI3VThIVGhXdkg3Mk92aHNDRHVWRDcrY003V1dTanVqVzBhYUFuNDdKSmJWQjd1NnRLRXBqVzk1Q2U2a3BobksxQ05Damlzb09za2FsTHVvS0Z3ZWs9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaGl6SmE1Ry1ZS0ZTTXNPMElGNXAzQ3JybnVPck1CTUM1RURYMDdYTkt0SXgzLWFiSG1BU3F3SkNPQ1BxOE9FYXNjMGpJNUFORVB6TnVIaVltS0M5M29yektzT1hoUldOQ0dsTjJ3UWs0QmRUd0ZtNUg2d1dwa3BvbXJjd3ZPTC0wLUJ6WHlHWWFlclN2N2tDWVZwSkdPQXBtbW9MblpBTXp2VHBjQlJJeEl6cmM1SnJuUzFMWFJzWGJ5SHROZC1GSFV4cGUzM1o3a25hRWxTZ1loWWc2MnZRc0NrWjV0dnVtMWRfM01mZDBoVzRzVWwzMGNaNEMtVnlYT083d0lJOXRidWFyZFgtZG9rU1NoP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhizJa5G-YKFSMsO0IF5p3CrrnuOrMBMC5EDX07XNKtIx3-abHmASqwJCOCPq8OEasc0jI5ANEPzNuHiYmKC93orzKsOXhRWNCGlN2wQk4BdTwFm5H6wWpkpomrcwvOL-0-BzXyGYaerSv7kCYVpJGOApmmoLnZAMzvTpcBRIxIzrc5JrnS1LXRsXbyHtNd-FHUxpe33Z7knaElSgYhYg62vQsCkZ5tvum1d_3Mfd0hW4sUl30cZ4C-VyXOO7wII9tbuardX-dokSSh?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaWlyOHZrOUR0b2gwZ2hrUkJQZlpGNEpheXgxK3hhdnRER2NqSmF0b0dUUERIcUFmVVB4aTQzek1VQjdqMEp3UlVSSVZ2MTI5MHcydHZoM2hEQmtiMDgvRm1aMU4rTzRZZXkzSHFvSXFNM2EvYkxmREFOWlBJRTNQVGlCRjRXd3VwVW1qVEJOQjIyVS9sZXNRYjZWYkc2OHAwcWFsN2h5OGZkZllsaWtGd1dtUVRKNFdYTHJYVmg0Ymphd0d0MitsTUtQbDMxajFUeUZkL0hPZmlWZFdVUDV2dENNRFlNYWVzdE1tUTNiL2V0cUZYV3NxNVFGREllTHZaRksyUFZJQjA9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaWlyOHZrOUR0b2gwZ2hrUkJQZlpGNEpheXgxK3hhdnRER2NqSmF0b0dUUERIcUFmVVB4aTQzek1VQjdqMEp3UlVSSVZ2MTI5MHcydHZoM2hEQmtiMDgvRm1aMU4rTzRZZXkzSHFvSXFNM2EvYkxmREFOWlBJRTNQVGlCRjRXd3VwVW1qVEJOQjIyVS9sZXNRYjZWYkc2OHAwcWFsN2h5OGZkZllsaWtGd1dtUVRKNFdYTHJYVmg0Ymphd0d0MitsTUtQbDMxajFUeUZkL0hPZmlWZFdVUDV2dENNRFlNYWVzdE1tUTNiL2V0cUZYV3NxNVFGREllTHZaRksyUFZJQjA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaFpkZnQ2bkFrZmhoM0VzTWMwUGRtWHNuTDlYdkc5SmRJOHZpQXRaVjR0UldGNjF2QzhuU2FCRjlZc1pkeHc5YVpnTFE4d3ZOWEowSzNYUEV0UTJNOE4ySTJQTUpTUlhGOXJ5ZGpLQTJ2Zm1XaUswbmVIUE9CR09xZWtvNWxOQ011d3VDUy1DbDFKUWFacEZXb0ViM1huZnowWTU4Um9hVFIzazZ4Rko2djhYYVRpajB1RUNxa0Z2RjBtYWduRFAtWk9CUVQ1N3hpV3NjbkZwSktmX2xMQmp6OEpfNUs0SG05VXZQUkZYeXdHbktuR1BMRG5raHl4R0MzLTZZSzlTYVVDTUREbVZrbkxfYmRNP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhZdft6nAkfhh3EsMc0PdmXsnL9XvG9JdI8viAtZV4tRWF61vC8nSaBF9YsZdxw9aZgLQ8wvNXJ0K3XPEtQ2M8N2I2PMJSRXF9rydjKA2vfmWiK0neHPOBGOqeko5lNCMuwuCS-Cl1JQaZpFWoEb3Xnfz0Y58RoaTR3k6xFJ6v8XaTij0uECqkFvF0magnDP-ZOBQT57xiWscnFpJKf_lLBjz8J_5K4Hm9UvPRFXywGnKnGPLDnkhyxGC3-6YK9SaUCMDDmVknL_bdM?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaam9JT0RRNWdEbkhQcGE0Wmo3cjBEWGRmY2VsZjQ3UjdlVkJvZmVRQ0ZTdDZLemFCejk5U3BxcTZlUVMwbDg3Zmd5aXdWS29uV2lleFZPaWVLUHVESkd0M2t4MXoySktSUXNuSURWcW5TQUlveW1TSk5hK1poZjJGTEJPWEdrWlNSZ0ZnRWIvdm1yZkpCY05Kc2FLbno2cWhwczRDUnc2QW8xMkF0VlZmNjREbExGelAwWWJNdGhFbERHUS8zeGg2MzNkdCtLK2Joamg4TUVncy9ReVowWVVtZ0JhS2JSbnFLUlBBWkVzUEtLaW1MMFV6VzRqL1F4TG51eHphcEdKZkk9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaam9JT0RRNWdEbkhQcGE0Wmo3cjBEWGRmY2VsZjQ3UjdlVkJvZmVRQ0ZTdDZLemFCejk5U3BxcTZlUVMwbDg3Zmd5aXdWS29uV2lleFZPaWVLUHVESkd0M2t4MXoySktSUXNuSURWcW5TQUlveW1TSk5hK1poZjJGTEJPWEdrWlNSZ0ZnRWIvdm1yZkpCY05Kc2FLbno2cWhwczRDUnc2QW8xMkF0VlZmNjREbExGelAwWWJNdGhFbERHUS8zeGg2MzNkdCtLK2Joamg4TUVncy9ReVowWVVtZ0JhS2JSbnFLUlBBWkVzUEtLaW1MMFV6VzRqL1F4TG51eHphcEdKZkk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaHRKN2pLRUtNc0tlZng5bHdPSzRCWlloYlllaTd0WlRFSEJlU1FxMkdUMDRnbzg4WkwzS3NMNTFZMmQ3QmhlbVJvdmdod08tODlTVDNLQ09TUExUODVEQkhqSWNmSklFTHYxb2hBSEVySi1SS2Z5UUVvRl9RYUR4V1d5b2xKMTdjY1J1ZDRQcTZSdU4xNnJ0M19kZXNmQ0hTbDQ4cW44VTIyZE9kMVJKQVVySmZDbWVrcmhYSzV1c0VPSmNIcmI1aGdmX09kNlgyek82QVZ5ajdNaFY5enBsMy05X0RRZ09rWm1zeTdjMWtmMjItZkxob1pSWlp0clN5bFctSHk4ZWtkTng0ZjR3ODFoZHlLP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhtJ7jKEKMsKefx9lwOK4BZYhbYei7tZTEHBeSQq2GT04go88ZL3KsL51Y2d7BhemRovghwO-89ST3KCOSPLT85DBHjIcfJIELv1ohAHErJ-RKfyQEoF_QaDxWWyolJ17ccRud4Pq6RuN16rt3_desfCHSl48qn8U22dOd1RJAUrJfCmekrhXK5usEOJcHrb5hgf_Od6X2zO6AVyj7MhV9zpl3-9_DQgOkZmsy7c1kf22-fLhoZRZZtrSylW-Hy8ekdNx4f4w81hdyK?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaXlFRDBSeUtlM25Cb0l3K002UmZXakxPQ3FyY3pJSmNXc1RVTFJUdUdzOTJkUU5WLzRzWUhjMGUvMytoUnQzUzNTeDd2aDdTQ0pFRW9qREp6K1VVNXEzN3E0ZnFvT2xrRHdUVVlnUzJkYXNtbWY4OEh1NEc4NGNqdzJhNWxjd3d2SVBLZDRFclpzajRQR2kzU24wVUpsQWZnNExva2NTT3pjL0FBU3cyZ1hPeVllVzdlektmZm5zS20rNDFWbHV6U2VlRXdYS0MrdkYva1d4NTNKQlR3elV6dCt2RXpaQ3ZsZ0pMVFRGai9WSEE4SWd2Q0EzcWU5N2x4MXM4ZGVmNHM9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaXlFRDBSeUtlM25Cb0l3K002UmZXakxPQ3FyY3pJSmNXc1RVTFJUdUdzOTJkUU5WLzRzWUhjMGUvMytoUnQzUzNTeDd2aDdTQ0pFRW9qREp6K1VVNXEzN3E0ZnFvT2xrRHdUVVlnUzJkYXNtbWY4OEh1NEc4NGNqdzJhNWxjd3d2SVBLZDRFclpzajRQR2kzU24wVUpsQWZnNExva2NTT3pjL0FBU3cyZ1hPeVllVzdlektmZm5zS20rNDFWbHV6U2VlRXdYS0MrdkYva1d4NTNKQlR3elV6dCt2RXpaQ3ZsZ0pMVFRGai9WSEE4SWd2Q0EzcWU5N2x4MXM4ZGVmNHM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaamJpREFHa0dWM3ZNUFVJVmdCdkYtV1ZjRUdwZnRmaGpCV3lrUzJfdmdmNVNMTTd0emVUaUVHekgwbG4xamtvUnFFaFFLVlNyVEJTWWFOZWxPYVNoSXhtM0VHSHdlOVBnYnZvMzYwMjdxU1pCT29WbkEyR2ZsMl9lcnhFaWJ4X0s3VEVxNWNucU1PR1RhcVk2RkpwQW9HRVdsLTZzOVRhc1BlNGNiYUFzM1E2Q25yeFdEMG5NWDBONWhoeWY3dzkwWnFkc1Rmb2UxSmM0UHBoeWllYlROaUg5M3pyUXVyQ3ZCRTBXSVBDbUVVaEpfUWMwWTRta016TkJrQl9adzIyNWNBOVlLaFpmeWdIQllxP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjbiDAGkGV3vMPUIVgBvF-WVcEGpftfhjBWykS2_vgf5SLM7tzeTiEGzH0ln1jkoRqEhQKVSrTBSYaNelOaShIxm3EGHwe9Pgbvo36027qSZBOoVnA2Gfl2_erxEibx_K7TEq5cnqMOGTaqY6FJpAoGEWl-6s9TasPe4cbaAs3Q6CnrxWD0nMX0N5hhyf7w90ZqdsTfoe1Jc4PphyiebTNiH93zrQurCvBE0WIPCmEUhJ_Qc0Y4mkMzNBkB_Zw225cA9YKhZfygHBYq?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35203631043031,7.894761170547177,33.89230959824399</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06C993C4C441E8099277">
+		<name>ห้องน้ำ อาคาร 7 สำนักงานอธิการบดี (Restroom – Building 7, President's Office)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคาร 7 สำนักงานอธิการบดี</b><br></div><div><br></div><div><b></b><span style="white-space: pre-wrap;">ห้องน้ำอาคาร 7 ตั้งอยู่ทางซ้ายของอาคารทุกชั้น ตั้งแต่ชั้น 1 ถึงชั้น 5
+เมื่อเข้าประตูหน้าอาคารให้เดินตรงไป จะเห็นป้ายห้องน้ำอยู่ทางซ้ายมือ สามารถเข้าถึงได้จากโถงกลางและลิฟต์หลักของอาคาร โดยมีทั้งห้องน้ำชาย ห้องน้ำหญิง และห้องน้ำผู้พิการให้บริการเหมือนกันทุกชั้น</span><b></b><br></div>]]></description>
+		<LookAt>
+			<longitude>98.35219599276182</longitude>
+			<latitude>7.894183034841332</latitude>
+			<altitude>35.23622709607862</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>587.3074810313119</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZzE0TlJYdUJMRG5uSjJ1SGo4Rmt4UXFPZHlyOHZYV3FmWTkvN1pmcVZhMGEwMWFrTDlCNTcvYTNCWFBwdm56STFiODZyVGZzOVhGdFRhVXdiV09oKzhDbXJlQVc1bnpDdEVxK3BmdUFCTXZxS3dDRjd2dHRSMThUcGd1UFlXQ1k2dy9PNCs0Wm9yYkRkU2ZNK1MvdHRQQ2xpRlArbUJjalErTkI0RFFBWVNJUVBaeTBQd0NvaVNmRFljSTlqNHBhV0VJZThQK05mWG1aZUxlRFoxc1pWQ1hRbnVhS1B4MnM1OVpXUjJXRTJlWEhqbVc5ZFFhN1FISUZ6czlUU2NSbEk9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZzE0TlJYdUJMRG5uSjJ1SGo4Rmt4UXFPZHlyOHZYV3FmWTkvN1pmcVZhMGEwMWFrTDlCNTcvYTNCWFBwdm56STFiODZyVGZzOVhGdFRhVXdiV09oKzhDbXJlQVc1bnpDdEVxK3BmdUFCTXZxS3dDRjd2dHRSMThUcGd1UFlXQ1k2dy9PNCs0Wm9yYkRkU2ZNK1MvdHRQQ2xpRlArbUJjalErTkI0RFFBWVNJUVBaeTBQd0NvaVNmRFljSTlqNHBhV0VJZThQK05mWG1aZUxlRFoxc1pWQ1hRbnVhS1B4MnM1OVpXUjJXRTJlWEhqbVc5ZFFhN1FISUZ6czlUU2NSbEk9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaWNkeWZpSTlyNjJpc0xNQ2ctSENVQnhLS0hpeWZXQUY3TExZWFpNTFFON1M1UU9HNmt4TUxGOVptSnB3eHZ6blRYSHZMY3lNcnhtUThQZmxGdUljakVCUmtWNDctNmRRMHhoX0swQW5jQmhFdzk4eHFxdXhLWXRRNTc1MGljbGNlVEk2dW94RVFtb1dPUVQ2SEZRNUlYd1RKLVBFai1TVnV3S3dwN3RqSHdVMEp0dGliZjBZMU5nZjBKeUFhdzRfR1AzSDR0NTd1Z0RhV1oxVUwxTV9BOF9WTVU5SVVscDRBY2l2QVhOWDBORFFZOHFFOEd0QlFCcWFGQk5nMmNFSHJNbkJzaWxHQ2hKdVcyP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZicdyfiI9r62isLMCg-HCUBxKKHiyfWAF7LLYXZMLQN7S5QOG6kxMLF9ZmJpwxvznTXHvLcyMrxmQ8PflFuIcjEBRkV47-6dQ0xh_K0AncBhEw98xqquxKYtQ5750iclceTI6uoxEQmoWOQT6HFQ5IXwTJ-PEj-SVuwKwp7tjHwU0Jttibf0Y1Ngf0JyAaw4_GP3H4t57ugDaWZ1UL1M_A8_VMU9IUlp4AcivAXNX0NDQY8qE8GtBQBqaFBNg2cEHrMnBsilGChJuW2?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ2tlaXNhTFhBcGZweU82OVFGUDdtTVVteVNaQkpuSVhkZ21KTDZpQnFvMUVSZlhhRHRTSGtwdHNhc1ZTczNMcXdPc1F3a0k0ODRXajcyd09KVm9HblY2ajdJWUdUdDNwSTVNMFBJbWJnU0EyUWlUUExpUlBHN0NFM21nZVBjdVZZK2FvVTUwSExWSjhZeG16KzJpKzVCNmpQV1ZOZUdMeldxbTkxZWM4b213NXJUS2phVUlFdVhHMmExTldxZkw4ZmdBNkRad1hlMFZ2R1VJOFZaRVczc3hHQnM0eEN6UUkyQ3NNRmg4Tk9ORmRiSjRTRVpwa2cxTmROeng0MGdzaDA9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZ2tlaXNhTFhBcGZweU82OVFGUDdtTVVteVNaQkpuSVhkZ21KTDZpQnFvMUVSZlhhRHRTSGtwdHNhc1ZTczNMcXdPc1F3a0k0ODRXajcyd09KVm9HblY2ajdJWUdUdDNwSTVNMFBJbWJnU0EyUWlUUExpUlBHN0NFM21nZVBjdVZZK2FvVTUwSExWSjhZeG16KzJpKzVCNmpQV1ZOZUdMeldxbTkxZWM4b213NXJUS2phVUlFdVhHMmExTldxZkw4ZmdBNkRad1hlMFZ2R1VJOFZaRVczc3hHQnM0eEN6UUkyQ3NNRmg4Tk9ORmRiSjRTRVpwa2cxTmROeng0MGdzaDA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaFRPWlU1eUtIa3pTNWN5SWFtVWVOTVp4UUpYUjVKelI4Mnl1bWJSZnhlQ245cDFXVTdRNm1fYnFiT2poSDdDeGtXQUx2U3Z4MUVGek9zV2JtWjNLVG9GMm80aTZkYWx0UmxMb05qS1kxNWZ5a3dPeGctSnpfUlBGSnZjTDdLdDRDZHE0bDNaYjZWWmtMRUZNMTA3ejFsaGlsUXQ2NVVYdG84ZFVnT3ByYnVsN053SWk1ZUdJR0QyeU9uenZBUFZhUHhDT0xmZnpheE5NcmhQc0Y3a25vT09kTHlXV2IzMUwtNUpENnhmQzEzU3dmRzdTdHBwSjBLQ3R3dFphVW96empOT054MVJyVkk2Xzg2P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhTOZU5yKHkzS5cyIamUeNMZxQJXR5JzR82yumbRfxeCn9p1WU7Q6m_bqbOjhH7CxkWALvSvx1EFzOsWbmZ3KToF2o4i6daltRlLoNjKY15fykwOxg-Jz_RPFJvcL7Kt4Cdq4l3Zb6VZkLEFM107z1lhilQt65UXto8dUgOprbul7NwIi5eGIGD2yOnzvAPVaPxCOLffzaxNMrhPsF7knoOOdLyWWb31L-5JD6xfC13SwfG7StppJ0KCtwtZaUozzjNONx1RrVI6_86?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35271046109159,7.894275760970102,35.62015845151457</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02F171DD6741E80BB5D8">
+		<name>ห้องน้ำ อาคาร 6 วิทยาลัยการคอมพิวเตอร์ (Restroom – Building 6, College of Computing)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคาร 6 วิทยาลัยคอมพิวเตอร์</b><br></div><div><br></div><div><b>ห้องน้ำในอาคาร 6 ห้องน้ำชายและ ห้องน้ำหญิงจะอยู่คนละฝั่งกันของทุกๆชั้น</b><br></div>]]></description>
+		<LookAt>
+			<longitude>98.35241658384194</longitude>
+			<latitude>7.893903482223212</latitude>
+			<altitude>37.27047727013651</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>585.273183135505</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaam4wQkNXaTUzNDdzSTV1MmdSVUVPSkJLbmlvaXlheENDZ3FOYkNUdkg4YitRbjBKNmJXaTduN2pzSTFmNy9wM3VaREZVMVc1SEpIMjNMQ0wrZm1WZC9MTGNXUmIybGZxYTZreTZDOEpZZWdTanZKRXRuTzRrYmpjNVliRkxjNE9Oby9jd2VDdWFGeGFsTW9UaUYzV0N4V05ETW9oYXJOMW4xTWwzRmtRdzBwKzhKUFFkUVc1end0MzJJcFFkMFprNGlpWVh2dUZzdElGY05odDlBQ2VqRERiTllTZWlqRWZGVk9aTVdMbHc2bEk4R3k5aktNSmh3Y2tRc3F4bDZkcTQ9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaam4wQkNXaTUzNDdzSTV1MmdSVUVPSkJLbmlvaXlheENDZ3FOYkNUdkg4YitRbjBKNmJXaTduN2pzSTFmNy9wM3VaREZVMVc1SEpIMjNMQ0wrZm1WZC9MTGNXUmIybGZxYTZreTZDOEpZZWdTanZKRXRuTzRrYmpjNVliRkxjNE9Oby9jd2VDdWFGeGFsTW9UaUYzV0N4V05ETW9oYXJOMW4xTWwzRmtRdzBwKzhKUFFkUVc1end0MzJJcFFkMFprNGlpWVh2dUZzdElGY05odDlBQ2VqRERiTllTZWlqRWZGVk9aTVdMbHc2bEk4R3k5aktNSmh3Y2tRc3F4bDZkcTQ9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ2xWUGR3NTN1alVCS3J5bjBRMFJwUk1Zbm5oZTRvc3lHQzBMMHBLdGNTbnB4eWxYdVFqaGRNWjJXN05SOTlCa0xpRkYxN2UyZFFVYmpHWG1ob24yclhjVzhxUUwycGhrQmVIUGtyVl9CbUZ5ZTlKbTRZQ2dSSWtnUVBsdmJLNlVJQWFTSERrdkZKckRhUHpEdVA0Uk1zWkFUbVlwVktiQ3NEZlBnV2xzQUY0LUlKS2Z5SEJEeFRha2NtYkNqSENkYVc2SlJ0cjJBcTlCTWtMX1J2SzdhS0xWUHZGci1WaW1NcUVrYXplZzNHazNnekJsaWY1X0g0Nmd1T1dUOWk2RFR4Tk1odG8xMzhQUzdRP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZglVPdw53ujUBKryn0Q0RpRMYnnhe4osyGC0L0pKtcSnpxylXuQjhdMZ2W7NR99BkLiFF17e2dQUbjGXmhon2rXcW8qQL2phkBeHPkrV_BmFye9Jm4YCgRIkgQPlvbK6UIAaSHDkvFJrDaPzDuP4RMsZATmYpVKbCsDfPgWlsAF4-IJKfyHBDxTakcmbCjHCdaW6JRtr2Aq9BMkL_RvK7aKLVPvFr-VimMqEkazeg3Gk3gzBlif5_H46guOWT9i6DTxNMhto138PS7Q?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ3YzVWNDVXZ5SC80cFVQaUNxQ3puS2VkL3RWRVpXOTBaeGdnWjRjY2oyNEZEUzFqcytnZ3c4dEhvS1pQWU9iSUNVUWY4Mm1RMEIrVjNhNUZpNXVKazlFbGUxdFJwUHVEZ3YrRmtpWGx6TkIraFcxN3pHUTN3cFJtUHl4VVcxYVlHTStSQjhKTWE3YUQzc3VvaThEZmxBTkt1UHVTQ0NrOVAwKzE4SWU4ZEZhU0s3UlFmSjg4cnJkRHZFTlNlQk12aDJSTXl5ei9pdkdyRlJLRC9qbngrdmQ4VHcxOUQxRy9welBPQ3hTbmd3eklINTZMVEQrYjBkYUZZbEJVd0phWU09_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZ3YzVWNDVXZ5SC80cFVQaUNxQ3puS2VkL3RWRVpXOTBaeGdnWjRjY2oyNEZEUzFqcytnZ3c4dEhvS1pQWU9iSUNVUWY4Mm1RMEIrVjNhNUZpNXVKazlFbGUxdFJwUHVEZ3YrRmtpWGx6TkIraFcxN3pHUTN3cFJtUHl4VVcxYVlHTStSQjhKTWE3YUQzc3VvaThEZmxBTkt1UHVTQ0NrOVAwKzE4SWU4ZEZhU0s3UlFmSjg4cnJkRHZFTlNlQk12aDJSTXl5ei9pdkdyRlJLRC9qbngrdmQ4VHcxOUQxRy9welBPQ3hTbmd3eklINTZMVEQrYjBkYUZZbEJVd0phWU09EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaDc0MFJ3VUM0N2JrTUJtLTNDY3hPdThPa0RhY00zSXZQNjFtSmxGazNheWxIb1FLZlkwQnEyT2s5a0JCM282OG5qQ3cwUVppR2hYaFFBM05zVVRNZHRRZ3g3cHlBLU51Rk56SDlmVU1RYUVfd1BBZnB4dXRRR05KVk51MWJEMDBXb2pXZnJUS0lSWDZKZ3ZBaG9BYWFNaU4tdjhXVEtOajhfdGFBTmpfNkd1NDZCVW5oWnZjaXczOUJDQWJ2LVFiaGNJdGFsSm03UmVhSHcxNzFNZ1YteG5fYjRibmFjekNTU2pwY1R0a3VXMTBYVGdqOGhocTBLYzAtUUVBWEJmOGhNd1B3SzlHckpQTXZzP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZh740RwUC47bkMBm-3CcxOu8OkDacM3IvP61mJlFk3aylHoQKfY0Bq2Ok9kBB3o68njCw0QZiGhXhQA3NsUTMdtQgx7pyA-NuFNzH9fUMQaE_wPAfpxutQGNJVNu1bD00WojWfrTKIRX6JgvAhoAaaMiN-v8WTKNj8_taANj_6Gu46BUnhZvciw39BCAbv-QbhcItalJm7ReaHw171MgV-xn_b4bnaczCSSjpcTtkuW10XTgj8hhq0Kc0-QEAXBf8hMwPwK9GrJPMvs?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaakFaQmVYeDBlWmM3MVVuUlFsOE5ZVlZlR2liUnBCU1dRdmdDdVhuUG5CSkRmZ1dNMzVEdVZhTUpxVEUwbWVBKzF1MSt1dkQ1ZlkvL2tHbEVlQzJrME95MFNMU3ZGeEpaRm1iS2doWHB3SjR3OXBzaWtwbGl3RlQ4Uy9MSVo4VURDUXVpN2h0dG5ha0liWDBDdGR1M3VqeGUrenZSSTUvZnN4NUFFQ3g4bHRoVkFYV1JxRWN5NVFVRHBLMG9oV29tRENLdFBiR1hjVEp4WkxoVEo1U01OazR2ekVGaUsyNlg4OXgveGc3RG5KWVNHUkFiYmVSNFVNNzM1ZzdlTmtkTm89">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaakFaQmVYeDBlWmM3MVVuUlFsOE5ZVlZlR2liUnBCU1dRdmdDdVhuUG5CSkRmZ1dNMzVEdVZhTUpxVEUwbWVBKzF1MSt1dkQ1ZlkvL2tHbEVlQzJrME95MFNMU3ZGeEpaRm1iS2doWHB3SjR3OXBzaWtwbGl3RlQ4Uy9MSVo4VURDUXVpN2h0dG5ha0liWDBDdGR1M3VqeGUrenZSSTUvZnN4NUFFQ3g4bHRoVkFYV1JxRWN5NVFVRHBLMG9oV29tRENLdFBiR1hjVEp4WkxoVEo1U01OazR2ekVGaUsyNlg4OXgveGc3RG5KWVNHUkFiYmVSNFVNNzM1ZzdlTmtkTm89EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaHNxOF9sa3ZGN2FlRGhBeVR5QS1vNmtUNFdHeWw1a0UxekNZbU5XODN2U1lyZHZFUnNHa1A4dzgyOWkxWnhKY1FudWgzMFVSLXZEamotNG1Cb3psU1hwYldBU2FvSW1JRmg1M1U4SWMyZXgwZHJRNnRBUFo0YWJfNFJyaTBPeURfOG5YY0JqRFdjS3F2SHhOYTA3T2lWVHVrR0N5Yk9nU0hpY2w2UGZjNG5mcl9aVGM5UEdIYmhGZm1YM3k1MjFBaGlxS1RDOGNNQ3pJVElfdDZOMW8yRW9VeXpvMnFISjNDZmlCRS1SMlBSVE9ISEVXTTlaOThTWTh6SmZCVUZnMjlyMVdmRkpyeU5XbGc3P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhsq8_lkvF7aeDhAyTyA-o6kT4WGyl5kE1zCYmNW83vSYrdvERsGkP8w829i1ZxJcQnuh30UR-vDjj-4mBozlSXpbWASaoImIFh53U8Ic2ex0drQ6tAPZ4ab_4Rri0OyD_8nXcBjDWcKqvHxNa07OiVTukGCybOgSHicl6Pfc4nfr_ZTc9PGHbhFfmX3y521AhiqKTC8cMCzITI_t6N1o2EoUyzo2qHJ3CfiBE-R2PRTOHHEWM9Z98SY8zJfBUFg29r1WfFJryNWlg7?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaTNBNE9sYnl5SEFIZWxPSExOOXE3Ull0b2ludjVCTUFoWGZMeG4wZmdSS3E1ZmY3SlRDMnZSSEEvbllTZDJaaklTTWU3Yk1hMkFoc1IvbzV5NllQRnV4OEk2V21EVGVpU0EyYlZ0OFZ0VWl5cUFwaWFSczZXQWQxYVpNNjVxWGRtQTJ5SXNHaGZqN2R1dXFpbXArbk9xdzFnQVY1SnZ6Uzg3akpBTW5QQ1JUaFJkWmVxT1l4Y0hXQ3ZHeVB2a2FwcXhaTUV6ZjVTQ0MvTDlVd2x1QUdrV0ZxVVB6bWlRUGVuZ2h0bng1NktEM1RKM3pHRHBtajQvWldwSDRJckNyZDA9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaTNBNE9sYnl5SEFIZWxPSExOOXE3Ull0b2ludjVCTUFoWGZMeG4wZmdSS3E1ZmY3SlRDMnZSSEEvbllTZDJaaklTTWU3Yk1hMkFoc1IvbzV5NllQRnV4OEk2V21EVGVpU0EyYlZ0OFZ0VWl5cUFwaWFSczZXQWQxYVpNNjVxWGRtQTJ5SXNHaGZqN2R1dXFpbXArbk9xdzFnQVY1SnZ6Uzg3akpBTW5QQ1JUaFJkWmVxT1l4Y0hXQ3ZHeVB2a2FwcXhaTUV6ZjVTQ0MvTDlVd2x1QUdrV0ZxVVB6bWlRUGVuZ2h0bng1NktEM1RKM3pHRHBtajQvWldwSDRJckNyZDA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaEsxRVpGN200NmpxMFB4MXI5QW1SWWNnaWJnWmNyQkw2OWlzUFhHNHpwdHU1clU0ZENseVpuVXpMdE5QVE5TZUp4S0JEVmJfUEh3NHJiNDZIanh2bzlkUGRoMXFrOFpmSU5WVUItVmRnU0laZGtyNHZMSkdsdzRwVWFTS3haWDFZVkVTbGlnN2ZCZG5UbjFvaG05VFNsMUZuRFFoVzM0akRPYVVTSXUxQmV5REk0Z0N1V05aeFhSQXhDaXBDcUJFallsNUhTUzZpWm10M0VkR2ZmWUlITzRnU3FJNnlRdVcxNFBqNllRNW00YVVBUnRwaUtJLUYzaVF2Y0NLNHBDR3JCTnpfbkRpb09zTW1oP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhK1EZF7m46jq0Px1r9AmRYcgibgZcrBL69isPXG4zptu5rU4dClyZnUzLtNPTNSeJxKBDVb_PHw4rb46Hjxvo9dPdh1qk8ZfINVUB-VdgSIZdkr4vLJGlw4pUaSKxZX1YVESlig7fBdnTn1ohm9TSl1FnDQhW34jDOaUSIu1BeyDI4gCuWNZxXRAxCipCqBEjYl5HSS6iZmt3EdGffYIHO4gSqI6yQuW14Pj6YQ5m4aUARtpiKI-F3iQvcCK4pCGrBNz_nDioOsMmh?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaanp5QUZiamFXUnJlc2JVZTVzQ29JSE9ZczdJVkh3QURBZ2xNQktDTWV3Sk8wcVlnd3NUUkhTSUVJdmZBWWlmdjJNMVBKNVlKV0htczFqZHJqOFZaalQxYTFHSExLb2pFS0ZYejlLRGVXNXRiWUgycXhoNkw2YzJjS05tc3gyMjZFdjdNRjNwQzlMb2hJTXdVejRuWXVHZG9oZWhQMWxBNnZqaG5ld0RLZUR2aDAxRHh1SEtuMUt3R3hQUm9FelRnNGljWUp0NTdzb3haVU5peGYzaDJVR2VBb0dxYjZvelNGYncyZE9aV3hCMEV6Rk5tZkM3QlFNaVZWT0MweFhLT0E9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaanp5QUZiamFXUnJlc2JVZTVzQ29JSE9ZczdJVkh3QURBZ2xNQktDTWV3Sk8wcVlnd3NUUkhTSUVJdmZBWWlmdjJNMVBKNVlKV0htczFqZHJqOFZaalQxYTFHSExLb2pFS0ZYejlLRGVXNXRiWUgycXhoNkw2YzJjS05tc3gyMjZFdjdNRjNwQzlMb2hJTXdVejRuWXVHZG9oZWhQMWxBNnZqaG5ld0RLZUR2aDAxRHh1SEtuMUt3R3hQUm9FelRnNGljWUp0NTdzb3haVU5peGYzaDJVR2VBb0dxYjZvelNGYncyZE9aV3hCMEV6Rk5tZkM3QlFNaVZWT0MweFhLT0E9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaajVha1V5czQ0X21mMzh0T3o1anEzWDZRdUczRG9EV3dRb1VBTnlsQmpKVXJlc1FpYmk4dkpDR1VSYnlEcFhMOWtyYnphYmd5bFFTX2xRc3J2c0xqc09vLWNoN1AxM1M4ZkRDd2taU0ppWnl0bHFGMEtCM0Z6Wmp1Xzl6UFlrNXJBR0g5d3lpZC1nWndmTlZvTEhpTktQc2JuMmlWdGZtclJyd2JQOVhGNnh6Q2Z1Y3RBdXI5RzdJdVB4d3Q1Y251VFcxMW9jT1lDZ010aGp2aGF0cWZqc0c0OE1wZFVUenJKQWQzN2l1WUpqU1FVbUdOWVBNUlhvUC03Ny11dmpuOFE2LUVyT0ZhOHU2czBzP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZj5akUys44_mf38tOz5jq3X6QuG3DoDWwQoUANylBjJUresQibi8vJCGURbyDpXL9krbzabgylQS_lQsrvsLjsOo-ch7P13S8fDCwkZSJiZytlqF0KB3FzZju_9zPYk5rAGH9wyid-gZwfNVoLHiNKPsbn2iVtfmrRrwbP9XF6xzCfuctAur9G7IuPxwt5cnuTW11ocOYCgMthjvhatqfjsG48MpdUTzrJAd37iuYJjSQUmGNYPMRXoP-77-uvjn8Q6-ErOFa8u6s0s?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35202253516434,7.893360750376242,35.53403705201829</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07874D319341E80BFAB1">
+		<name>ห้องน้ำ อาคาร 3 คณะวิเทศศึกษา จุดที่ 1 (Restroom 1 – Building 3, Faculty of International Studies)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคาร 3 คณะวิเทศศึกษา</b><br></div><div><br></div><div>เมื่อขึ้นบรรไดภายในอาคาร 3 จะเห็นห้องนาฏศิลป์ซ้ายมือและ ทางด้านขวาจะเป็นห้องเรียน ตรงไปสุดทางเดินจะเห็นห้องน้ำชายด้ายซ้ายและ ห้องน้ำหญิงด้านขวา<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35241658384194</longitude>
+			<latitude>7.893903482223212</latitude>
+			<altitude>37.27047727013651</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>585.273183135505</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ0VKTEZYemNPellzUkdjcXlCaklGdEsvOXI4a0wxTzY2b0FyVldkVCsvOWJRVHM2bG9rWnVDR3J3RzcwUTYzd0orMGxzSVh2MkJIb0ZrWVB6NGRsU2s3YWZXVW45VUs1SnMrK1o0MHNJUHY0TGlHdFNWZWdMMTh1WmdCYVpvZ3JtM2tPVTlTOHdpR3dDZ21CSGVxazY5dGg0ODd0YTNZY05CZWFMR25NKzVYNWtYTHdFUFdJMldmWG0zRTI0dkNGdXNmR1FkdE5HYklEM1llVlhKZHJ2bnVGUFk3b0Y4dEkyMExoSENKclVJdUJ3UzN3aDlhdHlya2dVRTZ4dkF6L289_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZ0VKTEZYemNPellzUkdjcXlCaklGdEsvOXI4a0wxTzY2b0FyVldkVCsvOWJRVHM2bG9rWnVDR3J3RzcwUTYzd0orMGxzSVh2MkJIb0ZrWVB6NGRsU2s3YWZXVW45VUs1SnMrK1o0MHNJUHY0TGlHdFNWZWdMMTh1WmdCYVpvZ3JtM2tPVTlTOHdpR3dDZ21CSGVxazY5dGg0ODd0YTNZY05CZWFMR25NKzVYNWtYTHdFUFdJMldmWG0zRTI0dkNGdXNmR1FkdE5HYklEM1llVlhKZHJ2bnVGUFk3b0Y4dEkyMExoSENKclVJdUJ3UzN3aDlhdHlya2dVRTZ4dkF6L289EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaGlmdHYtUnFCRUgxV0pNVjJaUlU4Q19rQl9lSnJVejdfR3MteXhXVExNY2M2dnFDRVdnOHFzZWpGSTRUMnJfTjFwdDI4Y2hraVZzRTExY3YzSUprMldwQ1p0cXVvVm9xcWIzZzg4LTRtdGlsSzRuOExFSUJBTHoyQU5peHI1TW16b2NyZjA2RDE4dFJoMThiZHJWUE1PODk1UlE4ZmFmcU53ck40SmlhMjZLOGdqZUwzNGU0X0JwbG13TXZGSEZIUlRGQ2xmOXhla08wVVE5eGgxTlRDbUhESjdpSU5CVE5iNjloYkNNUUtsQnVySHhoOFVLZ0FlQ3VOS1doaG5mY3VqN3MwS1I4SDItSXczP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhiftv-RqBEH1WJMV2ZRU8C_kB_eJrUz7_Gs-yxWTLMcc6vqCEWg8qsejFI4T2r_N1pt28chkiVsE11cv3IJk2WpCZtquoVoqqb3g88-4mtilK4n8LEIBALz2ANixr5Mmzocrf06D18tRh18bdrVPMO895RQ8fafqNwrN4Jia26K8gjeL34e4_BplmwMvFHFHRTFClf9xekO0UQ9xh1NTCmHDJ7iINBTNb69hbCMQKlBurHxh8UKgAeCuNKWhhnfcuj7s0KR8H2-Iw3?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaElwRmcwa002eUpaZXhXelNOUWF1U1lURm81MTM2ZEJNYm8wVGFKN003RkQ3TVpHOStRQjNQaGxGSTN5V0d0RkxDcW1VNk0xWWNua3h4aEdrSldJQmlITmRocXFiMUdOYkY3dVJ3ajYyM2lyQjZxK1Fac0Y3Tm4yL2ZURzdnL1I5K2QybWtISkh1MTBlMEJvU2RqTnNNSzBLbXpzbWl0SHZNK3U1QXRlTlY0ZXlaZE5RcnROY3dObmZvZnlLa1J0WjlBeStZN2xEWjBqS1ZHVlR4NGpxZDYvYk9BNkhLTkxNV21KOHZDYTJuTE5QNFdjd2p6YjJNVkZDcFpLcW9PUmc9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaElwRmcwa002eUpaZXhXelNOUWF1U1lURm81MTM2ZEJNYm8wVGFKN003RkQ3TVpHOStRQjNQaGxGSTN5V0d0RkxDcW1VNk0xWWNua3h4aEdrSldJQmlITmRocXFiMUdOYkY3dVJ3ajYyM2lyQjZxK1Fac0Y3Tm4yL2ZURzdnL1I5K2QybWtISkh1MTBlMEJvU2RqTnNNSzBLbXpzbWl0SHZNK3U1QXRlTlY0ZXlaZE5RcnROY3dObmZvZnlLa1J0WjlBeStZN2xEWjBqS1ZHVlR4NGpxZDYvYk9BNkhLTkxNV21KOHZDYTJuTE5QNFdjd2p6YjJNVkZDcFpLcW9PUmc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaanJzVGgwM0NlaFFTeXJ5a2hOcV9FWTZlUjNJZlRWQjFxZHZmUE9yMjVMUkZCakUwX2E4N2JJTkVIdHJEaU9DUDNDeGtqeUVvX1VYZ05rLUlndXppUHpfd2kzNXdISEtpellKbVk4blBxNHVMa21aYWtFZUZrckdNLWxrNm9QT0ZTaDFRczJKUFZ2cTN1WVNQMHZDdkI4QXBZaFd0dEdUTENiWWJvRm41cG5lWUpCU2U4aTZVRUM1LXNTcXc2Qms2T25ya21SUGcyRkppMzZwTngwU3hFSTAtVHhxY2ttZExXNUpPSHV2clFpQkxiemNnTXRodmNhLThRM0FJNmF1V0hPdFVPa2E3TUROdDRfP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjrsTh03CehQSyrykhNq_EY6eR3IfTVB1qdvfPOr25LRFBjE0_a87bINEHtrDiOCP3CxkjyEo_UXgNk-IguziPz_wi35wHHKizYJmY8nPq4uLkmZakEeFkrGM-lk6oPOFSh1Qs2JPVvq3uYSP0vCvB8ApYhWttGTLCbYboFn5pneYJBSe8i6UEC5-sSqw6Bk6OnrkmRPg2FJi36pNx0SxEI0-TxqckmdLW5JOHuvrQiBLbzcgMthvca-8Q3AI6auWHOtUOka7MDNt4_?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35273490393803,7.893799721189307,37.0547408161315</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06ED6B9A7441E80DEF18">
+		<name>ห้องน้ำ อาคาร 2 คณะการบริการและการท่องเที่ยว จุดที่ 1 (Restroom 1 – Building 2, Faculty of Hospitality and Tourism)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคาร 2 คณะการบริการและการท่องเที่ยว</b><br></div><div><br></div><div>ห้องน้ำอาคาร 2 จะอยู่บริเวณนอกอาคารข้างๆ FHT cafe มีห้องน้ำชาย ห้องน้ำหญิงและ ห้องน้ำผู้พิการ<br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>98.35241658384194</longitude>
+			<latitude>7.893903482223212</latitude>
+			<altitude>37.27047727013651</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>585.273183135505</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ05tU2F4b1ZOZ3hPYktaZUIwQVJmZ21TbFAyUExTVElKM2FTMnVPQnhDME82K3MrZm1VV09ORlJCVWdaeCswUkEybEtsbnVTQjAra3plVVk1aGJ4RjNZZTd0ZmZzMnNOTThZdEZtMmRRcUZqeFVPbjFOQThKTWVZK0lJMERnRk9NQjFKeWNGT05FUG5ZWGtYbzQ4MTRvZlNCVFN4ZXFKdGVIMjB4a1JEK281YllwSENpb3A3L0cxa0VUajNVL3lEV2Z4VS9obmljNXpQV1k4UjVrT2tHZlI1WVNzMTVtaldrZ1dIYXBEZ2xjUmxMYklodTg2ZXgrM1ZBdWpPaUZpc1U9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZ05tU2F4b1ZOZ3hPYktaZUIwQVJmZ21TbFAyUExTVElKM2FTMnVPQnhDME82K3MrZm1VV09ORlJCVWdaeCswUkEybEtsbnVTQjAra3plVVk1aGJ4RjNZZTd0ZmZzMnNOTThZdEZtMmRRcUZqeFVPbjFOQThKTWVZK0lJMERnRk9NQjFKeWNGT05FUG5ZWGtYbzQ4MTRvZlNCVFN4ZXFKdGVIMjB4a1JEK281YllwSENpb3A3L0cxa0VUajNVL3lEV2Z4VS9obmljNXpQV1k4UjVrT2tHZlI1WVNzMTVtaldrZ1dIYXBEZ2xjUmxMYklodTg2ZXgrM1ZBdWpPaUZpc1U9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaDJpei1TUlFTelhmcXRUU3pvclNIM1g2RHVZOVBfOFJFWjNlY0RXTEJsZ2dNdGFEMHF3akV3YlRhcVFyWlo0TmJDcnREaWhRV2xvUUdjcDF1TGhIcHU4RFhiSEtBamtTTmczVllReEhfWGw4TDdZR3VHNU1oVldjelFXQ09QaDBST1NLOTdHT3I2YnprYkFZb1oxMGxHclBHM3ExNzBwd0dJbHBXWGhULVFtczAtVnE1VTM3M1gtZjVqd2s1cnhELUNvUW9iTU5fc2NFYmk2Wm5hQ0w0MUNtRHhHQno2cU5xcFpzX0RfVF90WjcyNGVTek9pMVdwTjc3aW81bGM4eF9WbmNMb05va1lxLU1PP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZh2iz-SRQSzXfqtTSzorSH3X6DuY9P_8REZ3ecDWLBlggMtaD0qwjEwbTaqQrZZ4NbCrtDihQWloQGcp1uLhHpu8DXbHKAjkSNg3VYQxH_Xl8L7YGuG5MhVWczQWCOPh0ROSK97GOr6bzkbAYoZ10lGrPG3q170pwGIlpWXhT-Qms0-Vq5U373X-f5jwk5rxD-CoQobMN_scEbi6ZnaCL41CmDxGBz6qNqpZs_D_T_tZ724eSzOi1WpN77io5lc8x_VncLoNokYq-MO?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ3VnZjlTb2k1cGh6ZCthQlZ0V2JBL3BNVm5keDJSMW1mUHJ0blFtYjhCdXZTL2h6VHpDa2JKeTF4Y3dSZ2c0NXFpU1NtWjNyWVg0OVZCSnBTMmhoK1ViVnp4WHkrM2JtY3hUbFV6cVI0cHF0ekhULzd2T1hjLzFjaGdLSTBPQ29TcEhTQXFpcEtFb0NPVU4wUElQZ25ob2tkenp1cS92U1B5UjBRelhBNXhiZzg2V3dsRUdxazNoYjg4c0hsNVBFMlNVV3ZMSDRZZ0NFWXk0c0VtQVZnamhLU1JYUTdiMmxEU3BsRzQvc0NNc2pDelFzeUVmQVFOTnc0RXcwczVmM009">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZ3VnZjlTb2k1cGh6ZCthQlZ0V2JBL3BNVm5keDJSMW1mUHJ0blFtYjhCdXZTL2h6VHpDa2JKeTF4Y3dSZ2c0NXFpU1NtWjNyWVg0OVZCSnBTMmhoK1ViVnp4WHkrM2JtY3hUbFV6cVI0cHF0ekhULzd2T1hjLzFjaGdLSTBPQ29TcEhTQXFpcEtFb0NPVU4wUElQZ25ob2tkenp1cS92U1B5UjBRelhBNXhiZzg2V3dsRUdxazNoYjg4c0hsNVBFMlNVV3ZMSDRZZ0NFWXk0c0VtQVZnamhLU1JYUTdiMmxEU3BsRzQvc0NNc2pDelFzeUVmQVFOTnc0RXcwczVmM009EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaakU3cENFQTFRdjdoUnZkd3hJQ29KMEVydEppelpQNlkyeUxlNVlJQ0J2ZERIdk80YzlaT05zbG9NbUpCZDhvZC1sMEJsSHpfR25jUWhna1pyNDdyT2RFZktqVjhRemRoalBVaEtWVmxsVnRiQjFYR3FNRnRTZHFUYThZeHIxbUlzRW9rcjBFTUdialNHMTVBMEVEZlFrSXhDOGhMMUNmamNDT2M3SkY0NC1LSUJBMk0yck1VSDlvUmtkY3N4dFdNY2YtZl84QVhKRm82cjRRQzFESWIyMFh2WTB6eG1lUlJqb3VsZDhHM2lLZDNPTEZrOWEwSjlqdjNQWHA1RTQwR3RJUGVURVNidDFTVkRQP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjE7pCEA1Qv7hRvdwxICoJ0ErtJizZP6Y2yLe5YICBvdDHvO4c9ZONsloMmJBd8od-l0BlHz_GncQhgkZr47rOdEfKjV8QzdhjPUhKVVllVtbB1XGqMFtSdqTa8Yxr1mIsEokr0EMGbjSG15A0EDfQkIxC8hL1CfjcCOc7JF44-KIBA2M2rMUH9oRkdcsxtWMcf-f_8AXJFo6r4QC1DIb20XvY0zxmeRRjould8G3iKd3OLFk9a0J9jv3PXp5E40GtIPeTESbt1SVDP?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.3518758669944,7.894343491986936,34.59246178046846</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04E711DECB41E83148A0">
+		<name>ห้องน้ำ อาคาร 3 คณะวิเทศศึกษา จุดที่ 2 (Restroom 2 – Building 3, Faculty of International Studies)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคาร 3 คณะวิเทศศึกษา</b><br></div><div><br></div><div>ห้องน้ำภายในอาคาร 3 ห้องน้ำชายจะอยู่ข้างๆ O-OH cafe ส่วนห้องน้ำหญิงจะอยู่ข้างๆห้องน้ำรวม&nbsp;<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35282878243376</longitude>
+			<latitude>7.893955650572703</latitude>
+			<altitude>37.06999216314928</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>229.9136734891363</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaFI4QVV5TUlpckhnR1BkRkVzZjJjY3JVR0hmVjdhV2tZYldFVXp2MUF1dGdpRWhQMEYzN2o2YThqWDZkWEhqWm5zZXB3QzZwMjBhM3ZKTk1yUUxXelpibm50MUtmNGtrdlhycGxlQUxwclN0a0d2WXJwSUx2VElPODlSOWxnakNycloxeEUyTVpvblpKbFJ1YkpiTWdFYmlHbnZTd2pVZFJBL1JiOHZpQ2hpZC9tSVp0VExYUFFYVVh4MFZkZDdRd0tURFQxUDJsa2FXSVNrd2diK2ZpTEZ3Ri9tWVkwNWpwNjhLT3RGWEhBcFJ5emRWWDFUenhCeVJEZ1M4akZjU2s9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaFI4QVV5TUlpckhnR1BkRkVzZjJjY3JVR0hmVjdhV2tZYldFVXp2MUF1dGdpRWhQMEYzN2o2YThqWDZkWEhqWm5zZXB3QzZwMjBhM3ZKTk1yUUxXelpibm50MUtmNGtrdlhycGxlQUxwclN0a0d2WXJwSUx2VElPODlSOWxnakNycloxeEUyTVpvblpKbFJ1YkpiTWdFYmlHbnZTd2pVZFJBL1JiOHZpQ2hpZC9tSVp0VExYUFFYVVh4MFZkZDdRd0tURFQxUDJsa2FXSVNrd2diK2ZpTEZ3Ri9tWVkwNWpwNjhLT3RGWEhBcFJ5emRWWDFUenhCeVJEZ1M4akZjU2s9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaUtvMWVYb1ZoQXlxYVBEQVl4Z1dtcGZ2M2Y1amczSWUwa1RQVnZ5cHlHZzE0dWxmTURSb3ZWUWRSZjFDdlA1S19Oekx6azFNZjZYaDBTOVc4bWhvS3d0RzFQOFBINm5XOHhGS1Y3bXVKUUlSSE9CamNkeE9rVzdqWGI3NUZTalFJcThrTGFBWXp5SUFUZVdXY0xYek9ldVQtTmVaYnNmUmlIWDhTS2dNS0k1V3Znb1JKLUJlQ2xxQnBWdzVKWXozdHdUN3hfdmF5NjltNjcxQlc0dS12eGpiRlRMMXctaWc3c1V2MUhfc1hWQzFxQzhQMUlYMDFOcko5c1MxdG1HaVFVTzFTTUxQLW55RlNkP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiKo1eXoVhAyqaPDAYxgWmpfv3f5jg3Ie0kTPVvypyGg14ulfMDRovVQdRf1CvP5K_NzLzk1Mf6Xh0S9W8mhoKwtG1P8PH6nW8xFKV7muJQIRHOBjcdxOkW7jXb75FSjQIq8kLaAYzyIATeWWcLXzOeuT-NeZbsfRiHX8SKgMKI5WvgoRJ-BeClqBpVw5JYz3twT7x_vay69m671BW4u-vxjbFTL1w-ig7sUv1H_sXVC1qC8P1IX01NrJ9sS1tmGiQUO1SMLP-nyFSd?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZzBFTEh3TThJdmFvMTZBOGtaZDFIbno0K2JLa0Z4cEpPZzVXODRMemk3QVNGN3p5cmpCNUFRb0pPNDBvMGt5SnVVZkkwRUY0RVh2bWdlN1lnM1VyVWNPc2ZXTU9RL2kvajhhMVJPM09CTHQzcjNGeFRzV2RVVmsyQVhuOVpyMndXeXcvZHRyM1h3WlpZeitiMWVQZTlBbXkwellUQ0o5MTd1QXlWVXZvbWROWlQvTW02bFFDa294VjRja2NqV3ZGMjhvOTgrYzNJcHFDTDRubGtJdFh5cklOSUxsY1RIOWFjR0FiUmdINEpCVXovOUNOdEJ2RWRvUXVLNVBvdTkvMjA9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZzBFTEh3TThJdmFvMTZBOGtaZDFIbno0K2JLa0Z4cEpPZzVXODRMemk3QVNGN3p5cmpCNUFRb0pPNDBvMGt5SnVVZkkwRUY0RVh2bWdlN1lnM1VyVWNPc2ZXTU9RL2kvajhhMVJPM09CTHQzcjNGeFRzV2RVVmsyQVhuOVpyMndXeXcvZHRyM1h3WlpZeitiMWVQZTlBbXkwellUQ0o5MTd1QXlWVXZvbWROWlQvTW02bFFDa294VjRja2NqV3ZGMjhvOTgrYzNJcHFDTDRubGtJdFh5cklOSUxsY1RIOWFjR0FiUmdINEpCVXovOUNOdEJ2RWRvUXVLNVBvdTkvMjA9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ1Jad3FEdFNna2I4N2Yzc21COGFtMVlLalZnWmlBVnFWQlVvdFJwaE92SEpLTFRsQnNGMHgweTlsa3czb24waW9Qb05STG10SFFUYzgtelFieXpNOGg4VFY3RWtpR0pYY0N3Smt2emE2YVYwTGdoSDZnTkRXV1I3OWJRVXZGVk9EbmFyeWZGMUoxX1daSGY1M0RRMk84VlNOUVZKVnI5WV9ZS1VrSDEwZmtMYmd5ZmpKc0JNQTVXUF91M01qWVM0Wll5VkdGd2VCTW1kY3o1NVdBR0JyV3FMdXZRTWY4OVpMV05seTNKVGE4TzltWHNHMGxMVE1rME9Jd0FQM2JFRnhmcFVXNno2dWZqN1lKP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgRZwqDtSgkb87f3smB8am1YKjVgZiAVqVBUotRphOvHJKLTlBsF0x0y9lkw3on0ioPoNRLmtHQTc8-zQbyzM8h8TV7EkiGJXcCwJkvza6aV0LghH6gNDWWR79bQUvFVODnaryfF1J1_WZHf53DQ2O8VSNQVJVr9Y_YKUkH10fkLbgyfjJsBMA5WP_u3MjYS4ZYyVGFweBMmdcz55WAGBrWqLuvQMf89ZLWNly3JTa8O9mXsG0lLTMk0OIwAP3bEFxfpUW6z6ufj7YJ?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaER5UlBrTHhBNUFGRTAwRVlVTDlSR21MQ2E5N0dSZHBpa2dOVFlYcGxLb1hEVVpzZWFLaHdNRzlFRkgxa3JRZk1qQjlGSlR0Smo3MkJoN1k1bjJVVlJ6eFk0b09pNGpQRzlkL3NQa0FqSk5rOTliU0piQ2Vkb1liZHBCd0JYQ2ZWL1ZXUjNia0ttUkV0ejlpMit5OHZ6UHFxa2JnSkppWHlhN2FrZXR0NmRQQWFPcXdZSCtKSkUvYVdwSXhQMTlxOUl4UFJhZ0VpMWZvZmFRR2hXQW1YZjVFU3NrYmxWTGhnVDdVNkxTSEFycHBKNzcrQk5QRE03TlA3SWlVbmlxdWc9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaER5UlBrTHhBNUFGRTAwRVlVTDlSR21MQ2E5N0dSZHBpa2dOVFlYcGxLb1hEVVpzZWFLaHdNRzlFRkgxa3JRZk1qQjlGSlR0Smo3MkJoN1k1bjJVVlJ6eFk0b09pNGpQRzlkL3NQa0FqSk5rOTliU0piQ2Vkb1liZHBCd0JYQ2ZWL1ZXUjNia0ttUkV0ejlpMit5OHZ6UHFxa2JnSkppWHlhN2FrZXR0NmRQQWFPcXdZSCtKSkUvYVdwSXhQMTlxOUl4UFJhZ0VpMWZvZmFRR2hXQW1YZjVFU3NrYmxWTGhnVDdVNkxTSEFycHBKNzcrQk5QRE03TlA3SWlVbmlxdWc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZzdxNG1TblNRZjVYZWJPbEhkTFM4VjlFM0FnWHVoUGpjN3NLT1JNeUZlSEtxLTIxUHg0dEJTcmUtUWowekFTN3ZSV0FObVhuQ3BqOWt5Zjdic2pJOVVLcThOam93UmFuQ3cyMTl2cXQ2ekt4MzBxc0x0QmtoeWNic2JGS0FlTm44emdyNVlLeGFUV1NKOGtDcWI4LVBPVy1WWXFYd0xpQWo4djhLYmxHMnVjaDZpeGI2WUMwa3B3Y1Vra3p1NlYybm1zRlU2YW5hNEcxcmtLR0VRRUxPN3pUbUUxR3lqeGRYOFRrbnNJbTYwb3FFOXZ0bWVoRmMxSEZRV2RVQkRHTVl2amhTaDlLdVZiQXU5P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZg7q4mSnSQf5XebOlHdLS8V9E3AgXuhPjc7sKORMyFeHKq-21Px4tBSre-Qj0zAS7vRWANmXnCpj9kyf7bsjI9UKq8NjowRanCw219vqt6zKx30qsLtBkhycbsbFKAeNn8zgr5YKxaTWSJ8kCqb8-POW-VYqXwLiAj8v8KblG2uch6ixb6YC0kpwcUkkzu6V2nmsFU6ana4G1rkKGEQELO7zTmE1GyjxdX8TknsIm60oqE9vtmehFc1HFQWdUBDGMYvjhSh9KuVbAu9?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35292940725468,7.893682816007354,37.39060876934568</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09B59B3B4541E832E2BE">
+		<name>ห้องน้ำ อาคาร 5 อาคารวิทยบริการ (Restroom – Building 5, Academic Resource Building)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคาร 5 อาคารวิทยบริการ</b><br></div><div><br></div><div>ห้องน้ำอาคาร 5 จะอยู่ภายในอาคารใต้ห้องสมุด ชั้น 1 เมื่อเดินเข้าอาคารมาทางเซเว่นให้เลี้ยวขวาแล้วตรงไปเลี้ยวซ้ายข้างหน้าก็จะเป็นห้องน้ำชายและ ห้องน้ำหญิง<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35342365375641</longitude>
+			<latitude>7.89358089255535</latitude>
+			<altitude>35.57881429532829</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>231.4048738767451</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ3pmVmo3d3dKZWV3Qys1Nm5FdWttMXVsRGlzU25FYkxiNjNqTC93NDZ4RzVpM1pUZ2pXbmppczVyNmw5Q0JoN1FqM3VNSUY0MVJkMWZrWFBzUU83ZFJuVkhMajJXZkcyeUxHQjN1Z2YrWUFhWXpSUm1Kd0RCWVFlZU11MWNNNHQ1QVZnVmFZc3NRdGNnaEN5TTJ0OWZXS0l4ZmE0ZXJPSTY2bkZDbkU4ajl4UEVSMDY1ajE3a09QL01halhxamZGNU1QaWVpYmVLbjZpajVhS0d5d1pWMWZiWkVsaW4vOGFFOGxabW1LbndKRm9PWFgvY1ZHMmNOdmdpbDczZFZYQVE9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZ3pmVmo3d3dKZWV3Qys1Nm5FdWttMXVsRGlzU25FYkxiNjNqTC93NDZ4RzVpM1pUZ2pXbmppczVyNmw5Q0JoN1FqM3VNSUY0MVJkMWZrWFBzUU83ZFJuVkhMajJXZkcyeUxHQjN1Z2YrWUFhWXpSUm1Kd0RCWVFlZU11MWNNNHQ1QVZnVmFZc3NRdGNnaEN5TTJ0OWZXS0l4ZmE0ZXJPSTY2bkZDbkU4ajl4UEVSMDY1ajE3a09QL01halhxamZGNU1QaWVpYmVLbjZpajVhS0d5d1pWMWZiWkVsaW4vOGFFOGxabW1LbndKRm9PWFgvY1ZHMmNOdmdpbDczZFZYQVE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ1BaMGZaSWVNOUtqdXU0N2RYenRGOEhkbXdjMlhHWmY0bVpXbUwxVC1aSi1uWF94eEdnMVUzM2pDbndzaTdMbU5jaG1jNFFxNTZ3T05ZU0NKNXZFWHVKaExndGd0M1VZUHg1ZWxob041VzlQb0NlYW9meExLOHJXQlZncGtsVWhDWjdGa0dQbGVuejcza3Jsb0tDOWVnR1J3RFV1bDVydHJBVnZidTU5akRKTUNFUkZvWlE5ZDRtRlVCb05jNUIwaDNqaFhZVkx3TnRKVFV6NFA2alEyRTlCa3pxTUFZYW5iT08yOVlhU3Yza2d0bTZraWp3cUtSUy1uU053Z0FVWE5MMHFEdUQ2SEVuRzY4P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgPZ0fZIeM9Kjuu47dXztF8Hdmwc2XGZf4mZWmL1T-ZJ-nX_xxGg1U33jCnwsi7LmNchmc4Qq56wONYSCJ5vEXuJhLgtgt3UYPx5elhoN5W9PoCeaofxLK8rWBVgpklUhCZ7FkGPlenz73krloKC9egGRwDUul5rtrAVvbu59jDJMCERFoZQ9d4mFUBoNc5B0h3jhXYVLwNtJTUz4P6jQ2E9BkzqMAYanbOO29YaSv3kgtm6kijwqKRS-nSNwgAUXNL0qDuD6HEnG68?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaFdFdEw5UmROa0xHR0RaZlJrU01ibkNjZ3VhdEY3NEdwYzMwd1Qwbks5ek5lbmhDekMwY3BEQXFrOW5ZTDBlWElTTFJWelZCbUZDL0dPT3BRWVkrNGpKRHNZNC9HTnpmZUNjNG1CMERidTFqNEFSMHFFQmZLcGd2alJOTWlRYVpiWlhNUEdVTVZRVjh5emtJYjBac011QmczaENyK1FWVWR1c243UTRyRFFnb2JWUjFicEx2V3dTbTV1ako0cTc5citJRjdTcmViQ250d3luUXh0S1JOcHYzbjlIMS9MRTdxdG1IOEUvbmgwdW4xUnV1WUU1clNVZEd4eGpZNDYxQVU9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaFdFdEw5UmROa0xHR0RaZlJrU01ibkNjZ3VhdEY3NEdwYzMwd1Qwbks5ek5lbmhDekMwY3BEQXFrOW5ZTDBlWElTTFJWelZCbUZDL0dPT3BRWVkrNGpKRHNZNC9HTnpmZUNjNG1CMERidTFqNEFSMHFFQmZLcGd2alJOTWlRYVpiWlhNUEdVTVZRVjh5emtJYjBac011QmczaENyK1FWVWR1c243UTRyRFFnb2JWUjFicEx2V3dTbTV1ako0cTc5citJRjdTcmViQ250d3luUXh0S1JOcHYzbjlIMS9MRTdxdG1IOEUvbmgwdW4xUnV1WUU1clNVZEd4eGpZNDYxQVU9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaajRkU0NYcjNvamdRRGE2UjhhRHhfemRpNVZYOUdCNXhLQmI4dmxISWp6blRNV3FkWVgzanI3ckRDMXdOQU8ybDBQRWNiNGwtaGZuSEQxX2hpVHFqREl1czQ5dHpZUWZLaGJhNFFDQTFzUTh6aHJyS3hFeXlJTFRQWGxXTlVpd0ZiSGhjblJhUHZIVzNJdUhhTFJsQ1RzN0IyWUNfSV9KSmpiVDhYS3hoaGd2SC1IaE9fVjRPOXMxRzloa3FrMEFzcHBEb0NpNWtxZEtjd0FmejAwMlRtckZ4UWZaZklTcVl6elRNLW1wUndqVEM3NGtYaWl0anZxaUNnWTRjektHek5KZmlWd21pS1BjTV9HP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZj4dSCXr3ojgQDa6R8aDx_zdi5VX9GB5xKBb8vlHIjznTMWqdYX3jr7rDC1wNAO2l0PEcb4l-hfnHD1_hiTqjDIus49tzYQfKhba4QCA1sQ8zhrrKxEyyILTPXlWNUiwFbHhcnRaPvHW3IuHaLRlCTs7B2YC_I_JJjbT8XKxhhgvH-HhO_V4O9s1G9hkqk0AsppDoCi5kqdKcwAfz002TmrFxQfZfISqYzzTM-mpRwjTC74kXiitjvqiCgY4czKGzNJfiVwmiKPcM_G?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35321977268066,7.893407657753343,37.29590998597187</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04C5196AF541E8337687">
+		<name>ห้องน้ำ อาคาร 5A ศูนย์การเรียนรู้ (Restroom – Building 5A, Learning Center)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคาร 5A ศูนย์การเรียนรู้</b><br></div><div><br></div><div><b></b>ห้องน้ำอาคาร 5A ชั้น 1 เมื่อเข้าไปในตัวอาคารจะเห็นกระจกบานใหญ่ๆ ให้เลี้ยวซ้ายแล้วตรงมาเรื่อยๆจะเห็นห้องน้ำชาย ห้องน้ำหญิง และห้องน้ำผู้พิการ ส่วนชั้นอื่นๆ เมื่อขึ้นบรรไดห้องน้ำจะอยู่ทางด้านขวาของทุกๆชั้น</div>]]></description>
+		<LookAt>
+			<longitude>98.35336561636787</longitude>
+			<latitude>7.893803526381001</latitude>
+			<altitude>35.70405448034712</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>231.2796221298049</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaDVRemdUOURwc3FOV1BVRHhYY0lRNTJMODl1cGdjY0k0cHI0ZEFEbUNtYjJhNFVPTGZTa1g0aE9BWDJjRWpGVXdaQWRuSXRYRXFCTklndnZEUmhtYXFnbnRiSHV2RGp5MkNUR0RYaU01YTBBRHdIREc2NXdzMzhrNldtYURkaVA1Vlh4cG84WkJxdEg3UVgxNGRiZmxlNFpZdEErWHVoTXhrelIwN2VIand5bzZjaG94ZUZ6K29SZTZEeWF1NGM2MnZROUtTaVRxRUdLajB4TWtJd3lOV3d4bnBrQmswMWlzMTZ5UEQwWjc4SDZwaVA2KzBvUVpYSEMrTURwSkwwVEU9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaDVRemdUOURwc3FOV1BVRHhYY0lRNTJMODl1cGdjY0k0cHI0ZEFEbUNtYjJhNFVPTGZTa1g0aE9BWDJjRWpGVXdaQWRuSXRYRXFCTklndnZEUmhtYXFnbnRiSHV2RGp5MkNUR0RYaU01YTBBRHdIREc2NXdzMzhrNldtYURkaVA1Vlh4cG84WkJxdEg3UVgxNGRiZmxlNFpZdEErWHVoTXhrelIwN2VIand5bzZjaG94ZUZ6K29SZTZEeWF1NGM2MnZROUtTaVRxRUdLajB4TWtJd3lOV3d4bnBrQmswMWlzMTZ5UEQwWjc4SDZwaVA2KzBvUVpYSEMrTURwSkwwVEU9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaHJoLWFzMlNLYmdxS3BaTm5PcWg0RFd4Q3Jab0ZDRkZ4MDRDSjVDQVFtbTlWZ3dYN0VxSHhQdWRtRndqZGJPU0l4aGpRczNPYjdHUzhMUnliRmZxWUYzZjRWenIzSnZwOHItV1NjZnJYWnVSRFI3TUYxN0ticV9uMVd5NkRaRW1iQ3Z1VjFaQVZqNVhSUEpYbHlTSmlyY1o3YzBuWTBubWZUVTFqZTFub1RfNzNLaDBDbkstaE1kLTJmeVM5Z1hmX0xuZy04a1E3eWNPUmVRamZ3a0dvbmwzTHJFRF9GUEZQRTZfT2ZjQUpVUGdIWmJaSW0zTFh1d1ktZlQ5RVhkWW1EelNyekRDVF9ZNlptP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhrh-as2SKbgqKpZNnOqh4DWxCrZoFCFFx04CJ5CAQmm9VgwX7EqHxPudmFwjdbOSIxhjQs3Ob7GS8LRybFfqYF3f4Vzr3Jvp8r-WScfrXZuRDR7MF17Kbq_n1Wy6DZEmbCvuV1ZAVj5XRPJXlySJircZ7c0nY0nmfTU1je1noT_73Kh0CnK-hMd-2fyS9gXf_Lng-8kQ7ycOReQjfwkGonl3LrED_FPFPE6_OfcAJUPgHZbZIm3LXuwY-fT9EXdYmDzSrzDCT_Y6Zm?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaHIxQVZNeWlWOURma1dlbGlGV3AyaklkQVdRL1pQQ2NuOE9iQndzVVBtMHgwKzlMZzdadHZJSnQxN1g2VjJ1dHJobS8rQjFkdGdxWEZISmpjZTNpVlhNd1J3a1NmWEhINjFXWm9iemx4V2NrdGk2dmhURW05RGJpVDdjRWI0MUo5MUJSQllIVDNKODhlN1ZzTFFqVVhuR3BWL2FQMFF4c2F5MGVvVzhYUDFXekNic0tLbHNXV05qc0lkM0Y0aTZhekh3QTQxQitBWEVjRk9DSTMvSDBvTjgxc1lXNW0rZjRUYWVrSXBLMDhidW5wUXB2L2UwakVaOGcvakQ2eFpsRmc9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaHIxQVZNeWlWOURma1dlbGlGV3AyaklkQVdRL1pQQ2NuOE9iQndzVVBtMHgwKzlMZzdadHZJSnQxN1g2VjJ1dHJobS8rQjFkdGdxWEZISmpjZTNpVlhNd1J3a1NmWEhINjFXWm9iemx4V2NrdGk2dmhURW05RGJpVDdjRWI0MUo5MUJSQllIVDNKODhlN1ZzTFFqVVhuR3BWL2FQMFF4c2F5MGVvVzhYUDFXekNic0tLbHNXV05qc0lkM0Y0aTZhekh3QTQxQitBWEVjRk9DSTMvSDBvTjgxc1lXNW0rZjRUYWVrSXBLMDhidW5wUXB2L2UwakVaOGcvakQ2eFpsRmc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaUhTYXA4LWEwSklhRm1lUDVOcHVDRVhkUHppVXN2U25hUEJDVkJBS2dyeW9hZzJRS00xS01wRDlLVGR5VVFjRENLVnJGcGh5eVVQUVhhWXhrWDBBenhCbHFGLXh3UVJ2TnJYNUlneW5GUVc0M2JXaElma1FNYlJlUTlFQmRvSHZJYmN4YXdVSTllNXhTaWxIRHBpX2JnSGUzLVlMa3dEZTdmWmZ5aDJ4dU9Kd211cE1vcURsSXlwbWE1WWp1SVNYOGdINUdfbVFHRmJzMWpfRldEeDRvZXNBQ1g1dklKeTR0N1VzR195cHNxVnRKMHp5WTZaeXV2eG1VendCWTR1Y0V6SVRTOXd3VE1CR3VJP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiHSap8-a0JIaFmeP5NpuCEXdPziUsvSnaPBCVBAKgryoag2QKM1KMpD9KTdyUQcDCKVrFphyyUPQXaYxkX0AzxBlqF-xwQRvNrX5IgynFQW43bWhIfkQMbReQ9EBdoHvIbcxawUI9e5xSilHDpi_bgHe3-YLkwDe7fZfyh2xuOJwmupMoqDlIypma5YjuISX8gH5G_mQGFbs1j_FWDx4oesACX5vIJy4t7UsG_ypsqVtJ0zyY6ZyuvxmUzwBY4ucEzITS9wwTMBGuI?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ2E4amJjeGlSWUNJa2RjU0U3YVZ2Rk5SZGRKcjhmLzVSN2h5Qk9mcmNCeGd1aEx3aXRzOVhvNVBmZnhiVGR4akZHNXRKYWRKM2VGckFvS0R2bTRDSEpCK3E1ak5GUTRiMUo0aW0wMHg4R3YrVFE4U2x0NkR3SGdUNGU2ZnZtemwxdnJGUGlZMVBqNnB3Mi9wZnVDK0s3MS90T3dhOWQ4Y1pJc2p4SnB5QXhYMjVOalp5cWY4Uyt0d1k3c0czRkIwemlRUnFZM3hSK09xeFJhSUVUWEgyUzVGdDFXWVYrN2k2eWlUV01YWTVPcHhXblZIV3FMZ2hERHVzNXh0TEdqd009">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZ2E4amJjeGlSWUNJa2RjU0U3YVZ2Rk5SZGRKcjhmLzVSN2h5Qk9mcmNCeGd1aEx3aXRzOVhvNVBmZnhiVGR4akZHNXRKYWRKM2VGckFvS0R2bTRDSEpCK3E1ak5GUTRiMUo0aW0wMHg4R3YrVFE4U2x0NkR3SGdUNGU2ZnZtemwxdnJGUGlZMVBqNnB3Mi9wZnVDK0s3MS90T3dhOWQ4Y1pJc2p4SnB5QXhYMjVOalp5cWY4Uyt0d1k3c0czRkIwemlRUnFZM3hSK09xeFJhSUVUWEgyUzVGdDFXWVYrN2k2eWlUV01YWTVPcHhXblZIV3FMZ2hERHVzNXh0TEdqd009EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaGtRRFUtd1djWlV5Vm1NdklqbDJsaGlnci0xTTVLZXJVNWlvek4xb2cxRUR4RVFlSW1PMHA5eUZMS1l0bGdvS3VSdEpJcjg3M2ZBelRodVR5TDZpM3ZQLWg5YVhjdWs3LWJLYkVHeEhId0d5WXA0cllhdTBPTjZVRWtuMkI3MzdMT0FVTUxfeDdwZnl0N1hqUkROVDNObUZGWDA2TEVGeTZMWHBnVUVOVWZlNTFoNzBIdkdtaEM2ZHlEcFVQY3hNbGYxdGo0ZlZ4bnFMMmV4R09fTFRnZm9SR2FvQm5FMVlhQl93RFRiYVk1cVd3OUVkOXE2YTgwbzIyRFpEZG55b3pYSXRkQ2M2TExCZldkP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhkQDU-wWcZUyVmMvIjl2lhigr-1M5KerU5iozN1og1EDxEQeImO0p9yFLKYtlgoKuRtJIr873fAzThuTyL6i3vP-h9aXcuk7-bKbEGxHHwGyYp4rYau0ON6UEkn2B737LOAUML_x7pfyt7XjRDNT3NmFFX06LEFy6LXpgUENUfe51h70HvGmhC6dyDpUPcxMlf1tj4fVxnqL2exGO_LTgfoRGaoBnE1YaB_wDTbaY5qWw9Ed9q6a80o22DZDdnyozXItdCc6LLBfWd?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35346214740608,7.893920496997748,34.98463346989847</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D9CD6DBA241E80EB9DC">
+		<name>ห้องน้ำ อาคาร 1A วิทยาลัยการคอมพิวเตอร์ (Restroom – Building 1A, College of Computing)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคาร 1A วิทยาลัยการคอมพิวเตอร์</b><br></div><div><br></div><div>เมื่อเดินเข้าอาคาร 1A เดินตามทางเดินแล้วเลี้ยวขวาก็จะเห็นห้องน้ำชาย ห้องน้ำหญิงและ ห้องน้ำผู้พิการจะเป็นในส่วนของชั้น 1 ส่วนชั้น 2 ถึงชั้น 4&nbsp; เมื่อเดินขึ้นบรรไดตรงไปเรื่อยๆจะเห็นทางด้านขวาเป็นห้องน้ำชายและ ห้องน้ำหญิง<br></div>]]></description>
+		<LookAt>
+			<longitude>98.352396380729</longitude>
+			<latitude>7.894013721171383</latitude>
+			<altitude>34.69616767829307</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>579.999213111587</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaam5sYzFneEJLNDg4R2FOOHoyWGRIWk5UNS9BVnNad2J2SG9ZZWxSUC91TWk3ZUxWTUE1UVc4dDRUejNoWGw4MWhLakdOZnpTWWVFb2E3RFdsbExOL3RHem1NTUV3TEM2MG9uN3EwMnJTSkFzOTk4dGdoWStScjd0TVYvRngvWm9XR3lCTW5VRGdYNm5zMW9zK2Q5STNWcHBhQWxnWDFpbkJvT2tveEl1QXFhWW8yTy9jMlVZcUYxRGtkVzJMQTJvcUhKTVd3aXcxc25kWUEyWEtjSjJGVmxJOTF3L2lzMjBJNDgvMXhUYVVnazlGRFhTV3VkSmZoandVcTJ5TjYxc1E9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaam5sYzFneEJLNDg4R2FOOHoyWGRIWk5UNS9BVnNad2J2SG9ZZWxSUC91TWk3ZUxWTUE1UVc4dDRUejNoWGw4MWhLakdOZnpTWWVFb2E3RFdsbExOL3RHem1NTUV3TEM2MG9uN3EwMnJTSkFzOTk4dGdoWStScjd0TVYvRngvWm9XR3lCTW5VRGdYNm5zMW9zK2Q5STNWcHBhQWxnWDFpbkJvT2tveEl1QXFhWW8yTy9jMlVZcUYxRGtkVzJMQTJvcUhKTVd3aXcxc25kWUEyWEtjSjJGVmxJOTF3L2lzMjBJNDgvMXhUYVVnazlGRFhTV3VkSmZoandVcTJ5TjYxc1E9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaanNycW1ka0FYcjltSGd1b0VnZTM2UEVyQ2pWVWlYMWJnbTM3bmdjZzNGQ2Qtb2xOZ0tEbmVoQU41QVBTRXhBNkJKNDVibGE5eDJaVnhEVVNOdFlWbXpqVzQyeEF6UlQ3bXNsb2c2Qjg3a1UxOHh0YmNXbFZBUWxVM3lsb3ltRFY1S0o2YjVxLXViaWd5UGowSkxjbjZEWTBCTFpNNXNjLTRoMFpaRndjWjV3dUpXWmxWUGlWUkFCeW9ucl92OVk3QmpHVWgwRWRZT0xCTmNIUk13OVRkLWhYM0tlT2ZCb1A3NUlJaF9ZVGNOdlduUHA4MGx1a3MtWlhhbnNtc3lHSGdZbHZpZTdyUmZHR0x5P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjsrqmdkAXr9mHguoEge36PErCjVUiX1bgm37ngcg3FCd-olNgKDnehAN5APSExA6BJ45bla9x2ZVxDUSNtYVmzjW42xAzRT7mslog6B87kU18xtbcWlVAQlU3yloymDV5KJ6b5q-ubigyPj0JLcn6DY0BLZM5sc-4h0ZZFwcZ5wuJWZlVPiVRAByonr_v9Y7BjGUh0EdYOLBNcHRMw9Td-hX3KeOfBoP75IIh_YTcNvWnPp80luks-ZXansmsyGHgYlvie7rRfGGLy?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaam93UStxUmUzbHRaODVyUnpyVVJSMlovZEhHMDQvTmJ2Y2ZXWjR0ZDIwQlZxd3RtRzgrV1pPUnBQa2MzcnZjb1RyZ1ZYR3FMMFZSaElYNzdZMCt5MGtYM01ydlNvdGZEbVl5aHhmSnY0KzdXUGtuNTVvUzlsdmJzVm5CbWt6NTQ2UXJkbEwrMzJWenZ3YW5ac0JTRVBBQTk3YVR0d292dU1ja25PVUx3ekUrWkZybGhCd0FVUHVUSGVqNDE4U1hBcFRRQkZ6TXdHSlI4ZnRCQnhlWm5VT1N4OXllcXZ4YlQwWEJUd3B5UW5ZcGxzQ2FzeGpkODRkU3lXZ05nalNxM2M9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaam93UStxUmUzbHRaODVyUnpyVVJSMlovZEhHMDQvTmJ2Y2ZXWjR0ZDIwQlZxd3RtRzgrV1pPUnBQa2MzcnZjb1RyZ1ZYR3FMMFZSaElYNzdZMCt5MGtYM01ydlNvdGZEbVl5aHhmSnY0KzdXUGtuNTVvUzlsdmJzVm5CbWt6NTQ2UXJkbEwrMzJWenZ3YW5ac0JTRVBBQTk3YVR0d292dU1ja25PVUx3ekUrWkZybGhCd0FVUHVUSGVqNDE4U1hBcFRRQkZ6TXdHSlI4ZnRCQnhlWm5VT1N4OXllcXZ4YlQwWEJUd3B5UW5ZcGxzQ2FzeGpkODRkU3lXZ05nalNxM2M9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaEdPdm5JTFZjWHRZLVp4R2J6QXBTZ3pvVUkwWjVqbWxLNmxkamp0RTBucGVnYXNfY0tqQWM5eFVYTUhWeGRISlhvaDMtSVUxeVRPNGdsaUhWUngxOXhmUF9Zc3hQcXRRMGdOWXJwdU9EcFZCaGxUOHgxeEJUVUY4WW9ZcUNLckkwOE55TXh3WWJiQnZLMWU0cm5OWklFNG1DaHZVMnFTUWxLN05YYTFoR3ZzUWdqandnYzlJMHF2OTRPNzFjblFhc1NUZXdiVEVocjVMbjF5ME5KZHA5cTNoN3VHeHpxN01qS2ctNkJmNnM2WnFycW5ja0JPQXJXcnpZUjdPTnhpWGc1bHkwSnVqcU11MTNkP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZhGOvnILVcXtY-ZxGbzApSgzoUI0Z5jmlK6ldjjtE0npegas_cKjAc9xUXMHVxdHJXoh3-IU1yTO4gliHVRx19xfP_YsxPqtQ0gNYrpuODpVBhlT8x1xBTUF8YoYqCKrI08NyMxwYbbBvK1e4rnNZIE4mChvU2qSQlK7NXa1hGvsQgjjwgc9I0qv94O71cnQasSTewbTEhr5Ln1y0NJdp9q3h7uGxzq7MjKg-6Bf6s6ZqrqnckBOArWrzYR7ONxiXg5ly0JujqMu13d?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ3FORlFPVHFHVTk2LzdxaGZ2d0cvSU9YNU9WNTNHOEhYem1VekExc3dBUVBKMTZtZW5UYUI1UHpOakozSFZUYXhaK0xhT3RNV1FJSSt0Mlc5azNtL3FVc1BZQnVUKzhTRS9sTTRtTnpqbXVUNVNmaCs1MWcrTWQzaVFoaUFHVy9YcTZzRXhpUUQ5eG55RDUvdDJpMmYxTzRsRTROWDRQQmV4cmlzQkdRTlllajFZZlg4bU1YNngrK1FQNTRJNjBVajlNRWFFYXg1N2F0Mk9sWDBmay90KzhBRWRjSmFLWmZIM1dqU1hwTmNUUGlOTmJjM1QwNHdTM2RyRG9sV24vNEE9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZ3FORlFPVHFHVTk2LzdxaGZ2d0cvSU9YNU9WNTNHOEhYem1VekExc3dBUVBKMTZtZW5UYUI1UHpOakozSFZUYXhaK0xhT3RNV1FJSSt0Mlc5azNtL3FVc1BZQnVUKzhTRS9sTTRtTnpqbXVUNVNmaCs1MWcrTWQzaVFoaUFHVy9YcTZzRXhpUUQ5eG55RDUvdDJpMmYxTzRsRTROWDRQQmV4cmlzQkdRTlllajFZZlg4bU1YNngrK1FQNTRJNjBVajlNRWFFYXg1N2F0Mk9sWDBmay90KzhBRWRjSmFLWmZIM1dqU1hwTmNUUGlOTmJjM1QwNHdTM2RyRG9sV24vNEE9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaamtOWUw0TlFZcEZmLXhXcXJvSkFFbkNpdGRUbmRzREQ2d0Z4MGUzb2V0cWNIRWpXRWFncUlxbzd1WTZaRklWcS10N3JEa1lSeXM1Q3pZVXN3OE9FbEZhdWVBRk03c2lZWlIwWHl0Wm1xaWRhVmhhZmNueEREajBCaC1Dei1YeTB5YnJUY1kyY2JfdmJhVXlBWk9NTk9ESjBGVWFTOEozclBSU2JNX19Mc293dVFYb0tmMy00ZG9pTU1TOUJqczZJZ0NUTG1nRXZmcFAxeU5OaDJua2s0RVRtQjlZeVc0R21OMnhRc1k1cVdoT1ZyYnZ1VzU2SklsRllHdGplWGdBaUcxclNLZWZmNlBLaVFYP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjkNYL4NQYpFf-xWqroJAEnCitdTndsDD6wFx0e3oetqcHEjWEagqIqo7uY6ZFIVq-t7rDkYRys5CzYUsw8OElFaueAFM7siYZR0XytZmqidaVhafcnxDDj0Bh-Cz-Xy0ybrTcY2cb_vbaUyAZOMNODJ0FUaS8J3rPRSbM__LsowuQXoKf3-4doiMMS9Bjs6IgCTLmgEvfpP1yNNh2nkk4ETmB9YyW4GmN2xQsY5qWhOVrbvuW56JIlFYGtjeXgAiG1rSKeff6PKiQX?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35243815401296,7.894639951206995,35.48762429549937</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="007D1AC78141E80F6323">
+		<name>ห้องน้ำ อาคารโรงอาหาร (Restroom – Canteen Building)</name>
+		<description><![CDATA[<div>Type: (ห้องน้ำ, ห้องสุขา)<br></div><div>&nbsp;<br></div><div><b>อาคารโรงอาหาร</b><br></div><div><br></div><div>เมื่อเดินเข้าอาคารโรงอาหารให้ตรงไป แล้วเลี้ยวซ้ายจะเห็นป้ายห้องน้ำอยู่ทางซ้ายมือ มีทั้งห้องน้ำชาย ห้องน้ำหญิงและ ห้องน้ำผู้พิการ<br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>98.35217007776463</longitude>
+			<latitude>7.894352726530901</latitude>
+			<altitude>34.67155499452412</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>833.2971837915832</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaai83NHNnSnRrY0JwVVhaWlF6YkRaSXEwVlp6Z25hQnZyODhYbnlBQVFhajI5dWxxYnF4YlpxVEJCN1hpbW9IVk14NHduVkg3SlZoOGt3L2g4a213MGExZ1hvVkI5b3hjWDZaOVhEVTQ5anBuSjJNRVZ6N2c2MmdzWmZJUWI4SUtmV0hpQUJ1RGhSWHNhbkNEbWMrd2dvUEZYM3cwdUZsN09pSzc5eC93aVVJZVpSQkFXQ0lycTZ4Y3FZN0RnZmxtb1RKR2NLVVQ4bndwUTd2VVZlVHorckwxOC9ibjZUQzcyYzBFS0JxY2s4RlNlcG9VQWdKVk12T2hPNmpMdXUrVkU9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaai83NHNnSnRrY0JwVVhaWlF6YkRaSXEwVlp6Z25hQnZyODhYbnlBQVFhajI5dWxxYnF4YlpxVEJCN1hpbW9IVk14NHduVkg3SlZoOGt3L2g4a213MGExZ1hvVkI5b3hjWDZaOVhEVTQ5anBuSjJNRVZ6N2c2MmdzWmZJUWI4SUtmV0hpQUJ1RGhSWHNhbkNEbWMrd2dvUEZYM3cwdUZsN09pSzc5eC93aVVJZVpSQkFXQ0lycTZ4Y3FZN0RnZmxtb1RKR2NLVVQ4bndwUTd2VVZlVHorckwxOC9ibjZUQzcyYzBFS0JxY2s4RlNlcG9VQWdKVk12T2hPNmpMdXUrVkU9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaakF5aWROSXJGWThaUThMMHRHeXFvUTJSdmJBdkNiR1NLLW0xVlJZWEZiX1RtbUVMUWQ0VFQyRWg4dG9zMEhXYko4TWZUX2FkWDQ3ZTNJcmlTODBJZFJnSE5YM3dtRkZZSmtsNGFNdVZrMGZpNDQ2MlFka19xOEN4RXJvLW9Yd0tMTVFwOUJUU0pBRVowSkFvNkhQZDJsX0ZDVU1wNjA4aE04UlpRX0YzNDFyb2l4ZTU1T2pIQ05tN0tvakRFTEdPSHp1ajB3YWhvVkUwblVGRHFhclljLWFxZXZVUGs0QUJQbzZFMW1CekNyMXUxWVhyaVZSazZlcWpMMVg3TVgzcWVTRXUyNlFLaWVoNXd5P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjAyidNIrFY8ZQ8L0tGyqoQ2RvbAvCbGSK-m1VRYXFb_TmmELQd4TT2Eh8tos0HWbJ8MfT_adX47e3IriS80IdRgHNX3wmFFYJkl4aMuVk0fi4462Qdk_q8CxEro-oXwKLMQp9BTSJAEZ0JAo6HPd2l_FCUMp608hM8RZQ_F341roixe55OjHCNm7KojDELGOHzuj0wahoVE0nUFDqarYc-aqevUPk4ABPo6E1mBzCr1u1YXriVRk6eqjL1X7MX3qeSEu26QKieh5wy?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ2ZrbEEwVFh1dDBwUHJ0MkllZkg5YTlkc2ZHSTVMcGlrVGdwazZRREFPSGdTR0kyRjdhSlJnOFg1b1JPdjJUM2wzWXducWRMSnJ0WmdyRjBSNzdjQTRjYk9qMzR1cEJLOVJMWjY1WXdHOXA0aEFwK0IwNjdnNWRCRkhRcnRjLzJZckYrZ1YvTUFDYU84WE1yM24vZG1xR0VrTFdaZlRzNXlHLzlTUWxMU1dsd1JKYjBMK1NvVVJZY0JWVk1Xb0FuL21Na2R0d0x1eGRRS3NOU1YrVkZwek5kNVkvalNQUnU5ZjJOREVpblhsTVZNVnZIQ2pjSTNGc2xrVDQ5S1hKNms9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZ2ZrbEEwVFh1dDBwUHJ0MkllZkg5YTlkc2ZHSTVMcGlrVGdwazZRREFPSGdTR0kyRjdhSlJnOFg1b1JPdjJUM2wzWXducWRMSnJ0WmdyRjBSNzdjQTRjYk9qMzR1cEJLOVJMWjY1WXdHOXA0aEFwK0IwNjdnNWRCRkhRcnRjLzJZckYrZ1YvTUFDYU84WE1yM24vZG1xR0VrTFdaZlRzNXlHLzlTUWxMU1dsd1JKYjBMK1NvVVJZY0JWVk1Xb0FuL21Na2R0d0x1eGRRS3NOU1YrVkZwek5kNVkvalNQUnU5ZjJOREVpblhsTVZNVnZIQ2pjSTNGc2xrVDQ5S1hKNms9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ0hIR3I5cFFBdXp4RVgwR0p3eXMyZEtveWFkLWoxc2d6b2ZHczBUQ18taGJRNFFyRkdJdmZaOHJFSmhpalNFWkl6YmtabXNoSWlmTWdQNVlvRHZjQjZ0Q3RydjViSlZ1WUd3VWJ2QXExeVN2blVEbWwzUHVYZm1hd0l0b21qc3g0Q0Z0UTluS3ZZX1U2VEhKcVRlSjdla0FaMFNHLUQ1cE1fd0VWS1pKcFJKMEYxX19YRkZiZnRBVEVmZ3o4cnRCVGV6a3JHT2UyTjNQQWxkY1J5ZkdSbFhPa2xmb21kVzBXM0VPUk1kbVU0LWJvOXY3R01jN0VrQ1d6UVpUQlhGNzN6YUJEN2V6Uk1ZbnFqP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgHHGr9pQAuzxEX0GJwys2dKoyad-j1sgzofGs0TC_-hbQ4QrFGIvfZ8rEJhijSEZIzbkZmshIifMgP5YoDvcB6tCtrv5bJVuYGwUbvAq1ySvnUDml3PuXfmawItomjsx4CFtQ9nKvY_U6THJqTeJ7ekAZ0SG-D5pM_wEVKZJpRJ0F1__XFFbftATEfgz8rtBTezkrGOe2N3PAldcRyfGRlXOklfomdW0W3EORMdmU4-bo9v7GMc7EkCWzQZTBXF73zaBD7ezRMYnqj?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35203210469862,7.89236081747612,38.97102384644387</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0494D209FC41E80FE3BC">
+		<name>ห้องน้ำ ศูนย์ประสานการส่งเสริมสุขภาพอันดามัน (Restroom – Andaman Health and Wellness Management Center)</name>
+		<description><![CDATA[<div>Type: (ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคารศูนย์ประสานการส่งเสริมสุขภาพอันดามัน</b><br></div><div><br></div><div>เมื่อเดินเข้าไปในตัวอาคารจะเห็นลิฟต์ตรงกลางอาคาร ให้เลี้ยวซ้ายตรงไปเรื่อยๆ จะเห็นป้ายทางเข้าไปในห้องน้ำชายและ ห้องน้ำหญิง<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35198194962584</longitude>
+			<latitude>7.895752736360087</latitude>
+			<altitude>29.34099489682253</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>929.6975477591332</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaUU1U1BNZFNUd3BUZXBHaUNQL1FxTjRqKytOUk1yUm1QQ09nMlNaSDVLVGhJUFE1WHg2ZzgxMCtZcDZMYTFGWXh4RXRlaGpDRHVoUHMvZEFIUFBoVTJaNXRuYjVBbWs2eG52WnBtNklFMEFJWGlEVzNka0FVMTZFUnN1UTFuc0ZQbVA3bEs4TUtDZG9vZUYwMXF5Zm1XaUdkRGNhSFpmcEd0UktPYWFDV3BDdWJSNHhYNHNpdXNBREZtemxlQWxHU0dSVkYwekp2aldMbWJHc1k0N3dWbHpVcnkzVWowdUJTc1lWMEdhTHNQV1hscWNiZDdZVmxmZWVhVUJFR2tDV3c9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaUU1U1BNZFNUd3BUZXBHaUNQL1FxTjRqKytOUk1yUm1QQ09nMlNaSDVLVGhJUFE1WHg2ZzgxMCtZcDZMYTFGWXh4RXRlaGpDRHVoUHMvZEFIUFBoVTJaNXRuYjVBbWs2eG52WnBtNklFMEFJWGlEVzNka0FVMTZFUnN1UTFuc0ZQbVA3bEs4TUtDZG9vZUYwMXF5Zm1XaUdkRGNhSFpmcEd0UktPYWFDV3BDdWJSNHhYNHNpdXNBREZtemxlQWxHU0dSVkYwekp2aldMbWJHc1k0N3dWbHpVcnkzVWowdUJTc1lWMEdhTHNQV1hscWNiZDdZVmxmZWVhVUJFR2tDV3c9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ1RldE80YU5ROUNMR1g5Vk83SkxKcGgwSXkxa2w0SkxiSE9salRGSld4dXhycFhEMzJIc19tYzVtVzNQRmtXVXgyS1BHTG9GaUMtSkQwYTdhTS1pNmRDR1JfSG1VQmpKZ25sWkRPZGxmR3o0ak52SjYweVBNeG5zUElVd3pzNll1dzVzcUlNeVpDNWI5ODRHRWxzZm04UFkzR3ZrQnlycjRNdV9KbnpKaDM0amZqV3hkci1XSENBNHIyVlpGMVJZYzBHb0FwX3QxeXpZRmdtcEtQNUxRSTJoSXNTOExZWmUxX01LdU1nTHBtZ05WSVF5aVk5RmVlYXQ0YXRocWV3SFpzWGpTRmw1N2RYYXNGP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgTetO4aNQ9CLGX9VO7JLJph0Iy1kl4JLbHOljTFJWxuxrpXD32Hs_mc5mW3PFkWUx2KPGLoFiC-JD0a7aM-i6dCGR_HmUBjJgnlZDOdlfGz4jNvJ60yPMxnsPIUwzs6Yuw5sqIMyZC5b984GElsfm8PY3GvkByrr4Mu_JnzJh34jfjWxdr-WHCA4r2VZF1RYc0GoAp_t1yzYFgmpKP5LQI2hIsS8LYZe1_MKuMgLpmgNVIQyiY9Feeat4athqewHZsXjSFl57dXasF?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaakw0b2FjU0xobnM3UCthdHJMWnJNUGlZMCtPMStjd2FYUnc0d1o0cG9uSkt5Wk43T2lWM3B0cS9JZW5kaDdrdGpDeHJ1WnUzVXhoUDJjb2hCT2hCb0NEU1BrcTgvcFZqekR3U3cxUHB0L05xT25ZRXdGbVYva2NlcWNSSE8yR25hR3Y4ZUZUdktxcDZBUDZtRDhBcitzL3l1dHVYYk1lYllmTWRiVmNJLzNLQXR6cEZUcWV3UmVBMm5jbFowa1ZHbjBXby83ZEJlcDhkb1RCNnhLeUR4Q3hkMUZhTTJleC9YV3poNE05NFlZb1I0RzRoK3ZSQzd3QWt0aDNVS1NzNms9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaakw0b2FjU0xobnM3UCthdHJMWnJNUGlZMCtPMStjd2FYUnc0d1o0cG9uSkt5Wk43T2lWM3B0cS9JZW5kaDdrdGpDeHJ1WnUzVXhoUDJjb2hCT2hCb0NEU1BrcTgvcFZqekR3U3cxUHB0L05xT25ZRXdGbVYva2NlcWNSSE8yR25hR3Y4ZUZUdktxcDZBUDZtRDhBcitzL3l1dHVYYk1lYllmTWRiVmNJLzNLQXR6cEZUcWV3UmVBMm5jbFowa1ZHbjBXby83ZEJlcDhkb1RCNnhLeUR4Q3hkMUZhTTJleC9YV3poNE05NFlZb1I0RzRoK3ZSQzd3QWt0aDNVS1NzNms9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaanhzREhPRkVpT0c4VlJ6bUxPWjBfSjBzbmI2TjNSM05yaFNsU0RZME1SdTRyTDJPMk8tRGx4dm94cWlGNjk1TXVQazdnbXVQUjk3bURyRlVQU2t0TTE3cEIwYnljWTc2dnpoUEkxUXp2dHpHdmI3U0ItUzMxR0c4bW5FSVV2dWxyNHJDTTFDR2xFTXB5QzJ4T1A0cHo1ek9JNjY3TlkyU0M0SXZDN0F6MVU2b3o4bmNRVkJJbXAwM3BEeWR1XzlCNHZYdDFldlF4VDBHVmE3Ym9DNVl6ZEp4SEhCRWd6SmgyX0Y3RVFDcm5va2wwdUlzQVBaTTVuaVRSMVEwNW90b01mUUVwOHJUa01iaGhNP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjxsDHOFEiOG8VRzmLOZ0_J0snb6N3R3NrhSlSDY0MRu4rL2O2O-DlxvoxqiF695MuPk7gmuPR97mDrFUPSktM17pB0bycY76vzhPI1QzvtzGvb7SB-S31GG8mnEIUvulr4rCM1CGlEMpyC2xOP4pz5zOI667NY2SC4IvC7Az1U6oz8ncQVBImp03pDydu_9B4vXt1evQxT0GVa7boC5YzdJxHHBEgzJh2_F7EQCrnokl0uIsAPZM5niTR1Q05otoMfQEp8rTkMbhhM?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaalJJOVpLbzVrS1ZKQlhscnVJOW5sTmRmRTlxRTNQTUl1MzdNMHNyQWMrNGswNTNSZC9iMlBybFZ6TEd6YzJoV3JHMGE1REhFZW9TNStsenlSaVBMSXZ1N204RlBYMG1hQ3I3THRNR0RXWTN1UmxqbEV0dkczai8yMmNDa1dkTFB5OERHU2pFWDBwZ2NSTWE2S1NFN29SRHp2Z1dzZTJtMnRCK0htclZuWWRvUjkrM2dWYXhiUWhIRHlySVJzVWJDUlBadjNjNHFWdElOVDdqMkpCSnZyd1lnZGhvRk9CYytmSG9LQXhMSWhzb2hES1NPK2lpdHVpRWNsVkFpbGtaTW89">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaalJJOVpLbzVrS1ZKQlhscnVJOW5sTmRmRTlxRTNQTUl1MzdNMHNyQWMrNGswNTNSZC9iMlBybFZ6TEd6YzJoV3JHMGE1REhFZW9TNStsenlSaVBMSXZ1N204RlBYMG1hQ3I3THRNR0RXWTN1UmxqbEV0dkczai8yMmNDa1dkTFB5OERHU2pFWDBwZ2NSTWE2S1NFN29SRHp2Z1dzZTJtMnRCK0htclZuWWRvUjkrM2dWYXhiUWhIRHlySVJzVWJDUlBadjNjNHFWdElOVDdqMkpCSnZyd1lnZGhvRk9CYytmSG9LQXhMSWhzb2hES1NPK2lpdHVpRWNsVkFpbGtaTW89EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaamJHUE1HRWpaM0U1QzM0SnQyRG5yLThkQmZqcVlSc0hIQXdiZ2ItUVczVWRXUEdqbDZCYjNjYnd0alctcmZUZnZ5X3cyeHMxdlp3WWFOWWpJSUsxa2lscjBja3p1LVBDUHQyZXAzdDEzNzRJOWo1RDByMWJNNnZNNHUzczZJS2xZV1BPb29xZ2ljRFpOMVVYOEpZbHlMQk83d09CRFpaU0RUTEJKVnhVdHlhOG0yZExabW5JMnltQi1Pa3dydEFlRzFmU21Lazd2VGZVU2NtdTEtVkRqNDBCeWZZV0tydTFXdzFUbXpJamtTYlQ2VjBjVWJRbW54Ri1sMW9jcXFFTEx4QzhfYldRZTl0WE43P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZjbGPMGEjZ3E5C34Jt2Dnr-8dBfjqYRsHHAwbgb-QW3UdWPGjl6Bb3cbwtjW-rfTfvy_w2xs1vZwYaNYjIIK1kilr0ckzu-PCPt2ep3t1374I9j5D0r1bM6vM4u3s6IKlYWPOooqgicDZN1UX8JYlyLBO7wOBDZZSDTLBJVxUtya8m2dLZmnI2ymB-OkwrtAeG1fSmKk7vTfUScmu1-VDj40ByfYWKru1Ww1TmzIjkSbT6V0cUbQmnxF-l1ocqqELLxC8_bWQe9tXN7?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35353971474646,7.895965039662292,32.34791468769477</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F86BD202E41E8104588">
+		<name>ห้องน้ำ อาคารกีฬาอเนกประสงค์ (Restroom – Multipurpose Sports Building)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคารกีฬาอนกประสงค์</b><br></div><div><br></div><div>เมื่อเข้าประตูหลักของอาคารให้เดินตรงไป จะเห็นป้ายห้องน้ำอยู่ทางด้านซ้ายมือ มีทั้งห้องน้ำชายและห้องน้ำหญิง สามารถเข้าถึงได้ง่ายจากโถงกลางและพื้นที่สนามกีฬาในอาคาร<br></div><div><b></b><br></div><div><br></div><div><br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>98.35242798341174</longitude>
+			<latitude>7.894736547966488</latitude>
+			<altitude>35.4323491812563</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>923.606103805796</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaajdEaHdhQ3lna1g2UmZhVDRLbWJScmR0NkJYL2llRFA1YTlQdEFsaU15WTJnanRVODEzOG5PczVDYVFIZ0NTUmpRbW5ZWUVxVWkwUzl4SUErbjlpeEcyQVYzbzRDZ1FST0UyRXpQYzI0Z2c5M3k4d3FFaXpFMFpQbGpHL056UVJZeVFuRjNmeGRHVHlNMHFkSitaM25pYVdqaGNDZnBQSUx4UldTNklNR1ZGYnZKeUtrUFJCb3VBK3BVTTdZRkNPUkppZHIvSCtEUFpXREMvTitmTXNVUEhDb0tmVktXZkZpNjdQUENPRG56b0VmMGFQR3NBbG90QmpGRDJwdzBFNDg9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaajdEaHdhQ3lna1g2UmZhVDRLbWJScmR0NkJYL2llRFA1YTlQdEFsaU15WTJnanRVODEzOG5PczVDYVFIZ0NTUmpRbW5ZWUVxVWkwUzl4SUErbjlpeEcyQVYzbzRDZ1FST0UyRXpQYzI0Z2c5M3k4d3FFaXpFMFpQbGpHL056UVJZeVFuRjNmeGRHVHlNMHFkSitaM25pYVdqaGNDZnBQSUx4UldTNklNR1ZGYnZKeUtrUFJCb3VBK3BVTTdZRkNPUkppZHIvSCtEUFpXREMvTitmTXNVUEhDb0tmVktXZkZpNjdQUENPRG56b0VmMGFQR3NBbG90QmpGRDJwdzBFNDg9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaajJCX3FXZmxnenR3bEJuZnhtLW9aNzV5cmVFYVZnS2lraEFaR2lCXy1PZlVqR1ptdzJ2eXBydFhpUXZVZ0xFSm9GNjFDMWJGaG5wanUxWGVFakM2bnBGSW9WNDZRTnBYLUtSSllDQTlsV3R2Z3RjQ055bTlaRmRSdE45N3dhOHhoZTQ3TWlRSnhxWXF4cUJpVGc2MGE2c0w4NmptVGxJWmljNTFNQzVfOF81Ny1iQ0FCUXhXRTNDTkZ3dUpBTTktLU9hZlZKcFV2bkdUSGFNcTdyLXB2aDVKTDZGMGpLMHphZVhGcnV1Y2Q5cEZwWGRxVy1Cc3hSc3BVUkZTc3VvUTY3TkpoR3pwTjRUdEJsP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZj2B_qWflgztwlBnfxm-oZ75yreEaVgKikhAZGiB_-OfUjGZmw2vyprtXiQvUgLEJoF61C1bFhnpju1XeEjC6npFIoV46QNpX-KRJYCA9lWtvgtcCNym9ZFdRtN97wa8xhe47MiQJxqYqxqBiTg60a6sL86jmTlIZic51MC5_8_57-bCABQxWE3CNFwuJAM9--OafVJpUvnGTHaMq7r-pvh5JL6F0jK0zaeXFruucd9pFpXdqW-BsxRspURFSsuoQ67NJhGzpN4TtBl?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaFYwN0hDdnp6akdUVTJSSFpYcUEzVWl3R2ZDWGN6dzBBVFIxUmdBU3ZsLzNFTkk1aEh0NlV6UmNiVEpSUXhJanMreFJ4QWxVeityYmFxZlFWWm0zN0t4QjlRVGhFaFBoNU9pLytVendFcDJ2QkZzOTg0K282TWNqQW5nSnZVWGRuNlpLTm00VGZUcU5QWllXd3cxL0w3Tzc5ZGxUQmtXUkxMVDVKVFRydUN3WTRObzRLSUZBKzFWMk51NW1rYjRxUzVGU21aUXA1RnNHZVNGWkhJQXhsYXBWVktiZngrZy9hU0tjRGZiQldZaHgzSG5wRm1waGhadk9XcmUvOVAvRHM9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaFYwN0hDdnp6akdUVTJSSFpYcUEzVWl3R2ZDWGN6dzBBVFIxUmdBU3ZsLzNFTkk1aEh0NlV6UmNiVEpSUXhJanMreFJ4QWxVeityYmFxZlFWWm0zN0t4QjlRVGhFaFBoNU9pLytVendFcDJ2QkZzOTg0K282TWNqQW5nSnZVWGRuNlpLTm00VGZUcU5QWllXd3cxL0w3Tzc5ZGxUQmtXUkxMVDVKVFRydUN3WTRObzRLSUZBKzFWMk51NW1rYjRxUzVGU21aUXA1RnNHZVNGWkhJQXhsYXBWVktiZngrZy9hU0tjRGZiQldZaHgzSG5wRm1waGhadk9XcmUvOVAvRHM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaVRCOXFTTElOVU8zTWs0cWQwSUdyaHNsZjhEeHJIOGdsdmpoS2E2czZCdFJieFVPLUU4UWt2ZnU3dWQtc0MxRzNJWXlQN1FLVW9kaGsyRkFfRHJGWWlxeEhFQzU1OThET3dlMFFKQzZQaW1PM2cwVC1KUEVXaWJ3dF9USlBmNmV1c1JtTnpzT3NfdlR6WWF5cGJTMlJkcWhxM1VNRFhWcURMaF8wQ0p4Y09pNG90YzR6dnF4cUcwb2RrdWJMYTBZTDVvSUZLOHU1Sjg2SWFlNHVCZ1VZT25GeE9zNm1ZN1NjWkY1RVhGdnVrWDRuTmJwbnUxWWk1aUJaQ2QyWldCcXZ2dFFxWnNrc1p2TFpQP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZiTB9qSLINUO3Mk4qd0IGrhslf8DxrH8glvjhKa6s6BtRbxUO-E8Qkvfu7ud-sC1G3IYyP7QKUodhk2FA_DrFYiqxHEC5598DOwe0QJC6PimO3g0T-JPEWibwt_TJPf6eusRmNzsOs_vTzYaypbS2Rdqhq3UMDXVqDLh_0CJxcOi4otc4zvqxqG0odkubLa0YL5oIFK8u5J86Iae4uBgUYOnFxOs6mY7ScZF5EXFvukX4nNbpnu1Yi5iBZCd2ZWBqvvtQqZsksZvLZP?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaUJ1VTRTYzc5dzVZUTdnYjlOczArMVBzeXJ3QkplN3FKMG15ZzZZZUgyaWR3YW9JK2dCR0dnaEFOSHMxRThGVDVDcGN2SFg0NHFKVm40QitCTzZmQjFZMzlYQ29kcHVVQVhreTF2OUROT1puZi9zcUl2bnhvQmI3em5xb2ZueURNTWUwcFoyT002VDgyZnBFSjJUK05qeDV5UUV1bjIybmN5aG9ZVDBlSTBET2pPczB5RndkanpuOG90djlqMy9lSTF0bjg0NVNEYi9rR00rTTBvSWFoMk91dHRUa1dmSDVGUXp1azN2ZVdENG10Vm41ZU9ZcEY0U2ovckVUN2VWRTg9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaUJ1VTRTYzc5dzVZUTdnYjlOczArMVBzeXJ3QkplN3FKMG15ZzZZZUgyaWR3YW9JK2dCR0dnaEFOSHMxRThGVDVDcGN2SFg0NHFKVm40QitCTzZmQjFZMzlYQ29kcHVVQVhreTF2OUROT1puZi9zcUl2bnhvQmI3em5xb2ZueURNTWUwcFoyT002VDgyZnBFSjJUK05qeDV5UUV1bjIybmN5aG9ZVDBlSTBET2pPczB5RndkanpuOG90djlqMy9lSTF0bjg0NVNEYi9rR00rTTBvSWFoMk91dHRUa1dmSDVGUXp1azN2ZVdENG10Vm41ZU9ZcEY0U2ovckVUN2VWRTg9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaaXpkMHlrTFd4S25aam9tNjAtMzRHeW9jWEtCQVNLSjFydnpWSFpGN3ZVZlFuakNpMTc2R1lUVlpvVWdHRlV4c21zOHI4Y3laSEZBZlo3WGFNUUUzQVpLcVlJNXdBVEkzaXQtYXFIV3pMS1MyS01KcTY0ZWdCQWw1YVFObWwtSXFxbDRMcUxqSDQ5dW02c1FTSnVVTWtkdmc2TVJ2RTBrTnAtOC1qcC01UGcwOG5CNlRBOFRYeU1DX3FmX2ZJY043bVQzcEpEOGt0YW95aWZ4ZWJ4S3gyaGJCdlBJZUJfTHlvc3B6Z3d4ZEVGMWt4M0h0SkFZMXJaTmZvN3J4Qi0wZGNPQXZ3MFAtTXBMX2dHP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZizd0ykLWxKnZjom60-34GyocXKBASKJ1rvzVHZF7vUfQnjCi176GYTVZoUgGFUxsms8r8cyZHFAfZ7XaMQE3AZKqYI5wATI3it-aqHWzLKS2KMJq64egBAl5aQNml-Iqql4LqLjH49um6sQSJuUMkdvg6MRvE0kNp-8-jp-5Pg08nB6TA8TXyMC_qf_fIcN7mT3pJD8ktaoyifxebxKx2hbBvPIeB_LyospzgwxdEF1kx3HtJAY1rZNfo7rxB-0dcOAvw0P-MpL_gG?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.3540076955608,7.894999451574522,34.54177872102531</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A56ECBE9541E83E085F">
+		<name>ห้องน้ำ ศูนย์กีฬา ม.อ.ภูเก็ต (Restroom – PSU Phuket Sport Complex)</name>
+		<LookAt>
+			<longitude>98.35230994333871</longitude>
+			<latitude>7.896406900071227</latitude>
+			<altitude>27.9680291148733</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00026249</gx:fovy>
+			<range>335.6676589871131</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2D220FBEB942E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35289147096077,7.896605357341329,28.03544970708752</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0500BD632541E843A86C">
+		<name>ห้องน้ำ หอพักชาย (Restroom – Male Dormitory)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคาร หอพักชาย</b><br></div><div><br></div><div>จะอยู่ภายในอาคารหอพักชายเป็นห้องน้ำส่วนกลาง เมื่อเดินเข้าอาคารทางด้านขวาจะเป็นคาเฟ่สัตว์ ตรงไปเรื่อยๆ ก็จะเห็นห้องน้ำชายและ ห้องน้ำหญิงอยู่ด้านขวามือ<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35387850117566</longitude>
+			<latitude>7.893564968760596</latitude>
+			<altitude>34.09763299514601</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>150.4828584256393</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaZ1pHSXZjZTl3MHhvSDF1NHpvMzk5OUZOZjN2VTMxUlYvMGZZNzNTbXdPUVNQR2gyVTQxdVJ2bUs5L3UwYTZiazFrYzhTUDNKeGlQSkV1dE1vMzZVaWJYc1UzeS9WdlRZUTFHR1pseXB1K0pEVVZlbmYzQkZiajc4c1FCS3Jxa3Z3WHVqVlo2MnozUGJqUk05RmRPV2YxN202ZDNSU0VrYjVHenV3enhIVkh1R0o4QThrSEFKV3VJeHpNRmlMSHNYaGhVRVlOaDdhSHhqNVRCL2F1OHJRRWZVeXVIVW11eHVSTnpqRmZxUzg3STN3S3V2NDRiRUdkR3IvYXZZNlNXNmc9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaZ1pHSXZjZTl3MHhvSDF1NHpvMzk5OUZOZjN2VTMxUlYvMGZZNzNTbXdPUVNQR2gyVTQxdVJ2bUs5L3UwYTZiazFrYzhTUDNKeGlQSkV1dE1vMzZVaWJYc1UzeS9WdlRZUTFHR1pseXB1K0pEVVZlbmYzQkZiajc4c1FCS3Jxa3Z3WHVqVlo2MnozUGJqUk05RmRPV2YxN202ZDNSU0VrYjVHenV3enhIVkh1R0o4QThrSEFKV3VJeHpNRmlMSHNYaGhVRVlOaDdhSHhqNVRCL2F1OHJRRWZVeXVIVW11eHVSTnpqRmZxUzg3STN3S3V2NDRiRUdkR3IvYXZZNlNXNmc9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ3BsQVNETU1rM1A5YTN4NG0zdEY2Q3FMQjh1SDh2NkpBYWNwTGFLZWQxbXRMaUZqRjU3cnJYczB2RDh5VXgzMHRsSnhZV3IyWnI3bnFBWl93NmlVVHRfZFZicTg1NkJRcXhqYUxqMlBkcnJycmd2U1lVejhhc0NrVmxyYS1IdnFVajRvd0RLNXoxQnJ1Ty1abFI5OVQ3V1hmN1FMcVBiTVZ6eVRYQzl4SndLMFkwZzZCVXZ5TWVsOTNkOWVqLWZ2VHV2M3VDLXluRTRtWG1fZVhCdUEzVGlrQ3NLdnp0NzFDQnZBaGtLOEZCdVZQZVN1OE1LVTJyekZHd1pTbExSV1haMHZfc2NMU08zU1dVP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgplASDMMk3P9a3x4m3tF6CqLB8uH8v6JAacpLaKed1mtLiFjF57rrXs0vD8yUx30tlJxYWr2Zr7nqAZ_w6iUTt_dVbq856BQqxjaLj2PdrrrrgvSYUz8asCkVlra-HvqUj4owDK5z1BruO-ZlR99T7WXf7QLqPbMVzyTXC9xJwK0Y0g6BUvyMel93d9ej-fvTuv3uC-ynE4mXm_eXBuA3TikCsKvzt71CBvAhkK8FBuVPeSu8MKU2rzFGwZSlLRWXZ0v_scLSO3SWU?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.3542705891991,7.893633589270458,35.4777982934327</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0538C52F6041E80A898C">
+		<name>คณะเทคโนโลยีและสิ่งแวดล้อม (Faculty of Technology and Environment)</name>
+		<description><![CDATA[<div>Type: campus_building</div>]]></description>
+		<LookAt>
+			<longitude>98.35188470927551</longitude>
+			<latitude>7.89476552883886</latitude>
+			<altitude>33.66739433249741</altitude>
+			<heading>0.001018662880117249</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>223.0688880238085</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_24E99ED9F942E4473EC4</styleUrl>
+		<Point>
+			<coordinates>98.35198700620224,7.894821819450261,33.47187461168103</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0DC39C727941E81510B0">
+		<name>คณะการบริการและการท่องเที่ยว (Faculty of Hospitality and Tourism)</name>
+		<description><![CDATA[<div>Type: campus_building<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35183756064288</longitude>
+			<latitude>7.893821493307584</latitude>
+			<altitude>35.22146270923509</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00039826517438</gx:fovy>
+			<range>293.6235632812896</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D01BDAE4242E4473EBE</styleUrl>
+		<Point>
+			<coordinates>98.35207435157054,7.894066701470887,34.73281217303436</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="036E2A8A8A41E80B8A24">
+		<name>สำนักงานอธิการบดี วิทยาเขตภูเก็ต (President's Office, Phuket Campus)</name>
+		<description><![CDATA[<div>Type: campus_building<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35257910371662</longitude>
+			<latitude>7.894430911167668</latitude>
+			<altitude>35.51159121490882</altitude>
+			<heading>0.00101857879661349</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>196.9366082976558</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_24E99ED9F942E4473EC4</styleUrl>
+		<Point>
+			<coordinates>98.35284240820683,7.894487668722969,34.68301852001508</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AFD457DF441E80FF4D7">
+		<name>คณะวิเทศศึกษา (Faculty of International Studies)</name>
+		<description><![CDATA[<div>Type: campus_building<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35290696987737</longitude>
+			<latitude>7.893852342994027</latitude>
+			<altitude>37.36168410852532</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00039826517438</gx:fovy>
+			<range>455.9017106195098</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D01BDAE4242E4473EBE</styleUrl>
+		<Point>
+			<coordinates>98.35260244224709,7.893927753383305,36.37072540794273</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="043ED5904F41E8268FE8">
+		<name>วิทยาลัยการคอมพิวเตอร์ (College of Computing)</name>
+		<description><![CDATA[<div>Type: campus_building<br></div><div>-&nbsp;วิทยาลัยการคอมพิวเตอร์ (College of Computing)<br></div><div>- อาคารเรียนรวมและปฏิบัติการกลาง (Central Academic and laboratory Facility)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35232140780229</longitude>
+			<latitude>7.893328434679129</latitude>
+			<altitude>36.3441627148208</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00051069756816</gx:fovy>
+			<range>203.8786237922978</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D01BDAE4242E4473EBE</styleUrl>
+		<Point>
+			<coordinates>98.35205630150733,7.89320422533401,35.72583744858331</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05D1E0D51E41E827911C">
+		<name>วิทยาลัยการคอมพิวเตอร์ อาคาร 1A (College of Computing, Building 1A)</name>
+		<LookAt>
+			<longitude>98.35234938473874</longitude>
+			<latitude>7.894508929294546</latitude>
+			<altitude>35.63537233156951</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00051069756816</gx:fovy>
+			<range>230.6935069971951</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_032F5CCA8D42E4473EB8</styleUrl>
+		<Point>
+			<coordinates>98.35247023144917,7.894737657963217,35.36187265566927</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AFCA7D9FB41E8287981">
+		<name>อาคารวิทยบริการ ห้องสมุด (Academic Resource Building – Library)</name>
+		<description><![CDATA[<div>Type: campus_building<br></div><div>- ห้องสมุด&nbsp;<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35286730647228</longitude>
+			<latitude>7.894114869206163</latitude>
+			<altitude>36.95931213925794</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00051069756816</gx:fovy>
+			<range>424.5179894960165</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D01BDAE4242E4473EBE</styleUrl>
+		<Point>
+			<coordinates>98.35340102166336,7.893649480994768,35.54824433759069</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00A6ACEBA341E83FF3FE">
+		<name>หอพักอาจารย์ (Faculty Housing)</name>
+		<LookAt>
+			<longitude>98.35091873040474</longitude>
+			<latitude>7.892915272268483</latitude>
+			<altitude>41.38538495383855</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00026249</gx:fovy>
+			<range>1311.465243274434</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E5E971FDF42E4473EC6</styleUrl>
+		<Point>
+			<coordinates>98.35072313399272,7.89150876762543,41.70348134269343</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0BE527C0A641E82DD7C8">
+		<name>พระราชานุสาวรีย์สมเด็จพระบรมราชชนก (Statue of Prince Mahidol Adulyadej)</name>
+		<LookAt>
+			<longitude>98.35266560002577</longitude>
+			<latitude>7.895029107367106</latitude>
+			<altitude>34.06064732257723</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00051069756816</gx:fovy>
+			<range>328.2691374954811</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA819023042E4473EBE</styleUrl>
+		<Point>
+			<coordinates>98.35306471991923,7.894789702201493,34.18668580217519</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C59D2AB6241E81FED98">
+		<name>ศาลาพักผ่อน ตึก 1A จุดที่ 1 (Pavilion 1, Building 1A)</name>
+		<description><![CDATA[<div>type : สถานที่นั่งพัก<br></div>]]></description>
+		<LookAt>
+			<longitude>98.3522446359445</longitude>
+			<latitude>7.894535664200344</latitude>
+			<altitude>35.63118960528369</altitude>
+			<heading>29.502668608946</heading>
+			<tilt>0.2154041982935147</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>152.5620629202058</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21A905F7F642E4473EB8</styleUrl>
+		<Point>
+			<coordinates>98.35229301620333,7.894458300151969,35.62735474811227</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C9548024941E8252A74">
+		<name>ศาลาพักผ่อน ตึก 1A จุดที่ 2 (Pavilion 2, Building 1A)</name>
+		<description><![CDATA[<div>type : สถานที่นั่งพัก<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35267542559018</longitude>
+			<latitude>7.895165421708847</latitude>
+			<altitude>32.90437827494164</altitude>
+			<heading>29.50270196196615</heading>
+			<tilt>0.2154047454745977</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>168.8966383121988</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21A905F7F642E4473EB8</styleUrl>
+		<Point>
+			<coordinates>98.35274411834162,7.895226195263739,32.31421429978504</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00022C53DF41E8035B3B">
+		<name>ห้องละหมาด (Muslim Prayer Room)</name>
+		<description><![CDATA[<div>อยู่ภายในอาคาร 5 ชั้น 1&nbsp;<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35306563801275</longitude>
+			<latitude>7.893471643177362</latitude>
+			<altitude>37.53830832965916</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>108.6855114425998</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_19F7B6AF3142E4473EC3</styleUrl>
+		<Point>
+			<coordinates>98.35326714578358,7.89341909489765,36.97429951005527</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="093FE2F5B141E839311F">
+		<name>ร้านซักรีด (Laundry)</name>
+		<LookAt>
+			<longitude>98.35408660893336</longitude>
+			<latitude>7.893775607479898</latitude>
+			<altitude>34.86270101152088</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00026249254299</gx:fovy>
+			<range>131.517208309524</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B6535F8F742E4473EC6</styleUrl>
+		<Point>
+			<coordinates>98.3542053769292,7.893691656817671,35.36981822220584</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="037062873841E835CD70">
+		<name>ห้องออกกำลังกาย (Fitness Room)</name>
+		<description><![CDATA[<div>Type :&nbsp;<span class="s1" style="font-weight: normal; font-style: normal;"><span class="font" style="font-family: UICTFontTextStyleBody;"><span class="size" style="font-size: 17px;">สนามกีฬา/ห้องออกกำลังกาย</span></span></span><br></div>]]></description>
+		<LookAt>
+			<longitude>98.35479083901713</longitude>
+			<latitude>7.892590598803618</latitude>
+			<altitude>36.45435461711156</altitude>
+			<heading>-6.475795918180854</heading>
+			<tilt>6.026088066588733</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>262.9480337062341</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0105FF41EC42E4473EC3</styleUrl>
+		<Point>
+			<coordinates>98.35475568730638,7.89257913764447,36.383216273735</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01B1DA514441E8219F36">
+		<name>สนามกีฬาอเนกประสงค์ (Multipurpose Sports Field)</name>
+		<description><![CDATA[<div>Type: sport_facility<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35353729538507</longitude>
+			<latitude>7.892916471004827</latitude>
+			<altitude>35.37510376169968</altitude>
+			<heading>359.0303900697851</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>155.9294204431899</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0A5A07E42042E4473EB9</styleUrl>
+		<Point>
+			<coordinates>98.35377425190799,7.892832806473124,35.29222860681061</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FD7B965E641E839ADB4">
+		<name>สนามเปตอง (Pétanque Court)</name>
+		<description><![CDATA[<div>Type: sport_facility<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35392800862903</longitude>
+			<latitude>7.895578995607613</latitude>
+			<altitude>34.91884894685</altitude>
+			<heading>71.25785571337677</heading>
+			<tilt>0.112055872205738</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>413.7399422417366</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_18D4A02D5242E4473EB9</styleUrl>
+		<Point>
+			<coordinates>98.35381640542226,7.895453690480931,34.59488487936813</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05F0A1633741E8301EB9">
+		<name>สนามฟุตบอล ม.อ.ภูเก็ต (PSU Phuket Football Field)</name>
+		<description><![CDATA[<div>Type: sport_facility<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35199506570179</longitude>
+			<latitude>7.896111380500631</latitude>
+			<altitude>28.53887236118528</altitude>
+			<heading>0.9097219629308765</heading>
+			<tilt>2.429000575045811</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>693.8226884250616</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2C8674309042E4473EC0</styleUrl>
+		<Point>
+			<coordinates>98.3525723399237,7.895899825178019,28.24624749338598</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EC286D0F441E83D041F">
+		<name>สระว่ายน้ำ (Swimming Pool)</name>
+		<description><![CDATA[<div>Type: sport_facility<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35097309036267</longitude>
+			<latitude>7.896370857290322</latitude>
+			<altitude>30.52946841383358</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00026249</gx:fovy>
+			<range>708.370757636003</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_00B4C8130D42E4473EC1</styleUrl>
+		<Point>
+			<coordinates>98.352622099793,7.89637105599753,28.10537548741867</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0BB291774341E8404C5C">
+		<name>สนามเทนนิส (Tennis Court)</name>
+		<description><![CDATA[<div><span style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); float: none; display: inline;"><span class="size" style="font-size:medium">Type :&nbsp;</span></span><span class="s1" style="font-style: normal; font-variant-caps: normal; font-weight: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><span class="font" style="font-family: UICTFontTextStyleBody;"><span class="size" style="font-size: 17px;">สนามกีฬา/ห้องออกกำลังกาย</span></span></span><br></div>]]></description>
+		<LookAt>
+			<longitude>98.3511724640277</longitude>
+			<latitude>7.893926520063877</latitude>
+			<altitude>38.04552664809445</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00026249</gx:fovy>
+			<range>1314.805135342176</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01E4D4D76842E4473EBF</styleUrl>
+		<Point>
+			<coordinates>98.35434679042064,7.894493610724604,34.15072689414582</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E1EE7989141E83E4076">
+		<name>ศูนย์กีฬา ม.อ.ภูเก็ต (PSU Phuket Sport Complex)</name>
+		<description><![CDATA[<div>Type: sport_facility<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35230994333871</longitude>
+			<latitude>7.896406900071227</latitude>
+			<altitude>27.9680291148733</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00026249</gx:fovy>
+			<range>335.6676589871131</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0A5A07E42042E4473EB9</styleUrl>
+		<Point>
+			<coordinates>98.35247158308817,7.896639878688704,26.65824423096146</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F6FB2B63141E829B95C">
+		<name>จุดติดตั้งเครื่องกระตุกหัวใจไฟฟ้าอัตโนมัติ (Automated External Defibrillator (AED))</name>
+		<description><![CDATA[<div>Type: aed<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35372504435364</longitude>
+			<latitude>7.89373237666189</latitude>
+			<altitude>33.7809542169633</altitude>
+			<heading>359.0303769280019</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>89.08040294894819</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B80A85F5A42E4473EC0</styleUrl>
+		<Point>
+			<coordinates>98.35374254289961,7.893669410769612,33.80628155139553</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0ADE10F60841E825DF94">
+		<name>จุดชาร์จรถไฟฟ้า (EV Charging Station)</name>
+		<description><![CDATA[<div>Type:&nbsp;จุดชาร์จรถไฟฟ้า<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35138735444231</longitude>
+			<latitude>7.893060971529238</latitude>
+			<altitude>37.54790024278209</altitude>
+			<heading>359.03038257</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>123.5102516570987</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0DC3CDC3AA42E4473EC4</styleUrl>
+		<Point>
+			<coordinates>98.35152586079398,7.893087414590132,36.5261072588233</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FB7A854CB41E81CAF94">
+		<name>ลานจอดรถ 1 (Parking Area 1)</name>
+		<description><![CDATA[<div>Type:&nbsp;ลานจอดรถ<br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>98.35153827532794</longitude>
+			<latitude>7.89296699102386</latitude>
+			<altitude>36.5361313979593</altitude>
+			<heading>359.0304206778462</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>126.5042064655972</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_058BEC490742E4473EBB</styleUrl>
+		<Point>
+			<coordinates>98.35219851680176,7.893240263442587,36.16915470967709</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D5F8DD10D41E82DE9C8">
+		<name>ลานจอดรถ 2 (Parking Area 2)</name>
+		<description><![CDATA[<div>Type:&nbsp;ลานจอดรถ<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35139645748519</longitude>
+			<latitude>7.895253568784266</latitude>
+			<altitude>33.58653883434591</altitude>
+			<heading>359.0304174584743</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>129.9397872522968</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_058BEC490742E4473EBB</styleUrl>
+		<Point>
+			<coordinates>98.35152352990106,7.894913908435466,32.78706503827181</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C984DABBD41E82E6383">
+		<name>ลานจอดรถ 3 (Parking Area 3)</name>
+		<description><![CDATA[<div>Type:&nbsp;ลานจอดรถ<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35139645748519</longitude>
+			<latitude>7.895253568784266</latitude>
+			<altitude>33.58653883434591</altitude>
+			<heading>359.0304174584743</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>129.9397872522968</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_058BEC490742E4473EBB</styleUrl>
+		<Point>
+			<coordinates>98.35166710864675,7.895107481722852,32.78706503827181</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="003E0C200141E8313D51">
+		<name>ลานจอดรถ 4 (Parking Area 4)</name>
+		<description><![CDATA[<div>Type:&nbsp;ลานจอดรถ<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35153827532794</longitude>
+			<latitude>7.89296699102386</latitude>
+			<altitude>36.5361313979593</altitude>
+			<heading>359.0304206778462</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>126.5042064655972</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_058BEC490742E4473EBB</styleUrl>
+		<Point>
+			<coordinates>98.35163819397897,7.892890137788924,36.16915470967709</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02269F833C41E8341344">
+		<name>ลานจอดรถ 5 (Parking Area 5)</name>
+		<description><![CDATA[<div>Type:&nbsp;ลานจอดรถ<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35153827532794</longitude>
+			<latitude>7.89296699102386</latitude>
+			<altitude>36.5361313979593</altitude>
+			<heading>359.0304206778462</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>126.5042064655972</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_058BEC490742E4473EBB</styleUrl>
+		<Point>
+			<coordinates>98.35293771600396,7.89440157911585,36.16915470967709</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00B5541A2841E7FFB1B8">
+		<name>จุดจอดรถสวัสดิการ (PSU Shuttle Bus Stop)</name>
+		<description><![CDATA[<div>Type: shuttle_stop<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35223986035969</longitude>
+			<latitude>7.892706154204764</latitude>
+			<altitude>35.50448063327222</altitude>
+			<heading>359.0304381919188</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>30.63125746307833</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_15C55C6F6F42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35226153897771,7.892671660009587,35.32631594915535</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B46C42EF941E83BB42E">
+		<name>ศูนย์วิจัยทรัพยากรทางทะเลและชายฝั่งอันดามัน (Andaman Marine and Coastal Resources Research Center)</name>
+		<description><![CDATA[<div>Type : ศูนย์วิจัย</div>]]></description>
+		<LookAt>
+			<longitude>98.35193827461396</longitude>
+			<latitude>7.894457507263892</latitude>
+			<altitude>34.25015210269765</altitude>
+			<heading>108.815356040777</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35.00000253924174</gx:fovy>
+			<range>187.3056552020898</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0FDDB28DB742E4473EC0</styleUrl>
+		<Point>
+			<coordinates>98.35189257169131,7.894715142736446,33.92068121783412</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="071AB5742041E7FE29FC">
+		<name>โรงอาหาร (Canteen)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35206239561676</longitude>
+			<latitude>7.892679226643283</latitude>
+			<altitude>35.72221185752018</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>290.2685130635655</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35209004762268,7.892465812243604,35.68536643177897</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D8096826E41E8066FD7">
+		<name>ร้านพี่มร (Pee Morn Shop)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35194043943828</longitude>
+			<latitude>7.894617713199133</latitude>
+			<altitude>34.15763321470016</altitude>
+			<heading>32.24044601594754</heading>
+			<tilt>0.2240491242909306</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>129.6653876534765</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35203496178295,7.894581992276765,34.61863722490851</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0120F28B4741E809FCE7">
+		<name>คาเฟ่ คณะการบริการและการท่องเที่ยว (FHT Café)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35189649078517</longitude>
+			<latitude>7.894493410060827</latitude>
+			<altitude>34.14542593356978</altitude>
+			<heading>124.2406819507</heading>
+			<tilt>0.06373769024111908</tilt>
+			<gx:fovy>29.99999999999999</gx:fovy>
+			<range>202.8789275767122</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35181267666943,7.894377626098834,34.37338395806864</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0329A5194641E80E71D6">
+		<name>โอะโอ คาเฟ่ (O-OH Café)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35299324318417</longitude>
+			<latitude>7.893948572955139</latitude>
+			<altitude>37.86375818679276</altitude>
+			<heading>124.2408048437588</heading>
+			<tilt>0.06373726703009008</tilt>
+			<gx:fovy>29.99999999999999</gx:fovy>
+			<range>164.179950487287</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35301670086194,7.893956890389026,37.90634266425532</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0232098B2341E8147E18">
+		<name>หญ้าฟาง คาเฟ่ (Ya Fang Café)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35379572208028</longitude>
+			<latitude>7.89521411827025</latitude>
+			<altitude>36.0366857236843</altitude>
+			<heading>66.74738154610368</heading>
+			<tilt>0.1444466595803514</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>127.9044695421181</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35378850439135,7.895197810117124,36.08779123816403</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03CD7B1F2841E816FDEB">
+		<name>ศูนย์อาหาร (Food Court)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35353970006597</longitude>
+			<latitude>7.895973557761702</latitude>
+			<altitude>32.21435904094938</altitude>
+			<heading>-71.03239075185414</heading>
+			<tilt>0.2243181678544828</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>152.5049417265836</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35354051566991,7.896124779917555,31.56345629226137</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A5EF974FF41E818BC2F">
+		<name>สปองจ์ คาเฟ่ (Sponge Café)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.3535326542155</longitude>
+			<latitude>7.89571659839416</latitude>
+			<altitude>32.75614223893068</altitude>
+			<heading>-71.03235547433597</heading>
+			<tilt>0.2243191625744443</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>180.8553872442644</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35364312156162,7.895942608429944,32.60468017505276</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="019FF8E04341E81BCDE8">
+		<name>ร้านอาหาร หอพักหญิง (Restaurant – Female Dormitory)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35518135707309</longitude>
+			<latitude>7.892413247468671</latitude>
+			<altitude>35.87623682009643</altitude>
+			<heading>54.27461813917501</heading>
+			<tilt>0.07820117292286455</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>174.4528767299198</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35521324043169,7.892474487102252,36.26773900878145</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="047CEA2A3A41E81C6F69">
+		<name>ร้านเฟรนช์ฟรายส์ (French Fries Shop)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35518135707309</longitude>
+			<latitude>7.892413247468671</latitude>
+			<altitude>35.87623682009643</altitude>
+			<heading>54.27461813917501</heading>
+			<tilt>0.07820117292286455</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>174.4528767299198</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.3552821372047,7.89237963726321,36.21452812260304</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0055DABA4C41E81CF61C">
+		<name>ร้านค้า หอพักหญิง (Female Dormitory Shop)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35526172399997</longitude>
+			<latitude>7.892351652976885</latitude>
+			<altitude>35.91834038500666</altitude>
+			<heading>54.27461797561557</heading>
+			<tilt>0.07819967744603078</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>52.69211662769523</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35531334231304,7.892337123360736,36.41931634528411</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AE5A8ADE941E8298986">
+		<name>ร้านอาหาร หอพัก 1–2 (Dormitory 1–2 Restaurant)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35417912934533</longitude>
+			<latitude>7.893768203246467</latitude>
+			<altitude>35.49413807658682</altitude>
+			<heading>106.6731098853429</heading>
+			<tilt>17.37175153575271</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>218.0080360260035</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35426315661343,7.89370438822705,35.29126102974554</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04C6D721A141E82D8FC8">
+		<name>ร้านสะดวกซื้อ เซเว่น อีเลฟเว่น (7-Eleven)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35342349984197</longitude>
+			<latitude>7.893367998048997</latitude>
+			<altitude>36.63315518709818</altitude>
+			<heading>301.0503110074739</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>188.5005879258825</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35358754911705,7.893584596135709,34.21532157057286</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08A014A31841E83A3B4E">
+		<name>คาเฟ่สัตว์เลี้ยง (Pet Café)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35408241465755</longitude>
+			<latitude>7.893681239689389</latitude>
+			<altitude>34.89252054496652</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00026249254299</gx:fovy>
+			<range>131.4873903279477</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35421625421083,7.893577597883441,35.32629736916329</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09CB801CA841E83F0739">
+		<name>คาเฟ่อเมซอน (Café Amazon)</name>
+		<description><![CDATA[<div>type : ร้านอาหาร(ร้านค้า, คาเฟ่)<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35376104504934</longitude>
+			<latitude>7.895527002953513</latitude>
+			<altitude>33.75533608882095</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00026249</gx:fovy>
+			<range>132.7588091296275</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_003196B64B42E4473EBC</styleUrl>
+		<Point>
+			<coordinates>98.35403132248869,7.895563290019039,35.81113057144231</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02360B0AC041E842C5CC">
+		<name>โรงแรมพีเอสยู ลอดจ์ (PSU Lodge)</name>
+		<LookAt>
+			<longitude>98.35184725743616</longitude>
+			<latitude>7.893950042368839</latitude>
+			<altitude>35.00304177598979</altitude>
+			<heading>-1.820348392865074</heading>
+			<tilt>0.06988403452843038</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>285.8681762923152</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B0A67DB0A42E4473EB8</styleUrl>
+		<Point>
+			<coordinates>98.35177071636065,7.893817389428079,35.24700990690675</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="037A22FB5141E849A2CC">
+		<name>ศูนย์การเรียนรู้ (Learning Center)</name>
+		<LookAt>
+			<longitude>98.35332685056518</longitude>
+			<latitude>7.893783780493727</latitude>
+			<altitude>36.14949059756812</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>136.7289001239624</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_032F5CCA8D42E4473EB8</styleUrl>
+		<Point>
+			<coordinates>98.35334672029005,7.893834313997927,35.93393792336585</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FFD107A7341E84A69CB">
+		<name>ประตูทางเข้า-ออก ด้านตะวันออก (East Gate)</name>
+		<LookAt>
+			<longitude>98.3534654744067</longitude>
+			<latitude>7.89573230019514</latitude>
+			<altitude>32.35943740490401</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>160.8062307132787</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_032F5CCA8D42E4473EB8</styleUrl>
+		<Point>
+			<coordinates>98.35363455849772,7.895707371127138,32.85372994228737</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FF4E7EE0441E84B3136">
+		<name>ประตูทางเข้า-ออก ด้านตะวันตกเฉียงเหนือ (North-West Gate)</name>
+		<LookAt>
+			<longitude>98.35155815815716</longitude>
+			<latitude>7.896062431531088</latitude>
+			<altitude>30.66280695307461</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>162.5028773416125</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_032F5CCA8D42E4473EB8</styleUrl>
+		<Point>
+			<coordinates>98.35137785001666,7.896146030839528,30.11707817480641</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="020D46DE0D41E84C9327">
+		<name>ศูนย์ประสานการส่งเสริมสุขภาพอันดามัน (Andaman Health and Wellness Management Center)</name>
+		<LookAt>
+			<longitude>98.35353097224822</longitude>
+			<latitude>7.895967852901054</latitude>
+			<altitude>32.1753944124921</altitude>
+			<heading>97.47629002178707</heading>
+			<tilt>7.847343563508526</tilt>
+			<gx:fovy>35.00000254</gx:fovy>
+			<range>81.87156113607671</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_13EE6920FF42E4473EC4</styleUrl>
+		<Point>
+			<coordinates>98.35350288689513,7.896123688511482,31.25585362659045</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F906F931941E84C98FB">
+		<name>ศูนย์กีฬามหาวิทยาลัยสงขลานครินทร์ วิทยาเขตภูเก็ต (PSU Phuket Sport Complex)</name>
+		<LookAt>
+			<longitude>98.3523761607141</longitude>
+			<latitude>7.896237377360049</latitude>
+			<altitude>28.22723188722511</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>378.8144753376765</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_032F5CCA8D42E4473EB8</styleUrl>
+		<Point>
+			<coordinates>98.3525366142679,7.896332962186872,28.2271579661877</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07CB513F3A42567DEDC7">
+		<name>ห้องน้ำ อาคาร 2 คณะการบริการและการท่องเที่ยว จุดที่ 2 (Restroom 2 – Building 2, Faculty of Hospitality and Tourism)</name>
+		<description><![CDATA[<div>Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div><br></div><div><b>อาคาร 2 คณะการบริการและการท่องเที่ยว</b><br></div><div><br></div><div><b></b>ห้องน้ำอาคาร 2 เมื่อเดินเข้าอาคารตามทางเดินแล้วเลี้ยวซ้ายตรงไปเรื่อยๆ จะเห็นทางขวามือเป็นห้องน้ำชายและ ห้องน้ำหญิงบริเวณนี้จะเป็นในส่วนของชั้น 1 ส่วนชั้นอื่นๆห้องน้ำชายและ ห้องน้ำหญิงจะอยู่คนละฝั่งกัน</div>]]></description>
+		<LookAt>
+			<longitude>98.3516431938943</longitude>
+			<latitude>7.894129246279632</latitude>
+			<altitude>34.21408962542974</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>479.036848617252</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaXEzZG5NZEFWZHFCckpHTlhmQnJZN0g3aWlqTkZmSEJGMExsdy9JYXV2dlpOelNyOFFFWENkMmZpUUlkcyt3eFFJUlJqYnBiOUIxdUhOOGg1ODIvRXlSZE8vYms5MVl4N0ExTUtoYWJhR0NXY09ZdldIY2l3TTVFTHpZbTNlY0dUcmttMmEzRUhMVWI0bVJ0SGhWRmRmV2tCR1E3dFRnTjZVeHRvZkkrd2hqOCtVUzgxSHQzOXVOQWNRWXpEclE0VzByVmcyTjMrcU5reEhaTi9wWlRtYjUyTEMxZXlxWE42WnV4ZUhJTU5JREgyVWZuaXR1djBxSmM5VTRKcThxYWs9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaXEzZG5NZEFWZHFCckpHTlhmQnJZN0g3aWlqTkZmSEJGMExsdy9JYXV2dlpOelNyOFFFWENkMmZpUUlkcyt3eFFJUlJqYnBiOUIxdUhOOGg1ODIvRXlSZE8vYms5MVl4N0ExTUtoYWJhR0NXY09ZdldIY2l3TTVFTHpZbTNlY0dUcmttMmEzRUhMVWI0bVJ0SGhWRmRmV2tCR1E3dFRnTjZVeHRvZkkrd2hqOCtVUzgxSHQzOXVOQWNRWXpEclE0VzByVmcyTjMrcU5reEhaTi9wWlRtYjUyTEMxZXlxWE42WnV4ZUhJTU5JREgyVWZuaXR1djBxSmM5VTRKcThxYWs9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ2dsTlpxVThkLXJTRWxUSW5FcUxBNm5yaFBRLW5sb0t1Ynk4UVRvdk90Q0xYX1V6MVkwdTFMMjA2NW1LblZsMlFlUmJoT3ZBd3pXYU1zaGQ3N0JJeGJZems3RFk5cGdNMWdKOV93bmpCYTVUMjZOb3R5ekRhUkVmTV84emlNd3dPUHZCTWw5UzdPZk4xVzY1VGhKbVJEWmVvTU9oTXM4TUs1Vzd5Tkc2Mm5jTEU5U2lOR1BQNENiMnhtQVFuRWVrOUFtRUNkQm9DaEJRR1BMbHpqSUJvZHhTZmIweV9vVFFoRk5FcENlR0ZISWZxMENoMkpYZl9hUTlteTFWcnBYYjdQTURiVjJwMnBQLTlhP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgglNZqU8d-rSElTInEqLA6nrhPQ-nloKuby8QTovOtCLX_Uz1Y0u1L2065mKnVl2QeRbhOvAwzWaMshd77BIxbYzk7DY9pgM1gJ9_wnjBa5T26NotyzDaREfM_8ziMwwOPvBMl9S7OfN1W65ThJmRDZeoMOhMs8MK5W7yNG62ncLE9SiNGPP4Cb2xmAQnEek9AmECdBoChBQGPLlzjIBodxSfb0y_oTQhFNEpCeGFHIfq0Ch2JXf_aQ9my1VrpXb7PMDbV2p2pP-9a?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaUVkZHhEMk50WG5qb1pDLytEcEQwQVorSVE2T3E0Vng3WFZSWTgzUm1TY2VaRlFzS0s0TzlLNmtyVE8vMjBrNnV4dngxZEh3N0ZmK283ZUw0RXB0dnBFeGxNZ05GREQwRnQ1OXZqb0ZaWW9lTUYyYk5qM3pQZW0zUmN5Z0s5L0x4Rkp3S2RLRVlhUG5ueXo4TU5qZ0tRaFY1M2cvVFlGWUZUQmVtMzFZaE1OeXBBdUd6ZnM3bGRQY1BFbUhiS2xoODYwOEpwVkRScU80eVg5MHBWMEZ4dTJOd25sRzROM3hXcERMaTBkbGNkbkZBTlVNTEZ5cURsUVJoc3ZrM1RLYTg9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaUVkZHhEMk50WG5qb1pDLytEcEQwQVorSVE2T3E0Vng3WFZSWTgzUm1TY2VaRlFzS0s0TzlLNmtyVE8vMjBrNnV4dngxZEh3N0ZmK283ZUw0RXB0dnBFeGxNZ05GREQwRnQ1OXZqb0ZaWW9lTUYyYk5qM3pQZW0zUmN5Z0s5L0x4Rkp3S2RLRVlhUG5ueXo4TU5qZ0tRaFY1M2cvVFlGWUZUQmVtMzFZaE1OeXBBdUd6ZnM3bGRQY1BFbUhiS2xoODYwOEpwVkRScU80eVg5MHBWMEZ4dTJOd25sRzROM3hXcERMaTBkbGNkbkZBTlVNTEZ5cURsUVJoc3ZrM1RLYTg9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ05HdUoyUl85V2h0YzYwT0x6SUZ5X1czTmhPN21tWTlyQ29QZ3VZR19LZHNraVhiVW1SdlJkVTdxbkM1czFCVmdvQjUzY0gzTUtTSWZZQTB1cTUyT05ZVmM2UTdZU0dTVDRhNzhrSE1nRVcxaFFaVWE5Wk8wSVNLUGxsMjByYjdqX0gwREhGWHJpajgyeS1zTEx1MlpvTmJIcExOWGl6X3lJUVhjbVRTaHk2TGNWaGR5UGhmODFlY0drX2hIRkV0N01DaWFoNWxHTTlSSHYwZ0Q2S3ZvOXBRQTRqV212UDlEbU5IZHlZRGsxVGJSU1hVMWt1ZGNZZlFoUy1HZ3BWaEdkSnJwN1lOb01kcy1HP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgNGuJ2R_9Whtc60OLzIFy_W3NhO7mmY9rCoPguYG_KdskiXbUmRvRdU7qnC5s1BVgoB53cH3MKSIfYA0uq52ONYVc6Q7YSGST4a78kHMgEW1hQZUa9ZO0ISKPll20rb7j_H0DHFXrij82y-sLLu2ZoNbHpLNXiz_yIQXcmTShy6LcVhdyPhf81ecGk_hHFEt7MCiah5lGM9RHv0gD6Kvo9pQA4jWmvP9DmNHdyYDk1TbRSXU1kudcYfQhS-GgpVhGdJrp7YNoMds-G?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35207767054328,7.8939636802324,35.76649162133045</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="096C72E91842589C82C0">
+		<name>ห้องน้ำ หอพักหญิง (Restroom – Female Dormitory)</name>
+		<description><![CDATA[<div style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Type:&nbsp;(ห้องน้ำ, ห้องสุขา)<br></div><div style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><br></div><div style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><b>อาคาร หอพักหญิง</b><br></div><div style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><br></div><div style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">จะอยู่ภายในอาคารหอพักหญิงเป็นห้องน้ำส่วนกลาง เมื่อเดินเข้าอาคารจะเห็นป้ายห้องน้ำชายและ ห้องน้ำหญิง ใกล้ๆกับร้านข้าว<br></div>]]></description>
+		<LookAt>
+			<longitude>98.35539895149742</longitude>
+			<latitude>7.89232074696666</latitude>
+			<altitude>37.53217502250241</altitude>
+			<heading>12.50509110971552</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>223.026913391368</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_129AE92E6E42E4473EBB</styleUrl>
+		<gx:Carousel>
+			<gx:Image kml:id="hosted_image_QUJrSkFaaHZFck5XRitHeDIwM095QmVpWUg4aXZPQnQ5RUtJcmRwamVYT3IyalJWUisveWoveHdDNW1MRVQ5RnRXT0MzeWhqTXp6aHhUaDlxRmN6TERJcytJRTQzZVZjTG5xSXVESmFIS2s3QjJsYWg2KzZiL2lVTGtNUjhqcmhBbVZYeTR2Wm94ZnYyNHZFUkRlU1dGYmpLbG9nWXBaTEVHWWk4RHk3NEdWMDJxVWlnbUZZTGNnUHVUTWhFWnZqTElNdytZMTNJM0JoelhwaHNKd3ZCVEhXQ0NFVW92NFBJa1FiRER3UGFLa3FNb2w4YVFNUE0rOERLdEtnVS9mang4UmRNSXM9_0">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaaHZFck5XRitHeDIwM095QmVpWUg4aXZPQnQ5RUtJcmRwamVYT3IyalJWUisveWoveHdDNW1MRVQ5RnRXT0MzeWhqTXp6aHhUaDlxRmN6TERJcytJRTQzZVZjTG5xSXVESmFIS2s3QjJsYWg2KzZiL2lVTGtNUjhqcmhBbVZYeTR2Wm94ZnYyNHZFUkRlU1dGYmpLbG9nWXBaTEVHWWk4RHk3NEdWMDJxVWlnbUZZTGNnUHVUTWhFWnZqTElNdytZMTNJM0JoelhwaHNKd3ZCVEhXQ0NFVW92NFBJa1FiRER3UGFLa3FNb2w4YVFNUE0rOERLdEtnVS9mang4UmRNSXM9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaZ1pyb1hoajBjdDRMbVRjeUJ6c2JubFRfdkg5RnA5ZzFGcnN3ZFYyeUc2b1R5Tk9KNjhwMTlQM3FmaGc2emNPOEU4YWdTMklkcUZpZV91cUdYVmZMaDBOTXpXcUpUQWtPMjY0a3B1OTRvS3ZXbnI1bnpKbl9rX3JscjhoWkNKMFNGNWJPS19sTE9rMTBwckMwNVZjNE1QYTVZZk04LUVRUzh3OUpVRHlFakhfOVI1UFJWcmtWY2ZTWmR3TnBmYnRlWVFkcExHRVNKU29peXpkWlZnSXRNQlBzRWR5Sy1lSnFUdjNyUEFQazJxcTNPQS1KanYzWTN2YjBaeEw0dUhEOHNyYllRS2NGMDFPSEV0P2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZgZroXhj0ct4LmTcyBzsbnlT_vH9Fp9g1FrswdV2yG6oTyNOJ68p19P3qfhg6zcO8E8agS2IdqFie_uqGXVfLh0NMzWqJTAkO264kpu94oKvWnr5nzJn_k_rlr8hZCJ0SF5bOK_lLOk10prC05Vc4MPa5YfM8-EQS8w9JUDyEjH_9R5PRVrkVcfSZdwNpfbteYQdpLGESJSoiyzdZVgItMBPsEdyK-eJqTv3rPAPk2qq3OA-Jjv3Y3vb0ZxL4uHD8srbYQKcF01OHEt?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+			<gx:Image kml:id="hosted_image_QUJrSkFaalFZN1htaHV2Q1dTU256V3EwSkprS3BYSm5oWDA0Tk40RUI5NDJmM2dvemViK3RBOUt0Y1d1ajFoTmZNdG00MTFpUTdjcGd4cktaZTJUVnBETjJJLzBKRGJzR2swRlpCaHBJZm12YkNEeW9XUGVtS3R3VEtuOEZYbWJ1Mi9wU08vdE85eUhDS1dMa1RQNmtldnhFS2UzU2VvVElXYmVYT0I4MXR4TnZ3WGQ2RVdORHhOd1YwUnNaNlJMU0k2L3JmNjZNRzhlRGRxVUlScHRKU0xTQWd5SXdvZmJ4NGNNaGVPM0gxSkxwY0F2MHFpLzVTOXJXTU9QVUgwTXFoZHc4STQ9">
+				<ex:extension>base64;IvsECvgECosCEogCQUJrSkFaalFZN1htaHV2Q1dTU256V3EwSkprS3BYSm5oWDA0Tk40RUI5NDJmM2dvemViK3RBOUt0Y1d1ajFoTmZNdG00MTFpUTdjcGd4cktaZTJUVnBETjJJLzBKRGJzR2swRlpCaHBJZm12YkNEeW9XUGVtS3R3VEtuOEZYbWJ1Mi9wU08vdE85eUhDS1dMa1RQNmtldnhFS2UzU2VvVElXYmVYT0I4MXR4TnZ3WGQ2RVdORHhOd1YwUnNaNlJMU0k2L3JmNjZNRzhlRGRxVUlScHRKU0xTQWd5SXdvZmJ4NGNNaGVPM0gxSkxwY0F2MHFpLzVTOXJXTU9QVUgwTXFoZHc4STQ9EuUCIuICaHR0cHM6Ly9lYXJ0aC51c2VyY29udGVudC5nb29nbGUuY29tL2hvc3RlZGltYWdlL2UvKi80QUJrSkFaajM5UUh0OXVGelp1c0kteDc0R2I3bTFMTWdrWWViaTdfQkFkYkRsYmRYN2cwa0Q2VXROd19Pb21kSFROTTEySjFCeVRZSkRad04yenFaNzI5bHlKQm5QQXVZY054eHVVSkhuNWlwSDJCYlAtbE5fRS0wMk10bjRMZ0lQVHR5WlFVM2JGVlhVdm1rekRENmVoM0diVGM0amxnQXhQOWhCeEdCTHdEVXVEV0dsRi16bTVmdWJucEFOeHB1Szc4LU5INndRcmd3SDJ5LTdHd3NuM1RiY2NsNnpBbDUzRXVFRWJ0SGVKNEVLUzdZZlpZdDlHVmprZVdhdzRzc2RHZVZUUkZOaERqZzBNaldLNzRYP2F1dGh1c2VyPTAmZmlmZT1ze3NpemV9KAE</ex:extension>
+				<gx:imageUrl>https://earth.usercontent.google.com/hostedimage/e/*/4ABkJAZj39QHt9uFzZusI-x74Gb7m1LMgkYebi7_BAdbDlbdX7g0kD6UtNw_OomdHTNM12J1ByTYJDZwN2zqZ729lyJBnPAuYcNxxuUJHn5ipH2BbP-lN_E-02Mtn4LgIPTtyZQU3bFVXUvmkzDD6eh3GbTc4jlgAxP9hBxGBLwDUuDWGlF-zm5fubnpANxpuK78-NH6wQrgwH2y-7Gwsn3Tbccl6zAl53EuEEbtHeJ4EKS7YfZYt9GVjkeWaw4ssdGeVTRFNhDjg0MjWK74X?authuser=0&amp;fife=s{size}</gx:imageUrl>
+			</gx:Image>
+		</gx:Carousel>
+		<Point>
+			<coordinates>98.35539895149742,7.89232074696666,37.53217502250241</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>

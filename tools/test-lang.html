@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"></head><body><pre id="out">running</pre><iframe id="f" style="width:1280px;height:800px"></iframe>
+<script>
+// ทดสอบสลับภาษาในหน้าเดิมกับทุกหน้า: นับข้อความไทยที่เหลือหลังกด EN และตรวจว่ากด TH แล้วกลับมาเหมือนเดิม
+const pages = ['index.html', 'map.html', 'about.html', 'privacy.html'], out = [], wait = ms => new Promise(r => setTimeout(r, ms));
+(async () => {
+  for (const p of pages) {
+    const f = document.getElementById('f'); f.src = '../' + p + '?lang=th';
+    await new Promise(r => f.onload = r); await wait(3500);
+    const w = f.contentWindow, d = w.document; w.__m = 1;
+    const before = d.body.innerText;
+    d.querySelector('[data-lang="en"]').click(); await wait(800);
+    const th = (d.body.innerText.match(/[\u0e00-\u0e7f]+/g) || []).length;
+    d.querySelector('[data-lang="th"]').click(); await wait(800);
+    const same = d.body.innerText === before;
+    out.push(`${p}: same page ${w.__m === 1} · Thai words left in EN ${th} · back to TH identical ${same}`);
+  }
+  document.getElementById('out').textContent = out.join('\n');
+})();
+</script></body></html>

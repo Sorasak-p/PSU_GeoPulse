@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="UTF-8"><title>showcase test</title></head><body>
+<pre id="out">running</pre>
+<iframe id="f" src="../showcase.html?sample=1&pick=148,144" style="width:1280px;height:800px"></iframe>
+<script>
+// ทดสอบอัตโนมัติ: โหลดข้อมูล → สลับ EN/TH โดยไม่โหลดหน้าใหม่ → ข้อมูลยังอยู่ + ข้อความแปล/คืนค่า
+const out = [], wait = ms => new Promise(r => setTimeout(r, ms));
+const until = async (fn, ms = 15000) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { try { if (fn()) return true; } catch {} await wait(100); } return false; };
+document.getElementById('f').onload = async () => {
+  const w = document.getElementById('f').contentWindow, d = w.document, $ = id => d.getElementById(id);
+  out.push('loaded: ' + await until(() => w.__bathy && w.__bathy.stats));
+  const s = w.__bathy.stats;
+  out.push(`stats: valid ${s.valid} nodata ${s.nodata} min ${s.min} max ${s.max.toFixed(4)} mean ${s.mean.toFixed(4)} · triangles ${w.__bathy.triangles}`);
+  out.push('pick 148,144: ' + ($('insp-click').textContent.match(/13\.029753073494225/) ? 'OK 13.029753073494225' : 'MISMATCH ' + $('insp-click').textContent.slice(0, 80)));
+  out.push('default ramp: ' + $('ramp').value);
+  w.__marker = 'same-page';
+  d.querySelector('[data-lang="en"]').click(); await wait(400);
+  out.push(`EN → html lang=${d.documentElement.lang} · same page: ${w.__marker === 'same-page'} · data kept: ${!!w.__bathy}`);
+  out.push('EN texts: ' + [d.querySelector('label[for="file-input"]').textContent.trim(), $('insp-click').querySelector('dd')?.textContent, d.querySelector('label[for="below"]').textContent.trim(), d.querySelector('.gp-topnav a').textContent].join(' | '));
+  const thaiLeft = [...d.querySelectorAll('aside, section.bottom, .view-tabs, footer.app, .gp-topbar')].map(e => e.innerText).join(' ').match(/[\u0e00-\u0e7f]+/g) || [];
+  out.push('Thai left in UI (EN): ' + thaiLeft.length + (thaiLeft.length ? ' → ' + [...new Set(thaiLeft)].slice(0, 8).join(', ') : ''));
+  $('ramp').value = 'viridis'; $('ramp').dispatchEvent(new Event('change')); await wait(200);
+  out.push('after ramp change still EN: ' + (d.querySelector('label[for="ramp"]').textContent.trim()));
+  d.querySelector('[data-lang="th"]').click(); await wait(400);
+  out.push(`TH → html lang=${d.documentElement.lang} · same page: ${w.__marker === 'same-page'} · texts: ` + [d.querySelector('label[for="file-input"]').textContent.trim(), d.querySelector('label[for="below"]').textContent.trim(), d.querySelector('.gp-topnav a').textContent].join(' | '));
+  document.getElementById('out').textContent = out.join('\n');
+};
+</script></body></html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="UTF-8"><title>search test</title></head>
+<body data-page="test"><div class="gp-topbar"><div class="gp-wrap"></div></div><pre id="out">running</pre>
+<script>const _f = window.fetch; window.fetch = (u, o) => _f(typeof u === 'string' && u.startsWith('assets/') ? '../' + u : u, o);</script>
+<script src="../assets/js/common.js"></script><script src="../assets/js/search.js"></script>
+<script>
+// ทดสอบอัตโนมัติ: ปุ่มค้นหา → พิมพ์คำ → อ่านผล autocomplete
+const out = [], wait = ms => new Promise(r => setTimeout(r, ms));
+(async () => {
+  await wait(100); document.querySelector('[data-open-search]').click(); await wait(300);
+  const inp = document.getElementById('gp-search-input');
+  out.push('ปุ่มค้นหา: ' + !!document.querySelector('.gp-search-btn') + ' · suggestions: ' + document.querySelectorAll('.gp-sugg').length);
+  for (const q of ['AED', 'โรงอาหาร', 'ยางนา', 'คาร์บอน', 'ติดต่อ', 'xyzไม่มี']) {
+    inp.value = q; inp.dispatchEvent(new Event('input')); await wait(600);
+    const r = [...document.querySelectorAll('#gp-search-list [role=option] a')].map(a => a.querySelector('b').textContent + ' → ' + a.getAttribute('href'));
+    out.push(`"${q}": ${r.length} ผล` + (r.length ? ' · ' + r.slice(0, 2).join(' ; ') : ''));
+  }
+  document.querySelector('[data-crit="buildings"]').click(); inp.value = 'อาคาร'; inp.dispatchEvent(new Event('input')); await wait(600);
+  out.push('criteria อาคาร: ' + document.querySelectorAll('#gp-search-list [role=option]').length + ' ผล');
+  document.getElementById('out').textContent = out.join('\n');
+})();
+</script></body></html>

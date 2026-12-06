@@ -1,0 +1,89 @@
+{
+ "metadata": {
+  "source": "mock data for demo — replace with QGIS GeoPackage export",
+  "snapshot": "2026-10-16",
+  "note": "wood_density (g/cm3) เป็นค่าโดยประมาณ ควรตรวจกับ Global Wood Density Database"
+ },
+ "species": [
+  {
+   "species_id": "SP-001",
+   "thai_name": "ยางนา",
+   "sci_name": "Dipterocarpus alatus",
+   "common_name": "Yang tree",
+   "family": "Dipterocarpaceae",
+   "wood_density": 0.65
+  },
+  {
+   "species_id": "SP-002",
+   "thai_name": "ประดู่บ้าน",
+   "sci_name": "Pterocarpus indicus",
+   "common_name": "Burmese rosewood",
+   "family": "Fabaceae",
+   "wood_density": 0.6
+  },
+  {
+   "species_id": "SP-003",
+   "thai_name": "หูกวาง",
+   "sci_name": "Terminalia catappa",
+   "common_name": "Indian almond",
+   "family": "Combretaceae",
+   "wood_density": 0.59
+  },
+  {
+   "species_id": "SP-004",
+   "thai_name": "จามจุรี",
+   "sci_name": "Samanea saman",
+   "common_name": "Rain tree",
+   "family": "Fabaceae",
+   "wood_density": 0.49
+  },
+  {
+   "species_id": "SP-005",
+   "thai_name": "ราชพฤกษ์",
+   "sci_name": "Cassia fistula",
+   "common_name": "Golden shower",
+   "family": "Fabaceae",
+   "wood_density": 0.71
+  },
+  {
+   "species_id": "SP-006",
+   "thai_name": "มะฮอกกานี",
+   "sci_name": "Swietenia macrophylla",
+   "common_name": "Big-leaf mahogany",
+   "family": "Meliaceae",
+   "wood_density": 0.52
+  },
+  {
+   "species_id": "SP-007",
+   "thai_name": "ตีนเป็ด",
+   "sci_name": "Alstonia scholaris",
+   "common_name": "Devil tree",
+   "family": "Apocynaceae",
+   "wood_density": 0.38
+  },
+  {
+   "species_id": "SP-008",
+   "thai_name": "ตะแบกนา",
+   "sci_name": "Lagerstroemia floribunda",
+   "common_name": "Thai crape myrtle",
+   "family": "Lythraceae",
+   "wood_density": 0.65
+  },
+  {
+   "species_id": "SP-009",
+   "thai_name": "สนทะเล",
+   "sci_name": "Casuarina equisetifolia",
+   "common_name": "Coast she-oak",
+   "family": "Casuarinaceae",
+   "wood_density": 0.81
+  },
+  {
+   "species_id": "SP-010",
+   "thai_name": "มะขาม",
+   "sci_name": "Tamarindus indica",
+   "common_name": "Tamarind",
+   "family": "Fabaceae",
+   "wood_density": 0.77
+  }
+ ]
+}

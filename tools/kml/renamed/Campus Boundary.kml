@@ -1,0 +1,1102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="1eRb-ciJraE5u1B1Kms-Qd-nO-1Cxzaqz">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>Campus Boundary</name>
+	<visibility>0</visibility>
+	<gx:CascadingStyle kml:id="__managed_style_128BB51A8442F5F52A87_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_128BB51A8442F5F52A87">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_128BB51A8442F5F52A87_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_128BB51A8442F5F52A87_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0B752A30EF42F5F52A86_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffbc47ab</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_05625B4F2042F5F52A84_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0B752A30EF42F5F52A86_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffbc47ab</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_05625B4F2042F5F52A84_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_128BB51A8442F5F52A87_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0B752A30EF42F5F52A86">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0B752A30EF42F5F52A86_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0B752A30EF42F5F52A86_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_05E636869242F5F52A87_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.43396</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_05625B4F2042F5F52A84">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_05625B4F2042F5F52A84_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_05625B4F2042F5F52A84_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_05E636869242F5F52A87_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.62264</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_05E636869242F5F52A87">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_05E636869242F5F52A87_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_05E636869242F5F52A87_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0C9A1A950A41E80B6C28">
+		<name>อาคารเรียนรวม อาคาร 6 (Lecture Building (Building 6))</name>
+		<LookAt>
+			<longitude>98.35137733222014</longitude>
+			<latitude>7.893350956936342</latitude>
+			<altitude>51.93745519499226</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>827.6208042875805</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35176268001726,7.893339745686204,0 98.35199741086005,7.893193531466486,0 98.35195943915951,7.893139552074643,0 98.35205456432094,7.893084933631097,0 98.35208966270007,7.89314132922454,0 98.35228183194917,7.893029426493343,0 98.35236728530796,7.893064173416137,0 98.35261039887888,7.893469251163989,0 98.3521155149913,7.893772453282367,0 98.35200906696338,7.893768026999841,0 98.35189994294643,7.893603667965817,0 98.35186267921658,7.89362509657623,0 98.35176517806998,7.893468393395161,0 98.35181993709277,7.893445971650011,0 98.35176268001726,7.893339745686204,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="01BB81E64641E80E9CDC">
+		<name>คณะการบริการและการท่องเที่ยว ตึก 5 (Faculty of Hospitality and Tourism (Building 5))</name>
+		<LookAt>
+			<longitude>98.35178132389873</longitude>
+			<latitude>7.894079612915281</latitude>
+			<altitude>34.57969399300826</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>258.1910863912345</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35171224518406,7.894117021505498,0 98.35216510135655,7.893824901002141,0 98.35224728180239,7.893834909703142,0 98.3523558407519,7.893997124436393,0 98.35221518304191,7.894100326544732,0 98.3522454023333,7.894144287459663,0 98.35215245263659,7.894195569113123,0 98.35211506325705,7.894192881860323,0 98.35208843978042,7.894151439053665,0 98.35188392571945,7.894278810146568,0 98.35179737899311,7.894259471775066,0 98.35171224518406,7.894117021505498,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0761C9184841E81182C6">
+		<name>คาเฟ่ (Café)</name>
+		<LookAt>
+			<longitude>98.35173868776883</longitude>
+			<latitude>7.894138257523378</latitude>
+			<altitude>34.3339830407281</altitude>
+			<heading>0.3578902545283216</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>171.1302983288988</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35171208893917,7.894116700970517,0 98.35179630880781,7.89425884406069,0 98.35185154554711,7.894271693101165,0 98.35190965404639,7.894362405205599,0 98.35181494743817,7.894428167791072,0 98.35164577841694,7.894126994430515,0 98.35174689625303,7.89405056576415,0 98.35176826955497,7.894080802762817,0 98.35171208893917,7.894116700970517,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0DA817056141E8125B38">
+		<name>โรงแรมพีเอสยู ลอดจ์ (PSU Lodge)</name>
+		<LookAt>
+			<longitude>98.35180921611359</longitude>
+			<latitude>7.893888096543068</latitude>
+			<altitude>35.07175700914949</altitude>
+			<heading>-6.81557299572439</heading>
+			<tilt>0.1653428158646247</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>226.0529807637795</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35168704046848,7.894095876668068,0 98.35163228326762,7.894002014104725,0 98.35173239912503,7.893944088114715,0 98.35172121455236,7.893922297696289,0 98.35173864296179,7.893912158797678,0 98.35163347274437,7.893734265345301,0 98.35180059742606,7.893639204103941,0 98.35198071184136,7.893944147692768,0 98.35176846894099,7.894080779992783,0 98.35174669523731,7.894050316524338,0 98.35168704046848,7.894095876668068,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="033DFF54C541E8150D00">
+		<name>โรงอาหาร (Canteen)</name>
+		<LookAt>
+			<longitude>98.35203360201385</longitude>
+			<latitude>7.892575183826034</latitude>
+			<altitude>37.22650935000454</altitude>
+			<heading>359.9998213616443</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00001741491426</gx:fovy>
+			<range>237.6297744471958</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.3519711229865,7.892636159663153,0 98.35196115417388,7.892317656706761,0 98.35228004409811,7.892278479820858,0 98.35229894334759,7.892605153371376,0 98.3519711229865,7.892636159663153,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="04C9E4315341E81598A4">
+		<name>คณะเทคโนโลยีและสิ่งแวดล้อม (Faculty of Technology and Environment)</name>
+		<LookAt>
+			<longitude>98.35208560761092</longitude>
+			<latitude>7.894806498463659</latitude>
+			<altitude>33.83690902024912</altitude>
+			<heading>5.157011510072093</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>196.0037099234251</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35197675876751,7.894928234732675,0 98.35199717003039,7.894906328117909,0 98.35190974683167,7.894762215694689,0 98.35188628076041,7.894773785398134,0 98.35181163919893,7.894655713484103,0 98.35195870271492,7.894560476168232,0 98.35198421692779,7.894593733522578,0 98.35206068744016,7.894549754198964,0 98.35207691992295,7.894568997605153,0 98.3521028480593,7.894557192191149,0 98.35209368742218,7.894544413183819,0 98.35211599979365,7.894532128319551,0 98.35214659452872,7.894577211449335,0 98.35229111461513,7.894818247898683,0 98.35221256025687,7.894864136035411,0 98.35218821160906,7.894828470243187,0 98.3521394302262,7.894858909926675,0 98.35219558033485,7.894951872986475,0 98.35209939723133,7.895011061077334,0 98.35205136162004,7.895045228708446,0 98.35197675876751,7.894928234732675,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="02CDAA595641E816175F">
+		<name>ลานจอดรถ (Parking Area)</name>
+		<LookAt>
+			<longitude>98.35167019904206</longitude>
+			<latitude>7.892683598942208</latitude>
+			<altitude>36.87374569784047</altitude>
+			<heading>359.9998212718935</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00001741491426</gx:fovy>
+			<range>389.0589510770952</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0B752A30EF42F5F52A86</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35146135826977,7.892847410981256,0 98.3515202017559,7.892889357007114,0 98.3516979389631,7.892647049937642,0 98.35188027373258,7.892728660810266,0 98.35155044853335,7.893233423431144,0 98.3511821901028,7.892987593050092,0 98.35146135826977,7.892847410981256,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0838EC576641E816C317">
+		<name>สนามกีฬาอเนกประสงค์ (Multipurpose Sports Field)</name>
+		<LookAt>
+			<longitude>98.35371327922437</longitude>
+			<latitude>7.892845602606273</latitude>
+			<altitude>35.29960384228423</altitude>
+			<heading>359.9998172667632</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00001741491426</gx:fovy>
+			<range>292.06686299789</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35388373029099,7.8925488410477,0 98.35406851078226,7.892816761201588,0 98.35372457864597,7.893072910911314,0 98.35354010797231,7.89280694169315,0 98.35388373029099,7.8925488410477,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0DFAE8A59141E817C32C">
+		<name>หอพักนักศึกษาในกำกับ 3 (Student Dormitory 3)</name>
+		<LookAt>
+			<longitude>98.35506093356393</longitude>
+			<latitude>7.892270368817336</latitude>
+			<altitude>35.64498667252816</altitude>
+			<heading>359.9998087966232</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00001741491426</gx:fovy>
+			<range>371.656931346588</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35510214554152,7.891905185338305,0 98.35533904145161,7.89204766564231,0 98.35549727893489,7.891838542129608,0 98.35562328477342,7.891920976470993,0 98.35546420927504,7.892134400630654,0 98.3555837080544,7.892210765538092,0 98.35532086629152,7.892571581293135,0 98.35519441284876,7.892500296663368,0 98.35537092402967,7.892253701494741,0 98.35502158674497,7.892035997176531,0 98.35510214554152,7.891905185338305,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="07B0CA57B041E819DF66">
+		<name>หอพักรวม (Central Dormitory)</name>
+		<LookAt>
+			<longitude>98.35494452638919</longitude>
+			<latitude>7.892939840945861</latitude>
+			<altitude>36.90449770243652</altitude>
+			<heading>359.999800450364</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00001741491426</gx:fovy>
+			<range>251.265341571343</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35451865608525,7.893067203446328,0 98.354616726597,7.892641184025114,0 98.35475084185003,7.892563140489397,0 98.35516337616593,7.892659819468561,0 98.35511635758762,7.89289922751015,0 98.35499452379936,7.892873458341768,0 98.35503031526019,7.892748753529228,0 98.35476192420339,7.89267706801547,0 98.35471482805016,7.892708897810288,0 98.35465164720632,7.892976286793609,0 98.35486355794632,7.893025199670372,0 98.3548386696401,7.893132025568089,0 98.35451865608525,7.893067203446328,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="021D23C9A141E81B069C">
+		<name>หอพักนักศึกษาในกำกับ 1–2 (Student Dormitories 1–2)</name>
+		<LookAt>
+			<longitude>98.35436381184398</longitude>
+			<latitude>7.893425766036421</latitude>
+			<altitude>35.34208177691732</altitude>
+			<heading>359.9997979148676</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00001741491426</gx:fovy>
+			<range>327.6080428289425</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35447560252933,7.893320153840275,0 98.35450778211801,7.893186305020878,0 98.35479748658922,7.893264918559934,0 98.35466691136862,7.893818711825337,0 98.35411965550284,7.893687102177175,0 98.35418884258689,7.893356620169776,0 98.35431629402571,7.893379036840916,0 98.35425836939929,7.893599113048386,0 98.35454312855046,7.893669196554458,0 98.3545914284438,7.89362939744395,0 98.35465101617838,7.893348809119116,0 98.35447560252933,7.893320153840275,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="098401021241E81C0A48">
+		<name>วิทยาลัยการคอมพิวเตอร์ (College of Computing)</name>
+		<LookAt>
+			<longitude>98.35234112791147</longitude>
+			<latitude>7.894705492887055</latitude>
+			<altitude>35.13972737475613</altitude>
+			<heading>4.978068937064366</heading>
+			<tilt>7.254446005152465</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>123.0851744848405</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35228302354209,7.894585696885235,0 98.35239848891426,7.894511060234802,0 98.35255099039311,7.894754666289204,0 98.352423454083,7.894828007884364,0 98.35235860429718,7.894718027615857,0 98.35233189900408,7.894733863278775,0 98.35229508422405,7.894669028165705,0 98.35232224947714,7.894652743658285,0 98.35228302354209,7.894585696885235,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="07D9A3B7E741E81CB216">
+		<name>คณะวิเทศศึกษา (Faculty of International Studies)</name>
+		<LookAt>
+			<longitude>98.35245562973638</longitude>
+			<latitude>7.89384378995153</latitude>
+			<altitude>37.51427789536591</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>217.6679279329983</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35277950004323,7.893673804696988,0 98.35291074373751,7.893903874496668,0 98.35265827993076,7.894067228736092,0 98.35250858956074,7.893828648682264,0 98.35277950004323,7.893673804696988,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0B47F76F7141E81CFCC0">
+		<name>คณะวิเทศศึกษา (Faculty of International Studies)</name>
+		<LookAt>
+			<longitude>98.35292868686453</longitude>
+			<latitude>7.893765340362891</latitude>
+			<altitude>37.43840984907098</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000001580653</gx:fovy>
+			<range>217.7438113933022</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05625B4F2042F5F52A84</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35294350786184,7.893955697851755,0 98.35274523927237,7.893610174811907,0 98.35294099060347,7.893490560952022,0 98.35314517006098,7.893831747921278,0 98.35294350786184,7.893955697851755,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0A9B4887A041E81E3A70">
+		<name>อาคารกีฬาอเนกประสงค์ (Multipurpose Sports Building)</name>
+		<LookAt>
+			<longitude>98.35414990672444</longitude>
+			<latitude>7.895070433123176</latitude>
+			<altitude>35.95501349242645</altitude>
+			<heading>13.13996452714886</heading>
+			<tilt>0.1999813645065097</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>218.0873961262114</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35400711459221,7.894798131389368,0 98.35428623268265,7.894916640574448,0 98.35409346640603,7.895335873534917,0 98.35404847258708,7.895318259146742,0 98.35399261006954,7.895430459658656,0 98.35377077372385,7.895335052618935,0 98.35400711459221,7.894798131389368,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="01D26989EB41E81F12E3">
+		<name>สนามเปตอง (Pétanque Court)</name>
+		<LookAt>
+			<longitude>98.35392509159253</longitude>
+			<latitude>7.895439796090262</latitude>
+			<altitude>35.58273017931602</altitude>
+			<heading>13.13993364677633</heading>
+			<tilt>0.1999813738704996</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>218.4596747271281</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35395836214329,7.895415786250734,0 98.35389054464299,7.895553958928305,0 98.35372276087423,7.895475822204469,0 98.35378620450507,7.895340842579072,0 98.35395836214329,7.895415786250734,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0CD3DE814B41E81FD041">
+		<name>คาเฟ่อเมซอน (Café Amazon)</name>
+		<LookAt>
+			<longitude>98.35383270939964</longitude>
+			<latitude>7.895539805078582</latitude>
+			<altitude>34.24239842472844</altitude>
+			<heading>13.13996237708432</heading>
+			<tilt>0.1999781607168162</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>116.2352435924549</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35398239238728,7.895438551061122,0 98.35407912235776,7.895520417552029,0 98.35399625499639,7.895614053169294,0 98.35390770728162,7.8955332637699,0 98.35398239238728,7.895438551061122,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0DCD1517D941E8207A2E">
+		<name>ป้อมยาม (Security Booth)</name>
+		<LookAt>
+			<longitude>98.35369898995876</longitude>
+			<latitude>7.895619042979122</latitude>
+			<altitude>32.95368870528775</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000075467</gx:fovy>
+			<range>194.5832243914629</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35390921232272,7.895701874244187,0 98.35381867323301,7.895622549729929,0 98.35390120004995,7.895549350742494,0 98.35398967819772,7.895621582741015,0 98.35390921232272,7.895701874244187,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0C948F0A1241E8210028">
+		<name>สนามเทนนิส (Tennis Court)</name>
+		<LookAt>
+			<longitude>98.35430161995659</longitude>
+			<latitude>7.894360228932757</latitude>
+			<altitude>33.78095556653788</altitude>
+			<heading>13.14001325226367</heading>
+			<tilt>0.1999806297873188</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>195.697371592687</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35421274831846,7.894265191952065,0 98.3545623544433,7.894417353187785,0 98.35438157047039,7.894807390117425,0 98.35402551019617,7.894655017710848,0 98.35421274831846,7.894265191952065,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="03BD408F9341E8213A26">
+		<name>ลานจอดรถ (Parking Area)</name>
+		<LookAt>
+			<longitude>98.35120875921714</longitude>
+			<latitude>7.894975839633842</latitude>
+			<altitude>38.77749669467752</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000075467</gx:fovy>
+			<range>175.1063691438685</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35128373714005,7.895175976244134,0 98.35116253239829,7.894951233368646,0 98.35129896481925,7.894866816915584,0 98.35142703581982,7.895089194314888,0 98.35128373714005,7.895175976244134,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0A9D05B0A741E821AA0C">
+		<name>ลานจอดรถ (Parking Area)</name>
+		<LookAt>
+			<longitude>98.35067498474145</longitude>
+			<latitude>7.896009485290006</latitude>
+			<altitude>36.04971044241593</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000075467</gx:fovy>
+			<range>273.4963214180607</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35064871853784,7.895898361400411,0 98.35079064165106,7.89580275751454,0 98.35097289169923,7.896096480726885,0 98.35081266826008,7.896194519269822,0 98.35064871853784,7.895898361400411,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0754F2445841E821BFD4">
+		<name>ตึก 10 (Building 10)</name>
+		<LookAt>
+			<longitude>98.35348494709885</longitude>
+			<latitude>7.896187975070694</latitude>
+			<altitude>30.39303950018983</altitude>
+			<heading>16.70727206954477</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>127.0005315782874</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35369956117439,7.895946369673162,0 98.35367032457174,7.895987989259955,0 98.35365681248317,7.896022298030259,0 98.35364499427013,7.896057510290546,0 98.35364246614321,7.896093674953394,0 98.35363992873253,7.896124572056673,0 98.35361778667239,7.896136430182432,0 98.353608419683,7.896154875237713,0 98.35361088688433,7.896174405648988,0 98.35361450248942,7.896193054436017,0 98.35345934351776,7.896178781399283,0 98.35346492832252,7.896044839113488,0 98.35345286637684,7.89604419404843,0 98.3534561010393,7.895940807387138,0 98.35344823935399,7.895939833523551,0 98.35344868740248,7.895883381130314,0 98.35362972986482,7.895880586212911,0 98.35369956117439,7.895946369673162,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0CC390831741E8220CFE">
+		<name>ลานจอดรถ (Parking Area)</name>
+		<LookAt>
+			<longitude>98.35067498474145</longitude>
+			<latitude>7.896009485290006</latitude>
+			<altitude>36.04971044241593</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000075467</gx:fovy>
+			<range>273.4963214180607</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35096010225325,7.895913843096376,0 98.35114371908411,7.895866653421551,0 98.35117677619331,7.896133862094194,0 98.35099383395723,7.8961828358397,0 98.35096010225325,7.895913843096376,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="098EC8A12F41E8230904">
+		<name>ศูนย์กีฬา ม.อ.ภูเก็ต (PSU Phuket Sport Complex)</name>
+		<LookAt>
+			<longitude>98.35273197560733</longitude>
+			<latitude>7.896639607389667</latitude>
+			<altitude>27.2871398999847</altitude>
+			<heading>16.70716134331456</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>275.9052156747203</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35175401514999,7.896274224696865,0 98.35227662937481,7.896278572126416,0 98.35228131458746,7.896217275904737,0 98.35282563068321,7.896227533360082,0 98.35283122536075,7.896271799792762,0 98.35316763761097,7.896278402671576,0 98.35317064944837,7.896762906299291,0 98.3530737587227,7.89676494704878,0 98.35307151722799,7.89680887451016,0 98.35279316859493,7.896806583312824,0 98.35279701782841,7.896876649801712,0 98.35263250847068,7.896882852870949,0 98.35263263807772,7.89694084356726,0 98.35233703457497,7.896937344418767,0 98.35233705692042,7.896876884194011,0 98.35225211925423,7.896877190951169,0 98.35225635090679,7.896668551305276,0 98.35203274355982,7.89666120551159,0 98.35203457798731,7.8966141761391,0 98.35173473307538,7.896611982192177,0 98.35175401514999,7.896274224696865,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="06D7F41E2541E8241154">
+		<name>ตึก 5 (Building 5)</name>
+		<LookAt>
+			<longitude>98.35322227931476</longitude>
+			<latitude>7.894028194414304</latitude>
+			<altitude>37.41733559138944</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>255.0641269288099</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35324142410907,7.894225937146561,0 98.35314788419973,7.894065109747854,0 98.35326232563258,7.893996816767344,0 98.35319305151063,7.893886432528428,0 98.35346975636793,7.893714080662151,0 98.35362928756327,7.89399261182158,0 98.35324142410907,7.894225937146561,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="00E67625E741E8246B14">
+		<name>ตึก 7 สำนักงานอธิการบดี (Building 7, President's Office)</name>
+		<LookAt>
+			<longitude>98.35324832476783</longitude>
+			<latitude>7.894464639503716</latitude>
+			<altitude>34.40734064065801</altitude>
+			<heading>18.90257038916559</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>748.5119029015914</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35286721173007,7.894090485803469,0 98.35298609069186,7.894299474525331,0 98.35294389809717,7.894331318524406,0 98.35297994324995,7.894393136788771,0 98.35296657974204,7.894395183056035,0 98.35299385888004,7.894441190753192,0 98.35298701721328,7.894463105518493,0 98.35293643741038,7.894495464723803,0 98.35289280001923,7.894488106172028,0 98.35288419804083,7.894499439908039,0 98.35286849937398,7.894515914924828,0 98.35284969154787,7.894532153914343,0 98.3528308691269,7.894546358991762,0 98.35281027347088,7.894555980215269,0 98.35278681346354,7.894563623240992,0 98.35276738806081,7.894561881215087,0 98.35275764816717,7.89460252765678,0 98.3527134842996,7.894631952317841,0 98.35268200497613,7.894624784170507,0 98.35265727146961,7.894585306268231,0 98.35264063876188,7.894592577711503,0 98.35260803516474,7.894534536881456,0 98.35257292176254,7.894550807847694,0 98.35254080572943,7.89450208825666,0 98.35250718845896,7.894519076458105,0 98.35241876319847,7.894371150811392,0 98.35286721173007,7.894090485803469,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="009229C3F641E8260CA0">
+		<name>ตึก 5 (Building 5)</name>
+		<LookAt>
+			<longitude>98.35315898413374</longitude>
+			<latitude>7.893972286182541</latitude>
+			<altitude>37.84013355146584</altitude>
+			<heading>18.90257880865277</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>182.3230044245247</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35326374464161,7.893992709090995,0 98.35319989748812,7.893881013255187,0 98.35346846039076,7.893714246297217,0 98.35362875693863,7.893989798117363,0 98.35324214987948,7.894226497976859,0 98.35315088458631,7.894064862405066,0 98.35326374464161,7.893992709090995,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="094BE79D5341E8278AFB">
+		<name>สระน้ำ (Pond)</name>
+		<LookAt>
+			<longitude>98.35144812708978</longitude>
+			<latitude>7.892360873974511</latitude>
+			<altitude>38.30764686822876</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>307.5502178757961</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_128BB51A8442F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35090034513004,7.893028365027154,0 98.35079161076312,7.892314875223216,0 98.35135267099956,7.891982175738434,0 98.35192143545453,7.892288509085756,0 98.35090034513004,7.893028365027154,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="00EBDED22041E827C049">
+		<name>ห้องสมุด (Library)</name>
+		<LookAt>
+			<longitude>98.35322726554259</longitude>
+			<latitude>7.893711635544219</latitude>
+			<altitude>37.05556613049503</altitude>
+			<heading>27.44069422102261</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>183.1004042846508</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35348606247535,7.893379097832082,0 98.35350247015194,7.893408784578992,0 98.35351551647599,7.893444745848874,0 98.35352674020814,7.893477413440829,0 98.35351905450055,7.893492389570783,0 98.35354197935897,7.893542552420786,0 98.35348749845724,7.893573058977212,0 98.35351602344853,7.893621787416693,0 98.35348331864219,7.893639859676811,0 98.35350207007411,7.89367481743497,0 98.35330603152225,7.893788326652318,0 98.35322299094064,7.893662047902284,0 98.35320794927328,7.893660982219529,0 98.35319331225881,7.893656418779969,0 98.35316945290859,7.893655398527857,0 98.35314064004757,7.893619541505579,0 98.35312256951002,7.893593569773704,0 98.35311126674358,7.893576250368399,0 98.35309525719825,7.893539335736397,0 98.35309262667054,7.893510973245912,0 98.35311511753822,7.893509331060422,0 98.35311341540391,7.893482751566574,0 98.35304569885875,7.893362496879138,0 98.35331046882574,7.893204018897364,0 98.35334345933809,7.89325969347242,0 98.35338908921298,7.89323865928649,0 98.35342561624449,7.893308236152622,0 98.35344619041746,7.893333848381964,0 98.35346756094633,7.893361472642064,0 98.35348606247535,7.893379097832082,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0FA2E17DA641E828910E">
+		<name>สระน้ำ (Pond)</name>
+		<LookAt>
+			<longitude>98.35347828537144</longitude>
+			<latitude>7.891113687830212</latitude>
+			<altitude>77.47848770868495</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1240.299722385826</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_128BB51A8442F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35384598584146,7.891712134156517,0 98.35404009753918,7.891760724213104,0 98.35447455804244,7.891451016440504,0 98.35472673529991,7.891655140690097,0 98.35489029499846,7.891565971285495,0 98.35465208109837,7.890608386903376,0 98.35478064520485,7.890453590842101,0 98.35538290470416,7.890585592116186,0 98.35526573653176,7.891253477043972,0 98.3555057495756,7.891648829411319,0 98.35533504584616,7.891972136322006,0 98.35509885229753,7.891822596598161,0 98.35490974413919,7.892103995747576,0 98.35405425983731,7.89267362521914,0 98.35369587961846,7.892108964612726,0 98.35384598584146,7.891712134156517,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="02E295A9E841E828F860">
+		<name>ตึกกิจกรรม (Student Activity Building)</name>
+		<LookAt>
+			<longitude>98.35261842540365</longitude>
+			<latitude>7.892515940207563</latitude>
+			<altitude>37.13073165956602</altitude>
+			<heading>27.44067516591178</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>152.9940006618745</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35236088756355,7.89244773673235,0 98.35251411361904,7.892473888555648,0 98.35252919875062,7.892427217968784,0 98.35239977823004,7.892396954989506,0 98.35245558531959,7.892247017278388,0 98.35290825534601,7.892338715503511,0 98.35286326365848,7.892482305951948,0 98.35278068938534,7.89247138907232,0 98.3527714620717,7.892521478890406,0 98.35297292508561,7.892561546435594,0 98.3529371367803,7.892688582380341,0 98.35232302887933,7.892570972441337,0 98.35236088756355,7.89244773673235,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="02E4F66F8D41E8298624">
+		<name>หอพักอาจารย์ (Faculty Housing)</name>
+		<LookAt>
+			<longitude>98.35063960509824</longitude>
+			<latitude>7.891426377390484</latitude>
+			<altitude>41.94664724347943</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>284.33340201791</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35034258776095,7.891529164381465,0 98.35028049531468,7.891443816754633,0 98.35091318701863,7.891006632116596,0 98.35097126014817,7.891090530751199,0 98.35034258776095,7.891529164381465,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="09EC2C05CC41E82B02D0">
+		<name>หอพักอาจารย์ (Faculty Housing)</name>
+		<LookAt>
+			<longitude>98.350716408029</longitude>
+			<latitude>7.891554269892747</latitude>
+			<altitude>41.12460639331854</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>240.7086867461476</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35050098822796,7.891773429910936,0 98.35044579877788,7.89169299297251,0 98.35105405297972,7.891265138246622,0 98.35110766671754,7.891343099631706,0 98.35050098822796,7.891773429910936,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="02B8C4B98541E82B7137">
+		<name>หอพักอาจารย์ (Faculty Housing)</name>
+		<LookAt>
+			<longitude>98.35077225570492</longitude>
+			<latitude>7.891716095434692</latitude>
+			<altitude>41.30644516971889</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>243.3963148127077</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35067953323963,7.892027294713045,0 98.35061053616269,7.891959075824162,0 98.35119084002766,7.89153436225828,0 98.35123563333748,7.891620123145386,0 98.35067953323963,7.892027294713045,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="089E1172B441E82C3208">
+		<name>ลานพระบิดา (Prince Father Plaza)</name>
+		<LookAt>
+			<longitude>98.35317081112009</longitude>
+			<latitude>7.895043406169036</latitude>
+			<altitude>33.16789994763411</altitude>
+			<heading>0.4143712422640484</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>153.9251954825522</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35293840626234,7.89471207854363,0 98.35295750522522,7.894716229731554,0 98.35302666583823,7.894673518304021,0 98.3530315943712,7.894655477686524,0 98.35306370847925,7.894650402935866,0 98.35309914048194,7.894645247361909,0 98.3531595092003,7.894646976381474,0 98.35322836270151,7.894652706966689,0 98.35328579813752,7.89467118423657,0 98.35333419544376,7.894707908006731,0 98.35337683827954,7.894757807526742,0 98.35339797129652,7.89480531419531,0 98.35340838353912,7.894855383329239,0 98.35341373552708,7.894888258510121,0 98.35341241622662,7.894931080069734,0 98.35340371691626,7.894983048202625,0 98.35338171386712,7.895025344876046,0 98.35335466113276,7.895066917661658,0 98.35331923976587,7.89510354088764,0 98.35328109453809,7.895127777267199,0 98.35323866230061,7.895150258415935,0 98.35318547172002,7.895167877932086,0 98.3531256128261,7.895171443433407,0 98.35306485954179,7.895161986925755,0 98.35299739359743,7.89513525556503,0 98.35295158808749,7.895103440556118,0 98.35292330859809,7.895069888069374,0 98.35289671176392,7.895031451542909,0 98.35288015588981,7.894986516902331,0 98.35286516100064,7.894929411674479,0 98.35286682993107,7.89486631929798,0 98.35288691905671,7.894813976046883,0 98.35291621828176,7.894762787216938,0 98.35293929371225,7.894724429843492,0 98.35293840626234,7.89471207854363,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0C8F740B6141E82E2E5F">
+		<name>ลานจอดรถจักรยานยนต์ (Motorcycle Parking)</name>
+		<LookAt>
+			<longitude>98.35144364519829</longitude>
+			<latitude>7.894945761664667</latitude>
+			<altitude>33.17550935975966</altitude>
+			<heading>0.4143712386384669</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>124.9076407112989</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35148073188641,7.895068818334754,0 98.35136687458275,7.894881008859822,0 98.35150608532392,7.894800928754245,0 98.35161439330267,7.894978096428391,0 98.35148073188641,7.895068818334754,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="02832AEE8041E82F6C64">
+		<name>สนามฟุตบอล (Football Field)</name>
+		<LookAt>
+			<longitude>98.35256846934939</longitude>
+			<latitude>7.895835261216949</latitude>
+			<altitude>28.29661379041835</altitude>
+			<heading>0.414371237765935</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>340.6966186081991</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.3520133801553,7.895668305450752,0 98.35207944274842,7.895559071577669,0 98.3531278102701,7.895572962328259,0 98.35311307810014,7.896210005963392,0 98.35199844653744,7.896198196118151,0 98.3520133801553,7.895668305450752,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="06D622974441E8313FC3">
+		<name>บ้านพักคนงาน (Workers' Housing)</name>
+		<LookAt>
+			<longitude>98.35078672680629</longitude>
+			<latitude>7.89564674805615</latitude>
+			<altitude>35.29217298425024</altitude>
+			<heading>0.7357661269789946</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>161.1964719536991</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05E636869242F5F52A87</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						98.35099161509298,7.895387252787784,0 98.3510317488455,7.895472176893683,0 98.35113066485992,7.895427888496136,0 98.35114972494719,7.895469740525034,0 98.3510634536251,7.895515607775632,0 98.35105337262983,7.895488618413713,0 98.35095156617952,7.895538031074834,0 98.35095969280653,7.895551112588507,0 98.35092350287029,7.895565050651828,0 98.35094977994277,7.895633962644021,0 98.35080980334705,7.895707962713123,0 98.35077772386957,7.895657262478609,0 98.35075355311074,7.89567135140771,0 98.35076243626104,7.89568765596245,0 98.3507262450494,7.895719197349263,0 98.35076247986295,7.8957657453844,0 98.35073130697188,7.895792231161756,0 98.35069696489542,7.895747208414806,0 98.35066768208588,7.895769097964767,0 98.35059157210073,7.89567407866533,0 98.35068846308369,7.895596485424629,0 98.3507139877153,7.895627090764552,0 98.35077084182696,7.895596147199134,0 98.35082275329177,7.895564208216431,0 98.35079643491652,7.895486745863753,0 98.35099161509298,7.895387252787784,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+</Document>
+</kml>

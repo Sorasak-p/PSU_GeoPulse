@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
+<title>3D Bathymetric Explorer · BANGWAT DAM · PSU GeoPulse</title>
+<meta name="description" content="BANGWAT DAM | 3D BATHYMETRIC EXPLORER — อ่าน GeoTIFF ต้นฉบับในเบราว์เซอร์ แสดงแผนที่ราสเตอร์ 2D พื้นผิว 3D และตรวจค่าพิกเซลแบบโต้ตอบ">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:title" content="3D Bathymetric Explorer · PSU GeoPulse">
+<meta property="og:description" content="BANGWAT DAM — แผนที่ราสเตอร์ 2D พื้นผิว 3D และตรวจค่าพิกเซลจาก GeoTIFF">
+<meta property="og:image" content="assets/icons/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- ธีมเดียวกับ PSU GeoPulse: Bootstrap + ฟอนต์ + style.css/pages.css ส่วนกลาง (โค้ด Bathymetry ยังอยู่ในไฟล์นี้ทั้งหมด) -->
+<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="vendor/fonts/ibm-plex-sans-thai/ibm-plex-sans-thai.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<!--
+  BANGWAT DAM | 3D BATHYMETRIC EXPLORER (Showcase ของ PSU GeoPulse)
+  โครงไฟล์:
+    showcase.html                    markup
+    assets/css/bathymetry.css        สไตล์ของหน้านี้ (ใช้ตัวแปรสีจาก style.css)
+    assets/js/bathymetry/main.js     เชื่อม UI + loader + inspector + histogram
+    assets/js/bathymetry/raster.js   อ่าน GeoTIFF, สถิติ, ข้อมูลแสดงผล (idx/mask), proj4
+    assets/js/bathymetry/ramps.js    color ramps + LUT 256 สี
+    assets/js/bathymetry/map2d.js    แผนที่ราสเตอร์ 2D (canvas)
+    assets/js/bathymetry/surface3d.js พื้นผิว 3D (Three.js)
+  ไลบรารีในเครื่อง (vendor/): three 0.160.0 + OrbitControls, geotiff.js 2.1.3, proj4 2.11.0, Chart.js 4.4.1
+  ทดสอบ: showcase.html?sample=1&pick=148,144 → ค่า 13.029753073494225 (RBF Thin Plate)
+-->
+<link rel="stylesheet" href="assets/css/bathymetry.css">
+</head>
+<body data-page="showcase">
+<a class="sr-only" href="#viewer">ข้ามไปยังพื้นที่แสดงผล</a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="app">
+  <div class="brand-ic" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 16c3-2 5 2 8 0s5-2 8 0 3 1 4 0"/><path d="M2 20c3-2 5 2 8 0s5-2 8 0 3 1 4 0"/><path d="M4 12l4-6 4 4 3-3 5 5"/></svg>
+  </div>
+  <div>
+    <h1>3D BATHYMETRIC EXPLORER</h1>
+    <div class="sub">A case of: BANGWAT DAM</div>
+  </div>
+  <div class="spacer"></div>
+  <span class="tag2">Showcase</span>
+</header>
+
+<main class="app" id="main">
+  <!-- ===================== LEFT SIDEBAR ===================== -->
+  <aside class="side" aria-label="ข้อมูลและการตั้งค่า">
+    <div class="pnl">
+      <h2>นำเข้า GeoTIFF</h2>
+      <div class="frow" style="flex-wrap:wrap">
+        <label class="bx primary" style="flex:none" for="file-input">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M4 21h16"/></svg>เลือกไฟล์</label>
+        <input id="file-input" type="file" accept=".tif,.tiff,image/tiff" class="sr-only" aria-label="เลือกไฟล์ GeoTIFF">
+        <select id="sample-select" aria-label="ไฟล์ตัวอย่าง" style="flex:1 1 100%;min-width:0;order:-1">
+          <option value="assets/data/raster/bangwat_2563_bathymetry_RBF_Thin_Plate_5m.tif">RBF Thin Plate 5 m</option>
+          <option value="assets/data/raster/bangwat_2563_bathymetry_Ordinary_Kriging_5m.tif">Ordinary Kriging 5 m</option>
+          <option value="assets/data/raster/bangwat_2563_bathymetry_IDW_Power2_5m.tif">IDW Power 2 5 m</option>
+          <option value="assets/data/raster/bangwat_2563_bathymetry_Cubic_Spline_5m.tif">Cubic Spline 5 m</option>
+        </select>
+        <button class="bx" id="btn-sample" type="button">โหลดไฟล์ตัวอย่าง</button>
+      </div>
+      <p class="note">ขนาดไฟล์สูงสุด 50 MB · ราสเตอร์ใหญ่กว่า 1 ล้านพิกเซล จะลดความละเอียดเฉพาะพื้นผิว 3D (ค่าต้นฉบับและสถิติใช้ทุกพิกเซล)</p>
+    </div>
+
+    <div class="pnl"><h2>Dataset Information</h2><dl class="kv" id="ds-info"><dt>ไฟล์</dt><dd>—</dd></dl></div>
+    <div class="pnl"><h2>CRS</h2><dl class="kv" id="crs-info"><dt>EPSG</dt><dd>—</dd></dl></div>
+    <div class="pnl"><h2>Raster Statistics</h2><dl class="kv" id="stats"><dt>Minimum</dt><dd>—</dd></dl>
+      <p class="note">คำนวณจากค่าต้นฉบับ (Float64) ไม่รวม NoData · ไม่ระบุหน่วยเพราะไฟล์ไม่ได้บอกหน่วย/ความหมายของค่า</p></div>
+
+    <div class="pnl">
+      <h2>Color Ramp</h2>
+      <div class="frow"><label for="ramp">ชุดสี</label>
+        <select id="ramp"><option value="bathymetry" selected>Bathymetry</option><option value="terrain">Terrain</option><option value="viridis">Viridis</option><option value="gray">Grayscale</option></select></div>
+      <div class="frow"><label for="ramp-invert">กลับลำดับสี</label><span class="switch"><input type="checkbox" id="ramp-invert"><span></span></span></div>
+    </div>
+
+    <div class="pnl">
+      <h2>Visualization Settings (3D)</h2>
+      <div class="frow"><label for="exag">Vertical Exaggeration <b id="exag-val">2.0×</b></label></div>
+      <input type="range" id="exag" min="1" max="5" step="0.5" value="2" style="width:100%" aria-describedby="exag-val">
+      <div class="frow"><label for="below">แสดงใต้ระดับศูนย์ (กลับทิศแกน Z)</label><span class="switch"><input type="checkbox" id="below" checked><span></span></span></div>
+      <div class="frow"><label for="wire">Wireframe</label><span class="switch"><input type="checkbox" id="wire"><span></span></span></div>
+      <div class="frow"><label for="grid">Grid</label><span class="switch"><input type="checkbox" id="grid" checked><span></span></span></div>
+      <div class="frow"><label for="colormode">Color Mode</label>
+        <select id="colormode"><option value="ramp">ตามค่า (Color Ramp)</option><option value="solid">สีเดียว (Solid)</option></select></div>
+      <p class="note">การกลับทิศแกน Z และ exaggeration เป็นการแสดงผลเท่านั้น ค่าต้นฉบับไม่เปลี่ยน · ยังไม่ยืนยันว่าค่าคือความลึกหรือระดับความสูง</p>
+    </div>
+  </aside>
+
+  <!-- ===================== CENTER VIEWER ===================== -->
+  <section class="view" id="viewer" aria-label="พื้นที่แสดงผลราสเตอร์">
+    <div class="view-tabs" role="tablist" aria-label="สลับมุมมอง">
+      <button class="bx" role="tab" id="tab-3d" aria-selected="true" aria-pressed="true" aria-controls="view3d">3D Surface</button>
+      <button class="bx" role="tab" id="tab-2d" aria-selected="false" aria-pressed="false" aria-controls="view2d">2D Raster Map</button>
+      <button class="bx" role="tab" id="tab-charts" aria-selected="false" aria-pressed="false" aria-controls="viewcharts">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Charts</button>
+    </div>
+    <div class="view-tools">
+      <button class="bx" id="btn-reset" type="button" aria-label="รีเซ็ตมุมกล้อง / มุมมอง">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>Reset</button>
+      <button class="bx" id="btn-zoom-in" type="button" aria-label="ซูมเข้า">+</button>
+      <button class="bx" id="btn-zoom-out" type="button" aria-label="ซูมออก">−</button>
+    </div>
+
+    <div id="view3d" role="img" aria-label="พื้นผิว 3 มิติจากค่าราสเตอร์ หมุนด้วยการลาก ซูมด้วยล้อเมาส์ เลื่อนด้วยคลิกขวาหรือลูกศรคีย์บอร์ด"></div>
+    <div id="view2d" hidden><canvas id="map2d" tabindex="0" aria-label="แผนที่ราสเตอร์ 2 มิติ ใช้ลูกศรเลื่อน และปุ่ม + − ซูม"></canvas></div>
+
+    <!-- ===================== CHARTS (เมนู Charts: ผลเปรียบเทียบโมเดล interpolation) ===================== -->
+    <!-- ข้อมูล: assets/data/bangwat_2563_charts.json ← tools/build_bangwat_charts.py (model_summary.csv, predictions_residuals.csv, spatial_statistics_report.xlsx) -->
+    <div id="viewcharts" hidden aria-label="กราฟผลการวิเคราะห์">
+      <div class="charts-head">
+        <h2>เปรียบเทียบโมเดลประมาณค่าความลึก · เขื่อนบางวาด 2563</h2>
+        <p class="note">จุดสำรวจความลึกจริงเทียบกับค่าที่ 4 โมเดลทำนาย (5-fold cross-validation) · หน่วยความลึกเป็นเมตรตามไฟล์ต้นฉบับ (depth_m)</p>
+      </div>
+      <p class="note" id="charts-status" role="status">กำลังโหลดข้อมูลกราฟ…</p>
+      <div id="charts-body" hidden>
+        <div class="kpis">
+          <div class="kpi"><span>จุดสำรวจ</span><b id="ck-points">—</b></div>
+          <div class="kpi"><span>ช่วงความลึกที่วัดได้</span><b id="ck-depth">—</b></div>
+          <div class="kpi"><span>โมเดลแม่นที่สุด (RMSE ต่ำสุด)</span><b id="ck-best">—</b></div>
+          <div class="kpi"><span>RMSE ของโมเดลนี้</span><b id="ck-rmse">—</b></div>
+          <div class="kpi"><span>R² ของโมเดลนี้</span><b id="ck-r2">—</b></div>
+          <div class="kpi"><span>ปริมาตรน้ำ (ล้าน m³)</span><b id="ck-vol">—</b></div>
+        </div>
+
+        <div class="cgrid">
+          <figure class="ccard"><figcaption><h3>ความคลาดเคลื่อนของแต่ละโมเดล</h3><p class="note">RMSE และ MAE ยิ่งต่ำยิ่งแม่น</p></figcaption>
+            <div class="cbox"><canvas id="c-error" role="img" aria-label="กราฟแท่ง RMSE และ MAE ของ 4 โมเดล (ตัวเลขอยู่ในตารางสรุปด้านล่าง)"></canvas></div></figure>
+          <figure class="ccard"><figcaption><h3>ค่า R² (สัดส่วนที่โมเดลอธิบายได้)</h3><p class="note">เข้าใกล้ 1 = ทำนายได้ตรงกับค่าจริงมาก</p></figcaption>
+            <div class="cbox"><canvas id="c-r2" role="img" aria-label="กราฟแท่งแนวนอนค่า R² ของ 4 โมเดล"></canvas></div></figure>
+          <figure class="ccard wide"><figcaption><h3>ผล Cross-validation ราย fold</h3>
+              <div class="frow"><label for="cv-metric">ค่าที่แสดง</label>
+                <select id="cv-metric"><option value="RMSE">RMSE</option><option value="MAE">MAE</option><option value="R2">R²</option><option value="Bias">Bias</option></select></div>
+              <p class="note">เส้นที่ราบและต่ำคงที่ทุก fold = โมเดลเสถียร ไม่ขึ้นกับว่าแบ่งข้อมูลทดสอบอย่างไร</p></figcaption>
+            <div class="cbox"><canvas id="c-cv" role="img" aria-label="กราฟเส้นค่าความคลาดเคลื่อน 5 fold ของ 4 โมเดล"></canvas></div></figure>
+          <figure class="ccard"><figcaption><h3>ปริมาตรน้ำที่คำนวณได้</h3><p class="note">ปริมาตรจากพื้นผิวของแต่ละโมเดล (ล้านลูกบาศก์เมตร)</p></figcaption>
+            <div class="cbox"><canvas id="c-vol" role="img" aria-label="กราฟแท่งปริมาตรน้ำจาก 4 โมเดล"></canvas></div></figure>
+          <figure class="ccard"><figcaption><h3>Moran's I ของ residual</h3><p class="note">ใกล้ 0 = ความคลาดเคลื่อนกระจายแบบสุ่ม ไม่จับกลุ่มเป็นบริเวณ · ค่า p อยู่ในตารางและ tooltip</p></figcaption>
+            <div class="cbox"><canvas id="c-moran" role="img" aria-label="กราฟแท่ง Moran's I ของ residual 4 โมเดล"></canvas></div></figure>
+        </div>
+
+        <div class="cfilter">
+          <label for="cmodel">โมเดลที่แสดงในกราฟรายจุด</label>
+          <select id="cmodel"></select>
+        </div>
+        <div class="cgrid">
+          <figure class="ccard"><figcaption><h3>ความลึกจริงเทียบค่าทำนาย</h3><p class="note">จุดยิ่งชิดเส้นประ 1:1 ยิ่งทำนายแม่น</p></figcaption>
+            <div class="cbox tall"><canvas id="c-scatter" role="img" aria-label="กราฟกระจายความลึกที่วัดจริงเทียบค่าที่ทำนาย ของโมเดลที่เลือก"></canvas></div></figure>
+          <figure class="ccard"><figcaption><h3>การกระจายของ residual</h3><p class="note" id="reshist-note">—</p></figcaption>
+            <div class="cbox tall"><canvas id="c-reshist" role="img" aria-label="ฮิสโตแกรม residual ของโมเดลที่เลือก"></canvas></div></figure>
+          <figure class="ccard wide"><figcaption><h3>แผนที่ residual รายจุด</h3>
+              <p class="note">ตำแหน่งจุดสำรวจ (UTM) · <i class="sw" style="background:#2a78d6"></i>น้ำเงิน = ทำนายลึกเกินจริง · <i class="sw" style="background:#cbd5e1"></i>เทา = ใกล้เคียง · <i class="sw" style="background:#eb6834"></i>ส้ม = ทำนายตื้นกว่าจริง (สีเข้มสุดที่ ±3 m)</p></figcaption>
+            <div class="cbox map"><canvas id="c-resmap" role="img" aria-label="แผนที่จุดสำรวจ ระบายสีตาม residual ของโมเดลที่เลือก"></canvas></div></figure>
+        </div>
+
+        <figure class="ccard">
+          <figcaption><h3>ตารางสรุปผลทุกโมเดล</h3><p class="note">จาก bangwat_2563_model_summary.csv · แถวที่ไฮไลต์ = RMSE ต่ำสุด · หน่วย RMSE/MAE/Bias = เมตร, ปริมาตร = m³</p></figcaption>
+          <div class="ctable-wrap">
+            <table class="ctable">
+              <thead><tr><th scope="col">โมเดล</th><th scope="col">RMSE</th><th scope="col">MAE</th><th scope="col">R²</th><th scope="col">Bias</th><th scope="col">Moran's I</th><th scope="col">p-value</th><th scope="col">ปริมาตร (m³)</th></tr></thead>
+              <tbody id="ctable-body"></tbody>
+            </table>
+          </div>
+        </figure>
+      </div>
+    </div>
+
+    <div class="legend" id="bathy-legend" hidden>
+      <div><b>ค่าพิกเซล</b> <span class="tag2">ไม่ระบุหน่วย</span></div>
+      <div class="bar" id="legend-bar"></div>
+      <div class="ends"><span id="legend-min">—</span><span id="legend-max">—</span></div>
+      <div style="display:flex;align-items:center;gap:6px;margin-top:4px"><span style="width:12px;height:12px;border:1px dashed var(--muted);border-radius:2px"></span>NoData (โปร่งใส)</div>
+    </div>
+    <div class="cursor-chip" id="cursor-chip" hidden>—</div>
+
+    <!-- Empty / Loading / Error states -->
+    <div class="state" id="state-empty">
+      <div class="drop" id="drop">
+        <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="#38bdf8" stroke-width="1.6" aria-hidden="true"><path d="M2 16c3-2 5 2 8 0s5-2 8 0 3 1 4 0"/><path d="M4 12l4-6 4 4 3-3 5 5"/></svg>
+        <h2>ลากไฟล์ GeoTIFF มาวางที่นี่</h2>
+        <p class="note">หรือกด "เลือกไฟล์" / "โหลดไฟล์ตัวอย่าง" ทางซ้าย · ไฟล์ถูกอ่านในเบราว์เซอร์ของคุณ ไม่มีการอัปโหลด</p>
+        <p><button class="bx primary" type="button" id="btn-sample-2">โหลดไฟล์ตัวอย่าง (RBF Thin Plate)</button></p>
+      </div>
+    </div>
+    <div class="state" id="state-loading" hidden role="status" aria-live="polite">
+      <div><b id="loading-text">กำลังอ่านไฟล์…</b><div class="prog"><i id="loading-bar"></i></div><span class="note" id="loading-pct">0%</span></div>
+    </div>
+    <div class="state" id="state-error" hidden role="alert">
+      <div><h2 class="err">อ่านไฟล์ไม่สำเร็จ</h2><p id="error-text" class="note"></p><button class="bx" type="button" id="btn-error-back">ลองใหม่</button></div>
+    </div>
+  </section>
+
+  <!-- ===================== BOTTOM PANEL ===================== -->
+  <section class="bottom" aria-label="ตรวจค่าพิกเซลและข้อมูลราสเตอร์">
+    <div class="pnl" style="margin:0"><h2>Pixel Inspector <span class="tag2">hover</span></h2>
+      <dl class="kv" id="insp-hover" aria-live="polite"><dt>Pixel Value</dt><dd>—</dd></dl></div>
+    <div class="pnl" style="margin:0"><h2>Selected Pixel <span class="tag2">click</span></h2>
+      <dl class="kv" id="insp-click" aria-live="polite"><dt>—</dt><dd>คลิกบนแผนที่หรือพื้นผิว</dd></dl></div>
+    <div class="pnl" style="margin:0"><h2>Histogram</h2><div class="hist-wrap"><canvas id="hist" aria-label="ฮิสโตแกรมค่าพิกเซลที่ไม่ใช่ NoData" role="img"></canvas></div></div>
+    <div class="pnl" style="margin:0"><h2>Raster Information</h2><dl class="kv" id="raster-info"><dt>—</dt><dd>—</dd></dl></div>
+  </section>
+</main>
+
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/chrome.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/i18n.js"></script>
+<!-- ===================== LIBRARIES (vendor ในเครื่อง ไม่พึ่ง CDN) ===================== -->
+<script src="vendor/geotiff/geotiff.js"></script>
+<script src="vendor/proj4/proj4.js"></script>
+<script src="vendor/chartjs/chart.umd.js"></script>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.min.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+<script type="module" src="assets/js/bathymetry/main.js"></script>
+</body>
+</html>

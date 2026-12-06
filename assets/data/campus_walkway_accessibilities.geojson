@@ -1,0 +1,1824 @@
+{
+ "type": "FeatureCollection",
+ "name": "campus_walkway_accessibilities",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+  }
+ },
+ "metadata": {
+  "source": "Google Earth KML (ข้อมูลสำรวจของทีม) นำเข้าด้วย tools/import_kml.py"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353228,
+      7.896314
+     ],
+     [
+      98.353311,
+      7.896207
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway1_gate_building9",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway1 gate building9",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353612,
+      7.895756
+     ],
+     [
+      98.353494,
+      7.89561
+     ],
+     [
+      98.353482,
+      7.895768
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway2_maingate2",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway2 maingate2",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.35169,
+      7.896343
+     ],
+     [
+      98.3515,
+      7.896218
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway3_gate_building9",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway3 gate building9",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353789,
+      7.895695
+     ],
+     [
+      98.353652,
+      7.895486
+     ],
+     [
+      98.353629,
+      7.89521
+     ],
+     [
+      98.353676,
+      7.895094
+     ],
+     [
+      98.353965,
+      7.894611
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway4_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway4 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.354097,
+      7.893587
+     ],
+     [
+      98.354116,
+      7.893578
+     ],
+     [
+      98.35418,
+      7.893619
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway5_gate_studentdorm1",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway5 gate studentdorm1",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353875,
+      7.893174
+     ],
+     [
+      98.354116,
+      7.893578
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway6_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway6 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.354005,
+      7.893391
+     ],
+     [
+      98.354102,
+      7.893317
+     ],
+     [
+      98.354434,
+      7.893372
+     ],
+     [
+      98.354481,
+      7.893136
+     ],
+     [
+      98.354504,
+      7.892978
+     ],
+     [
+      98.354565,
+      7.89273
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway7_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway7 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.354432,
+      7.893374
+     ],
+     [
+      98.354502,
+      7.89347
+     ],
+     [
+      98.354602,
+      7.893626
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway8_gate_gymnasium",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway8 gate gymnasium",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.354504,
+      7.89347
+     ],
+     [
+      98.354343,
+      7.893573
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway9_gate_studentdorm2",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway9 gate studentdorm2",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.3545,
+      7.892992
+     ],
+     [
+      98.354381,
+      7.892949
+     ],
+     [
+      98.354332,
+      7.89287
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway10_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway10 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.354279,
+      7.892764
+     ],
+     [
+      98.354941,
+      7.892373
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway11_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway11 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351981,
+      7.89267
+     ],
+     [
+      98.35191,
+      7.892705
+     ],
+     [
+      98.351527,
+      7.893251
+     ],
+     [
+      98.351272,
+      7.893703
+     ],
+     [
+      98.351202,
+      7.893716
+     ],
+     [
+      98.351102,
+      7.893647
+     ],
+     [
+      98.350984,
+      7.893496
+     ],
+     [
+      98.35089,
+      7.89333
+     ],
+     [
+      98.350785,
+      7.893078
+     ],
+     [
+      98.350736,
+      7.892621
+     ],
+     [
+      98.350711,
+      7.892398
+     ],
+     [
+      98.350667,
+      7.892139
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway12_footpath_facultyhousing1",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway12 footpath facultyhousing1",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351946,
+      7.892686
+     ],
+     [
+      98.35191,
+      7.892531
+     ],
+     [
+      98.351925,
+      7.892406
+     ],
+     [
+      98.351964,
+      7.892292
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway13_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway13 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351796,
+      7.892864
+     ],
+     [
+      98.351666,
+      7.892714
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway14_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway14 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351705,
+      7.892457
+     ],
+     [
+      98.351222,
+      7.892811
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway15_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway15 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.350594,
+      7.892175
+     ],
+     [
+      98.35065,
+      7.892415
+     ],
+     [
+      98.350651,
+      7.892642
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway16_footpath_facultyhousing",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway16 footpath facultyhousing",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351455,
+      7.89458
+     ],
+     [
+      98.351676,
+      7.89496
+     ],
+     [
+      98.351768,
+      7.89518
+     ],
+     [
+      98.351776,
+      7.895357
+     ],
+     [
+      98.351706,
+      7.895555
+     ],
+     [
+      98.351405,
+      7.895995
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway17_maingate1",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway17 maingate1",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353289,
+      7.895234
+     ],
+     [
+      98.353181,
+      7.895255
+     ],
+     [
+      98.352681,
+      7.895262
+     ],
+     [
+      98.352192,
+      7.895258
+     ],
+     [
+      98.352043,
+      7.895192
+     ],
+     [
+      98.351981,
+      7.895142
+     ],
+     [
+      98.35191,
+      7.895072
+     ],
+     [
+      98.351861,
+      7.895007
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway18_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway18 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351831,
+      7.89495
+     ],
+     [
+      98.351642,
+      7.894606
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway19_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway19 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351624,
+      7.894567
+     ],
+     [
+      98.351401,
+      7.894148
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway20_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway20 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351381,
+      7.894091
+     ],
+     [
+      98.351397,
+      7.893758
+     ],
+     [
+      98.351499,
+      7.89355
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway21_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway21 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351532,
+      7.893502
+     ],
+     [
+      98.351633,
+      7.893343
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway22_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway22 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351659,
+      7.893303
+     ],
+     [
+      98.351768,
+      7.89312
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway22_footpath_2",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway22 footpath 2",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351806,
+      7.893056
+     ],
+     [
+      98.351902,
+      7.892934
+     ],
+     [
+      98.351993,
+      7.892847
+     ],
+     [
+      98.352029,
+      7.892818
+     ],
+     [
+      98.35206,
+      7.892804
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway24_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway24 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352136,
+      7.892788
+     ],
+     [
+      98.352453,
+      7.892785
+     ],
+     [
+      98.352835,
+      7.892859
+     ],
+     [
+      98.353254,
+      7.892938
+     ],
+     [
+      98.353477,
+      7.893002
+     ],
+     [
+      98.353612,
+      7.893104
+     ],
+     [
+      98.353916,
+      7.893551
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway25_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway25 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353966,
+      7.893615
+     ],
+     [
+      98.354056,
+      7.893758
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway26_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway26 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.354068,
+      7.8938
+     ],
+     [
+      98.354092,
+      7.89389
+     ],
+     [
+      98.354102,
+      7.894044
+     ],
+     [
+      98.354039,
+      7.89426
+     ],
+     [
+      98.353872,
+      7.894529
+     ],
+     [
+      98.353702,
+      7.894805
+     ],
+     [
+      98.353596,
+      7.894943
+     ],
+     [
+      98.353532,
+      7.895056
+     ],
+     [
+      98.353401,
+      7.895173
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway27_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway27 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353773,
+      7.893962
+     ],
+     [
+      98.353809,
+      7.894056
+     ],
+     [
+      98.353969,
+      7.89418
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway28_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway28 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353809,
+      7.894055
+     ],
+     [
+      98.353285,
+      7.894377
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway29_footpath",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway29 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352588,
+      7.893444
+     ],
+     [
+      98.352688,
+      7.893389
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway30_gate_building6",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway30 gate building6",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352628,
+      7.892814
+     ],
+     [
+      98.3526,
+      7.892977
+     ],
+     [
+      98.352686,
+      7.893054
+     ],
+     [
+      98.352899,
+      7.893056
+     ],
+     [
+      98.352946,
+      7.893058
+     ],
+     [
+      98.353093,
+      7.893408
+     ]
+    ]
+   },
+   "properties": {
+    "id": "walkway31_footpath1_building5A",
+    "type": "footway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "walkway31 footpath1 building5A",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.35331,
+      7.896208
+     ],
+     [
+      98.353361,
+      7.896053
+     ],
+     [
+      98.353353,
+      7.895532
+     ],
+     [
+      98.35318,
+      7.895472
+     ],
+     [
+      98.352724,
+      7.895452
+     ],
+     [
+      98.352098,
+      7.895459
+     ],
+     [
+      98.351837,
+      7.895686
+     ],
+     [
+      98.35156,
+      7.8961
+     ],
+     [
+      98.35174,
+      7.896218
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way1_footpath1",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way1 footpath1",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353807,
+      7.895732
+     ],
+     [
+      98.353863,
+      7.895658
+     ],
+     [
+      98.353741,
+      7.895546
+     ],
+     [
+      98.353689,
+      7.895422
+     ],
+     [
+      98.353681,
+      7.895282
+     ],
+     [
+      98.353713,
+      7.895147
+     ],
+     [
+      98.354015,
+      7.894636
+     ],
+     [
+      98.353964,
+      7.894615
+     ],
+     [
+      98.354174,
+      7.89428
+     ],
+     [
+      98.354225,
+      7.894084
+     ],
+     [
+      98.354232,
+      7.893934
+     ],
+     [
+      98.354185,
+      7.893743
+     ],
+     [
+      98.354097,
+      7.893581
+     ],
+     [
+      98.354002,
+      7.893428
+     ],
+     [
+      98.353837,
+      7.893175
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way2_footpath",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way2 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353712,
+      7.895152
+     ],
+     [
+      98.353785,
+      7.895181
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way3_gate_sportscomplex",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way3 gate sportscomplex",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353835,
+      7.893178
+     ],
+     [
+      98.354567,
+      7.89273
+     ],
+     [
+      98.354548,
+      7.892687
+     ],
+     [
+      98.354629,
+      7.892631
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way4_gate_studentdorm",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way4 gate studentdorm",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353671,
+      7.892991
+     ],
+     [
+      98.353527,
+      7.892883
+     ],
+     [
+      98.35314,
+      7.892783
+     ],
+     [
+      98.352309,
+      7.892641
+     ],
+     [
+      98.351976,
+      7.892668
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way5_footpath",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way5 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351962,
+      7.892299
+     ],
+     [
+      98.351777,
+      7.892061
+     ],
+     [
+      98.351503,
+      7.891889
+     ],
+     [
+      98.351414,
+      7.891607
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way6_footpath_facultyhousing",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way6 footpath facultyhousing",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351671,
+      7.892718
+     ],
+     [
+      98.351562,
+      7.892564
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way7_Pond",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way7 Pond",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.350649,
+      7.892645
+     ],
+     [
+      98.350672,
+      7.892862
+     ],
+     [
+      98.350714,
+      7.893088
+     ],
+     [
+      98.351456,
+      7.894583
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way8_footpath",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way8 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.351669,
+      7.89464
+     ],
+     [
+      98.352005,
+      7.894421
+     ],
+     [
+      98.352073,
+      7.894433
+     ],
+     [
+      98.352217,
+      7.894343
+     ],
+     [
+      98.352555,
+      7.89414
+     ],
+     [
+      98.352706,
+      7.894167
+     ],
+     [
+      98.353044,
+      7.893975
+     ],
+     [
+      98.353058,
+      7.894005
+     ],
+     [
+      98.353357,
+      7.893833
+     ],
+     [
+      98.353887,
+      7.89351
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way9_corridor",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way9 corridor",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352331,
+      7.892788
+     ],
+     [
+      98.352448,
+      7.892992
+     ],
+     [
+      98.353565,
+      7.894837
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way10_corridor",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way10 corridor",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.35356,
+      7.894833
+     ],
+     [
+      98.353983,
+      7.894155
+     ],
+     [
+      98.354,
+      7.894046
+     ],
+     [
+      98.353985,
+      7.893851
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way11_footpath",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way11 footpath",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352807,
+      7.893583
+     ],
+     [
+      98.353595,
+      7.893094
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way12_corridor",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way12 corridor",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352825,
+      7.893609
+     ],
+     [
+      98.352319,
+      7.893897
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way13_gate_building2",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way13 gate building2",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352893,
+      7.893526
+     ],
+     [
+      98.353371,
+      7.894325
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way14_corridor",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way14 corridor",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352913,
+      7.893763
+     ],
+     [
+      98.353204,
+      7.893593
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way15_gate_building5A",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way15 gate building5A",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353349,
+      7.893836
+     ],
+     [
+      98.35309,
+      7.893405
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way16_corridor",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way16 corridor",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352216,
+      7.894341
+     ],
+     [
+      98.352198,
+      7.894503
+     ],
+     [
+      98.352146,
+      7.894541
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way17_gate_building",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way17 gate building",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352197,
+      7.894504
+     ],
+     [
+      98.352636,
+      7.895259
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way18_corridor",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way18 corridor",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352671,
+      7.894158
+     ],
+     [
+      98.352682,
+      7.894201
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way19_gate_building7",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way19 gate building7",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352737,
+      7.894151
+     ],
+     [
+      98.352694,
+      7.894079
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way20_gate_corridor",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way20 gate corridor",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352903,
+      7.894055
+     ],
+     [
+      98.352864,
+      7.893991
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way21_gate_building3",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way21 gate building3",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352504,
+      7.893789
+     ],
+     [
+      98.352546,
+      7.89385
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way22_gate_corridor",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way22 gate corridor",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.352567,
+      7.893755
+     ],
+     [
+      98.352448,
+      7.893556
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way23_gate_building6",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way23 gate building6",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353173,
+      7.894192
+     ],
+     [
+      98.35305,
+      7.894267
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way24_gate_building7",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way24 gate building7",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.353597,
+      7.89351
+     ],
+     [
+      98.35373,
+      7.893432
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way25_gate_building5A",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way25 gate building5A",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      98.35263,
+      7.893719
+     ],
+     [
+      98.352658,
+      7.893756
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cover_way26_gate_building3",
+    "type": "covered_walkway",
+    "length_m": null,
+    "accessibility": "unknown",
+    "remark": "cover way26 gate building3",
+    "photo": "",
+    "source": "kml"
+   }
+  }
+ ]
+}

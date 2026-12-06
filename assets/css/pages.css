@@ -1,0 +1,247 @@
+/* =====================================================================
+ * PSU GeoPulse — pages.css (รอบที่ 3)
+ * 1) โครงหน้าแบบเลื่อนได้ (Homepage / Showcase / Privacy) + เมนูหลัก
+ * 2) Homepage   3) Showcase   4) Media + motion   5) Cookie banner   6) ลดการเคลื่อนไหว
+ * ใช้ตัวแปรสีชุดเดิมจาก style.css (--gp-primary, --gp-green, ...)
+ * ===================================================================== */
+:root { --gp-amber: #f59e0b; --ease: cubic-bezier(.2, .8, .2, 1); }
+
+/* ---------- 1) Layout ---------- */
+html.gp-scroll, html.gp-scroll body { height: auto; min-height: 100%; }
+html.gp-scroll body { overflow-x: hidden; overflow-y: auto; overscroll-behavior: auto; }
+.gp-wrap { max-width: 72rem; margin: 0 auto; padding: 0 1rem; }
+/* ===== ส่วนหัว + เมนู (chrome.js) — เหมือนกันทุกหน้า ===== */
+:root { --hdr-h: 3.75rem; }
+.gp-topbar { position: sticky; top: 0; z-index: 1030; background: rgb(255 255 255 / .96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--gp-border); }
+.gp-topbar .gp-wrap { display: flex; align-items: center; gap: .5rem; height: 3.75rem; max-width: 80rem; }
+.gp-brand { display: flex; align-items: center; gap: .55rem; color: var(--gp-ink); text-decoration: none; font-weight: 700; min-width: 0; margin-right: auto; }
+.gp-brand .gp-logo { width: 2.2rem; height: 2.2rem; }
+.gp-brand-txt { display: flex; flex-direction: column; line-height: 1.15; white-space: nowrap; }
+.gp-brand-txt small { font-weight: 400; font-size: .68rem; color: var(--gp-muted); }
+.gp-topnav { display: none; gap: .15rem; }
+.gp-topnav a { display: inline-flex; align-items: center; gap: .4rem; color: var(--gp-muted); text-decoration: none; padding: .45rem .7rem; border-radius: .6rem; font-weight: 500; white-space: nowrap; font-size: .92rem; }
+.gp-topnav a i { font-size: .85em; }
+.gp-topnav a:hover { background: var(--gp-primary-soft); color: var(--gp-primary); }
+.gp-topnav a[aria-current="page"] { background: var(--gp-primary); color: #fff; }
+.gp-burger { flex: none; width: 2.6rem; height: 2.6rem; border-radius: .7rem; border: 1px solid var(--gp-border); background: #fff; color: var(--gp-ink); font-size: 1.1rem; display: inline-grid; place-items: center; }
+.gp-menu { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-bottom: 1px solid var(--gp-border); box-shadow: var(--gp-shadow-lg); padding: .5rem 1rem 1rem; display: grid; gap: .25rem; animation: gpCardIn .2s var(--ease) both; }
+.gp-menu[hidden] { display: none; }
+.gp-menu-link { display: flex; align-items: center; gap: .75rem; padding: .8rem .75rem; border-radius: .7rem; color: var(--gp-ink); text-decoration: none; font-weight: 500; min-height: 3rem; }
+.gp-menu-link i { width: 1.4rem; text-align: center; color: var(--gp-primary); }
+.gp-menu-link[aria-current="page"] { background: var(--gp-primary-soft); color: var(--gp-primary); }
+@media (min-width: 768px) { .gp-menu { grid-template-columns: repeat(2, 1fr); } }        /* tablet: เมนู 2 คอลัมน์ */
+@media (min-width: 992px) { .gp-topnav { display: flex; } .gp-burger { display: none; } } /* desktop: แถบเมนู */
+@media (min-width: 992px) and (max-width: 1199.98px) { .gp-brand-txt small { display: none; } .gp-topnav a { padding: .45rem .5rem; font-size: .86rem; } }
+@media (max-width: 380px) { .gp-brand-txt small { display: none; } }
+.gp-botnav { display: none !important; }   /* เมนูล่างเดิมเลิกใช้: เมนูอยู่ในส่วนหัวทุกหน้า */
+/* ===== ส่วนท้าย (chrome.js) — เหมือนกันทุกหน้า ===== */
+.gp-site-footer { background: var(--gp-ink); color: #cbd5e1; padding: 2rem 0 1rem; font-size: .9rem; }
+.gp-site-footer a { color: #fff; }
+.gp-site-footer a:hover { color: #fcd34d; }
+.gp-foot-grid { display: grid; gap: 1.5rem; max-width: 80rem; }
+@media (min-width: 768px) { .gp-foot-grid { grid-template-columns: 1fr 1fr; } }                     /* tablet */
+@media (min-width: 992px) { .gp-foot-grid { grid-template-columns: 1.5fr 1fr 1.2fr 1.3fr; } }       /* desktop */
+.gp-foot-h { display: flex; align-items: center; gap: .5rem; font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: .6rem; }
+.gp-logo-sm { width: 1.8rem; height: 1.8rem; font-size: .9rem; }
+.gp-foot-slogan { color: #fcd34d; font-weight: 600; margin-bottom: .4rem; }
+.gp-foot-list { list-style: none; padding: 0; margin: 0; }
+.gp-foot-list li { margin-bottom: .35rem; }
+.gp-foot-legal { display: flex; flex-wrap: wrap; gap: .4rem 1rem; border-top: 1px solid rgb(255 255 255 / .15); margin-top: 1.5rem; padding-top: 1rem; max-width: 80rem; }
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--gp-amber); outline-offset: 2px; }
+.gp-section { padding: 2rem 0 .5rem; }
+.gp-section h2 { font-size: 1.2rem; font-weight: 700; margin-bottom: .25rem; }
+.gp-section .gp-lead { color: var(--gp-muted); font-size: .9rem; margin-bottom: 1rem; }
+.gp-footer { display: none; margin-top: 2.5rem; padding: 1.5rem 0; background: var(--gp-ink); color: #cbd5e1; font-size: .85rem; }
+.gp-footer a { color: #fff; }
+.gp-footer .gp-wrap { display: grid; gap: .75rem; }
+@media (min-width: 768px) { .gp-footer .gp-wrap { grid-template-columns: 2fr 1fr 1fr; } }
+.gp-mock { display: inline-block; font-size: .68rem; font-weight: 600; padding: .1rem .5rem; border-radius: 999px; background: #fef3c7; color: #92400e; }
+
+/* ---------- 2) Homepage ---------- */
+.gp-hero { position: relative; overflow: hidden; color: #fff; background: linear-gradient(150deg, #1e1b4b, var(--gp-primary) 55%, #0f766e); }
+.gp-hero video, .gp-hero .gp-hero-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .3; }
+.gp-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(30 27 75 / .35), rgb(30 27 75 / .75)); pointer-events: none; }
+.gp-hero .gp-wrap, .gp-hero .gp-video-ctl { z-index: 1; }
+.gp-hero h1, .gp-hero .gp-slogan { text-shadow: 0 2px 10px rgb(0 0 0 / .35); }
+.gp-hero .gp-wrap { position: relative; display: grid; gap: 1rem; padding-top: 2.5rem; padding-bottom: 3.5rem; }
+@media (min-width: 768px) { .gp-hero .gp-wrap { grid-template-columns: auto 1fr; align-items: center; padding-top: 4rem; padding-bottom: 4rem; } }
+.gp-hero h1 { font-size: clamp(1.8rem, 6vw, 2.8rem); font-weight: 700; margin: 0; }
+.gp-hero .gp-slogan { font-size: 1.05rem; opacity: .9; margin: .25rem 0 1rem; }
+.gp-hero .btn { font-weight: 600; }
+.gp-hero .btn-light { color: var(--gp-primary); }
+.gp-hero-logo { width: 6.5rem; height: 6.5rem; }
+.gp-hero-logo .pin { transform-box: fill-box; transform-origin: 50% 100%; animation: gpPinDrop .5s var(--ease) both; }
+.gp-hero-logo .leaf { transform-box: fill-box; transform-origin: 0 100%; animation: gpGrow .35s var(--ease) .45s both; }
+.gp-hero-logo .bar { transform-box: fill-box; transform-origin: 50% 100%; animation: gpGrow .3s var(--ease) both; }
+.gp-hero-logo .b1 { animation-delay: .75s; } .gp-hero-logo .b2 { animation-delay: .85s; } .gp-hero-logo .b3 { animation-delay: .95s; }
+@keyframes gpPinDrop { from { transform: translateY(-50px); opacity: 0; } 70% { transform: translateY(4px); opacity: 1; } to { transform: none; } }
+@keyframes gpGrow { from { transform: scale(0); } to { transform: scale(1); } }
+.gp-video-ctl { position: absolute; right: 1rem; top: 1rem; z-index: 2; width: 2.5rem; height: 2.5rem; border-radius: 50%; border: 0; background: rgb(0 0 0 / .45); color: #fff; }
+.gp-video-note { font-size: .72rem; opacity: .8; margin: .75rem 0 0; }
+
+.gp-kpis { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; margin-top: -1.5rem; position: relative; }
+@media (min-width: 768px) { .gp-kpis { grid-template-columns: repeat(4, 1fr); } }
+.gp-kpi { background: #fff; border: 1px solid var(--gp-border); border-radius: 1rem; padding: .9rem; box-shadow: var(--gp-shadow-md); }
+.gp-kpi i { color: var(--gp-green); }
+.gp-kpi b { display: block; font-size: 1.5rem; color: var(--gp-ink); font-variant-numeric: tabular-nums; }
+.gp-kpi span { font-size: .78rem; color: var(--gp-muted); }
+
+.gp-services { display: grid; grid-template-columns: repeat(2, 1fr); gap: .65rem; }
+@media (min-width: 768px) { .gp-services { grid-template-columns: repeat(4, 1fr); } }
+.gp-service { display: flex; align-items: center; gap: .65rem; padding: .8rem; border-radius: .9rem; background: #fff; border: 1px solid var(--gp-border); color: var(--gp-ink); text-decoration: none; font-weight: 500; font-size: .9rem; transition: transform .2s var(--ease), box-shadow .2s; }
+.gp-service:hover { transform: translateY(-2px); box-shadow: var(--gp-shadow-md); }
+.gp-service .ic { flex: none; width: 2.3rem; height: 2.3rem; border-radius: .7rem; display: grid; place-items: center; color: #fff; }
+
+.gp-grid-2 { display: grid; gap: .9rem; }
+@media (min-width: 768px) { .gp-grid-2 { grid-template-columns: 1fr 1fr; } .gp-grid-3 { grid-template-columns: repeat(3, 1fr); } }
+.gp-panel { background: #fff; border: 1px solid var(--gp-border); border-radius: 1rem; padding: 1rem; }
+.gp-concept i { width: 2.4rem; height: 2.4rem; border-radius: .7rem; display: grid; place-items: center; background: var(--gp-primary-soft); color: var(--gp-primary); margin-bottom: .5rem; }
+.gp-concept h3 { font-size: 1rem; font-weight: 700; margin-bottom: .2rem; }
+.gp-concept p { font-size: .85rem; color: var(--gp-muted); margin: 0; }
+.gp-weather { display: flex; gap: 1rem; align-items: center; }
+.gp-weather .t { font-size: 2rem; font-weight: 700; }
+.gp-anim { border-radius: .8rem; overflow: hidden; border: 1px solid var(--gp-border); aspect-ratio: 16 / 9; background: #e2e8f0; }
+.gp-anim img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ---------- 3) Showcase ---------- */
+.gp-sc-head { padding: 1.5rem 0 .5rem; }
+.gp-sc-head h1 { font-size: 1.45rem; font-weight: 700; margin: 0; }
+.gp-toolbar { position: sticky; top: 3.5rem; z-index: 1020; background: var(--gp-bg); padding: .6rem 0; display: grid; gap: .5rem; }
+.gp-chips { display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+.gp-chips::-webkit-scrollbar { display: none; }
+.gp-chip { flex: none; border: 1px solid var(--gp-border); background: #fff; color: var(--gp-ink); border-radius: 999px; padding: .35rem .85rem; font-size: .85rem; }
+.gp-chip[aria-pressed="true"] { background: var(--gp-primary); border-color: var(--gp-primary); color: #fff; }
+.gp-tools-row { display: flex; gap: .5rem; align-items: center; }
+.gp-tools-row .form-control { flex: 1; }
+.gp-cards { display: grid; gap: .9rem; grid-template-columns: 1fr; }
+@media (min-width: 576px) { .gp-cards { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 992px) { .gp-cards { grid-template-columns: repeat(3, 1fr); } }
+.gp-card-sc { display: flex; flex-direction: column; text-align: left; padding: 0; border: 1px solid var(--gp-border); border-radius: 1rem; overflow: hidden; background: #fff; color: var(--gp-ink); transition: transform .2s var(--ease), box-shadow .2s; }
+.gp-card-sc:hover { transform: translateY(-3px); box-shadow: var(--gp-shadow-lg); }
+.gp-card-sc .cover { position: relative; aspect-ratio: 4 / 3; background: #e2e8f0; }
+.gp-card-sc .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gp-card-sc .badge-type { position: absolute; left: .6rem; top: .6rem; }
+.gp-card-sc .badge-vid { position: absolute; right: .6rem; bottom: .6rem; background: rgb(0 0 0 / .65); color: #fff; font-size: .72rem; padding: .15rem .55rem; border-radius: 999px; }
+.gp-card-sc .body { padding: .8rem .9rem 1rem; }
+.gp-card-sc .ttl { font-size: .98rem; font-weight: 700; margin: 0 0 .3rem; line-height: 1.45; }
+.gp-card-sc .meta { font-size: .8rem; color: var(--gp-muted); }
+.gp-kw { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .45rem; }
+.gp-kw span { font-size: .7rem; background: var(--gp-primary-soft); color: var(--gp-primary); padding: .1rem .5rem; border-radius: 999px; }
+.gp-card-in { animation: gpCardIn .26s var(--ease) both; }
+@keyframes gpCardIn { from { opacity: 0; transform: translateY(8px) scale(.97); } to { opacity: 1; transform: none; } }
+.gp-empty { text-align: center; padding: 2.5rem 1rem; color: var(--gp-muted); }
+.gp-videos { display: flex; gap: .75rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .4rem; }
+.gp-videos .gp-vthumb { flex: 0 0 78%; max-width: 20rem; scroll-snap-align: start; }
+.gp-vthumb { position: relative; border: 0; padding: 0; border-radius: .9rem; overflow: hidden; aspect-ratio: 16 / 9; background: #1e293b; color: #fff; text-align: left; }
+.gp-vthumb img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .9; }
+.gp-vthumb .play { position: absolute; left: .6rem; top: .6rem; background: rgb(0 0 0 / .65); font-size: .75rem; padding: .15rem .6rem; border-radius: 999px; }
+.gp-vthumb .cap { position: absolute; inset: auto 0 0 0; padding: 1.5rem .7rem .5rem; background: linear-gradient(transparent, rgb(0 0 0 / .75)); font-size: .82rem; }
+
+/* แผ่นรายละเอียด: bottom sheet บนมือถือ / modal บนจอใหญ่ */
+.gp-sheet { border: 0; padding: 0; width: 100%; max-width: 100%; max-height: 92vh; margin: auto 0 0 0; border-radius: 1.2rem 1.2rem 0 0; background: #fff; color: var(--gp-ink); }
+.gp-sheet[open] { animation: gpSheetUp .28s var(--ease) both; }
+.gp-sheet::backdrop { background: rgb(15 23 42 / .55); }
+@keyframes gpSheetUp { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (min-width: 768px) {
+  .gp-sheet { max-width: 44rem; margin: auto; border-radius: 1.2rem; }
+  .gp-sheet[open] { animation-name: gpPop; }
+}
+@keyframes gpPop { from { transform: scale(.96); opacity: 0; } to { transform: none; opacity: 1; } }
+.gp-sheet-head { position: sticky; top: 0; z-index: 2; background: #fff; display: flex; justify-content: space-between; align-items: flex-start; gap: .5rem; padding: 1rem 1rem .5rem; border-bottom: 1px solid var(--gp-border); }
+.gp-sheet-head h2 { font-size: 1.05rem; font-weight: 700; margin: 0; }
+.gp-sheet-body { padding: 1rem; overflow-y: auto; }
+.gp-minimap { height: 13rem; border-radius: .8rem; border: 1px solid var(--gp-border); margin: .75rem 0; }
+.gp-player { position: relative; aspect-ratio: 16 / 9; border-radius: .8rem; overflow: hidden; background: #0f172a; color: #fff; margin-bottom: .75rem; }
+.gp-player video, .gp-player iframe, .gp-player img { width: 100%; height: 100%; border: 0; display: block; object-fit: cover; }
+.gp-player .gate { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 1rem; background: rgb(15 23 42 / .72); font-size: .85rem; }
+.gp-skel { border-radius: 1rem; overflow: hidden; background: #fff; border: 1px solid var(--gp-border); }
+.gp-skel .s { background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%); background-size: 200% 100%; animation: gpShimmer 1.2s linear infinite; }
+@keyframes gpShimmer { to { background-position: -200% 0; } }
+
+/* ---------- 5) Cookie banner ---------- */
+.gp-cookie { position: fixed; left: .75rem; right: .75rem; bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 2000; max-width: 40rem; margin: 0 auto; background: #fff; color: var(--gp-ink); border: 1px solid var(--gp-border); border-radius: 1rem; padding: 1rem; box-shadow: var(--gp-shadow-lg); animation: gpCardIn .28s var(--ease) both; }
+@media (min-width: 768px) { .gp-cookie { bottom: 1rem; } }
+.gp-cookie-title { font-size: 1rem; font-weight: 700; margin: 0 0 .35rem; }
+.gp-cookie p { font-size: .85rem; color: var(--gp-muted); margin-bottom: .75rem; }
+.gp-cookie-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+.gp-cookie-actions .btn { font-size: .85rem; padding: .5rem .25rem; }
+.gp-dialog { border: 0; border-radius: 1rem; padding: 1.25rem; width: min(30rem, 94vw); color: var(--gp-ink); }
+.gp-dialog::backdrop { background: rgb(15 23 42 / .55); }
+.gp-cs-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--gp-border); }
+.gp-cs-row p { font-size: .8rem; color: var(--gp-muted); margin: .1rem 0 0; }
+/* หน้าแผนที่: แบนเนอร์อยู่เหนือ bottom nav เดิม */
+body[data-page="map"] .gp-cookie { bottom: calc(var(--nav-h) + .5rem); }
+
+/* ---------- 6) ลดการเคลื่อนไหว ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+html.gp-rm *, html.gp-rm *::before, html.gp-rm *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+
+/* ---------- 7) ค้นหา (search.js) ---------- */
+.gp-search-btn { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--gp-border); background: #fff; color: var(--gp-primary); display: inline-grid; place-items: center; }
+.gp-search-btn:hover { background: var(--gp-primary-soft); }
+.gp-topbar .gp-search-btn { margin-left: .35rem; }
+.gp-headcard .gp-search-btn { margin-left: 0; width: 2.1rem; height: 2.1rem; }
+.gp-search { border: 0; padding: 1rem; width: min(40rem, 94vw); margin: 4.5rem auto auto; border-radius: 1.2rem; max-height: 80vh; color: var(--gp-ink); }
+.gp-search::backdrop { background: rgb(15 23 42 / .5); }
+.gp-search[open] { animation: gpCardIn .2s var(--ease) both; }
+.gp-search-box { display: flex; align-items: center; gap: .5rem; border: 2px solid var(--gp-primary); border-radius: 999px; padding: .3rem .4rem .3rem 1rem; color: var(--gp-primary); }
+.gp-search-box input { flex: 1; border: 0; outline: 0; font-size: 1rem; min-width: 0; background: transparent; }
+.gp-sbtn { border: 0; background: none; width: 2.2rem; height: 2.2rem; border-radius: 50%; color: var(--gp-primary); }
+.gp-sbtn:hover { background: var(--gp-primary-soft); }
+.gp-search-crit { margin: .75rem 0 .5rem; }
+.gp-search-list { list-style: none; padding: 0; margin: 0; max-height: 55vh; overflow-y: auto; }
+.gp-search-list a { display: flex; gap: .75rem; align-items: center; padding: .6rem .5rem; border-radius: .7rem; text-decoration: none; color: var(--gp-ink); }
+.gp-search-list a i { width: 2rem; height: 2rem; flex: none; border-radius: .6rem; display: grid; place-items: center; background: var(--gp-primary-soft); color: var(--gp-primary); }
+.gp-search-list b { display: block; font-weight: 600; }
+.gp-search-list small { color: var(--gp-muted); }
+.gp-search-list [aria-selected="true"] a, .gp-search-list a:hover { background: var(--gp-primary-soft); }
+.gp-sugg-h { font-size: .78rem; color: var(--gp-muted); padding: .4rem .5rem; }
+.gp-sugg { border: 0; background: none; width: 100%; text-align: left; padding: .5rem; border-radius: .6rem; color: var(--gp-ink); }
+.gp-sugg:hover { background: var(--gp-primary-soft); }
+.gp-sugg i { color: var(--gp-green); }
+.gp-sempty { padding: 1rem .5rem; color: var(--gp-muted); }
+
+/* ---------- 8) About + ฟอร์มติดต่อ ---------- */
+.gp-contact { display: grid; gap: 1rem; }
+@media (min-width: 992px) { .gp-contact { grid-template-columns: 1fr 1.4fr; } }
+.gp-contact-list { list-style: none; padding: 0; margin: 0; }
+.gp-contact-list li { display: flex; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--gp-border); }
+.gp-contact-list li > i { width: 2.2rem; height: 2.2rem; flex: none; border-radius: .6rem; display: grid; place-items: center; background: var(--gp-primary-soft); color: var(--gp-primary); }
+.gp-form .form-label { font-weight: 600; font-size: .9rem; }
+.gp-form .req { color: #b42318; }
+.gp-fontbtns { display: flex; gap: .4rem; }
+.gp-fontbtns button { min-width: 2.6rem; height: 2.6rem; padding: 0 .6rem; border-radius: .6rem; border: 1px solid var(--gp-border); background: #fff; color: var(--gp-primary); font-weight: 700; }
+.gp-fontbtns button[aria-pressed="true"] { background: var(--gp-primary); color: #fff; }
+
+/* ---------- 9) bottom nav หน้าแผนที่: 3 เมนู (แผนที่ / Layers / Analytics) — หน้าอื่นอยู่ใน topbar และโลโก้ ---------- */
+#bottom-nav .gp-nav-inner { grid-template-columns: repeat(3, 1fr); max-width: 30rem; }
+#bottom-nav .gp-nav-btn span { white-space: nowrap; }
+
+/* ---------- 10) หน้าแผนที่: กรอบแอปแผนที่ = ความสูงจอ − ส่วนหัว, ส่วนท้ายอยู่ต่อด้านล่าง (เลื่อนลงเพื่อดู) ---------- */
+body[data-page="map"] { height: auto; overflow-x: hidden; overflow-y: auto; }
+html:has(body[data-page="map"]) { height: auto; }
+.gp-mapapp { position: relative; height: calc(100vh - var(--hdr-h)); height: calc(100dvh - var(--hdr-h)); min-height: 30rem; overflow: hidden; isolation: isolate; }
+.gp-mapapp #map { position: absolute; top: 0; }
+.gp-mapapp #app-loading, .gp-mapapp #app-header, .gp-mapapp .gp-fab-stack, .gp-mapapp #legend, .gp-mapapp #toast, .gp-mapapp #drawer, .gp-mapapp #bottom-nav { position: absolute; }
+.gp-mapapp #drawer { height: calc(100% - var(--nav-h) - 84px); }
+.gp-mapapp #app-header { padding-top: .75rem; }
+/* ส่วนหัวของเว็บมีโลโก้/ค้นหา/ภาษาแล้ว → ซ่อนที่ซ้ำในการ์ดบนแผนที่ */
+.gp-headcard .gp-logo, .gp-headcard .gp-title, .gp-headcard .gp-slogan, .gp-headcard .gp-search-btn, .gp-headcard .gp-lang { display: none !important; }
+
+/* ---------- 11) ปุ่มภาษา TH / EN ---------- */
+.gp-lang { flex: none; display: inline-flex; border: 1px solid var(--gp-border); border-radius: 999px; overflow: hidden; background: #fff; }
+.gp-lang button { border: 0; background: #fff; color: var(--gp-muted); font-size: .75rem; font-weight: 600; padding: .3rem .55rem; }
+.gp-lang button[aria-pressed="true"] { background: var(--gp-primary); color: #fff; }
+.gp-topbar .gp-lang { margin-left: .35rem; }
+.gp-topbar .gp-lang + .gp-search-btn { margin-left: .4rem; }
+.gp-headcard .gp-lang button { padding: .25rem .45rem; font-size: .7rem; }
+
+/* หน้าแรก: KPI 3 ช่อง (เอาสัดส่วนพื้นที่สีเขียวออกพร้อมชั้นโซน) */
+@media (min-width: 768px) { .gp-kpis.gp-kpis-3 { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---------- 12) หน้าเครดิต: ตารางอ่านง่ายทุกขนาดจอ ---------- */
+.gp-credit-table th { font-size: .8rem; color: var(--gp-muted); white-space: nowrap; }
+.gp-credit-table td { font-size: .88rem; }
+@media (max-width: 575.98px) { .gp-credit-table { min-width: 34rem; } }   /* มือถือ: เลื่อนตารางแนวนอนภายในกรอบ ไม่ล้นหน้า */

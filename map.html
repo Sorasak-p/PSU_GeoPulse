@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
+<meta name="description" content="PSU GeoPulse — Navigating Campus, Quantifying Green: Mobile GIS & GeoSTAT ของ ม.อ. วิทยาเขตภูเก็ต">
+<title>แผนที่บริการ · PSU GeoPulse</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:title" content="แผนที่บริการ · PSU GeoPulse">
+<meta property="og:description" content="ค้นหาอาคาร จุดบริการ และพื้นที่สีเขียวใน ม.อ. วิทยาเขตภูเก็ต">
+<meta property="og:image" content="assets/icons/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+
+<!-- ===================== Local Vendor Libraries (ไม่พึ่ง CDN) ===================== -->
+<!-- Bootstrap 5.3.3 · Font Awesome 6.5.2 · Leaflet 1.9.4 (+ markercluster 1.5.3, heat 0.2.0) · DataTables 2.1.8 · jQuery 3.7.1 · Plotly-basic 2.35.2 -->
+<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="vendor/leaflet.markercluster/MarkerCluster.css">
+<link rel="stylesheet" href="vendor/leaflet.markercluster/MarkerCluster.Default.css">
+<link rel="stylesheet" href="vendor/datatables/dataTables.dataTables.min.css">
+<link rel="stylesheet" href="vendor/fonts/ibm-plex-sans-thai/ibm-plex-sans-thai.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+
+<body data-page="map">
+<a class="visually-hidden-focusable" href="#drawer-body">ข้ามไปยังเนื้อหาแผงข้อมูล</a>
+
+
+<!-- ======================= กรอบแอปแผนที่ (ระหว่างส่วนหัวกับส่วนท้ายของเว็บ) ======================= -->
+<main class="gp-mapapp" id="main" data-footer-after>
+<!-- ======================= MAP (Fullscreen) ======================= -->
+<div id="map" role="application" aria-label="แผนที่วิทยาเขต ม.อ.ภูเก็ต แบบโต้ตอบ"></div>
+
+<!-- Loading / error overlay (ถูกลบเมื่อโหลด GeoJSON สำเร็จ) -->
+<div id="app-loading" role="status" aria-live="polite">
+  <div>
+    <i class="fa-solid fa-circle-notch fa-spin fs-2" style="color:var(--gp-primary)" aria-hidden="true"></i>
+    <p class="mt-3 small text-secondary">กำลังโหลดชั้นข้อมูลภูมิสารสนเทศ…</p>
+  </div>
+</div>
+
+<!-- ======================= HEADER + KPI + QUICK-FILTER ======================= -->
+<header id="app-header">
+  <div class="gp-headcard">
+    <div class="d-flex align-items-center gap-2">
+      <a class="gp-logo" href="index.html" aria-label="กลับหน้าแรก PSU GeoPulse"><i class="fa-solid fa-leaf" aria-hidden="true"></i></a>
+      <div class="flex-grow-1 min-w-0" style="min-width:0">
+        <h1 class="gp-title text-truncate">PSU GeoPulse</h1>
+        <p class="gp-slogan text-truncate">Navigating Campus, Quantifying Green · ม.อ.ภูเก็ต</p>
+      </div>
+      <span id="feature-count" class="gp-kpi-chip" aria-live="polite">–</span>
+    </div>
+    <!-- Header highlights: ตัวชี้วัดสำคัญ -->
+    <div class="d-flex gap-1 mt-2 pb-1 overflow-auto no-scrollbar" aria-label="ตัวชี้วัดสำคัญ">
+      <span class="gp-kpi-chip green" id="hl-carbon"><i class="fa-solid fa-seedling" aria-hidden="true"></i>–</span>
+      <span class="gp-kpi-chip sky" id="hl-weather"><i class="fa-solid fa-cloud-sun" aria-hidden="true"></i>สภาพอากาศ…</span>
+    </div>
+  </div>
+  <div id="filter-pills" class="d-flex gap-2 overflow-auto no-scrollbar mt-2 pb-1" role="toolbar" aria-label="ตัวกรองด่วน"></div>
+</header>
+
+<!-- ======================= FLOATING CONTROLS ======================= -->
+<div id="fab-stack" class="gp-fab-stack" style="top:150px">
+  <button id="btn-locate"  class="gp-fab" aria-label="ระบุตำแหน่งของฉัน"><i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i></button>
+  <button id="btn-extent"  class="gp-fab" aria-label="ซูมไปยังข้อมูลที่แสดงทั้งหมด"><i class="fa-solid fa-expand" aria-hidden="true"></i></button>
+  <button id="btn-basemap" class="gp-fab" aria-label="สลับแผนที่ฐานเป็นภาพดาวเทียม" aria-pressed="false"><i class="fa-solid fa-satellite" aria-hidden="true"></i></button>
+  <button id="btn-legend"  class="gp-fab" aria-label="แสดงคำอธิบายสัญลักษณ์" aria-pressed="false" aria-controls="legend"><i class="fa-solid fa-list-ul" aria-hidden="true"></i></button>
+  <button id="btn-a11y"    class="gp-fab" aria-label="ตั้งค่าการเข้าถึง (ขนาดตัวอักษร คอนทราสต์ ตาบอดสี)"><i class="fa-solid fa-universal-access" aria-hidden="true"></i></button>
+  <div class="gp-zoom">
+    <button id="btn-zoom-in"  aria-label="ซูมเข้า"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+    <div style="height:1px;background:#e2e8f0"></div>
+    <button id="btn-zoom-out" aria-label="ซูมออก"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+  </div>
+</div>
+
+<!-- Legend (Cartographic Key) -->
+<aside id="legend" class="d-none" style="top:150px" aria-label="คำอธิบายสัญลักษณ์แผนที่">
+  <div class="d-flex align-items-center justify-content-between mb-2">
+    <span class="fw-bold text-uppercase small text-secondary">สัญลักษณ์แผนที่</span>
+    <button id="legend-close" class="btn btn-sm p-0 text-secondary" aria-label="ปิดคำอธิบายสัญลักษณ์"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+  </div>
+  <div id="legend-body" class="d-grid gap-1"></div>
+</aside>
+
+<!-- Toast -->
+<div id="toast" role="status" aria-live="polite" style="top:150px"></div>
+
+<!-- ======================= SLIDING BOTTOM DRAWER ======================= -->
+<section id="drawer" aria-labelledby="drawer-title">
+  <div id="drawer-handle">
+    <div class="gp-grip" aria-hidden="true"></div>
+    <div class="d-flex align-items-center justify-content-between gap-2 px-3 pt-2">
+      <div style="min-width:0">
+        <h2 id="drawer-title" class="h6 fw-bold mb-0 text-truncate">ชั้นข้อมูล</h2>
+        <p id="drawer-sub" class="small text-secondary mb-0">–</p>
+      </div>
+      <div class="d-flex align-items-center gap-2 flex-shrink-0">
+        <button id="filter-chip" class="btn btn-sm rounded-pill d-none" style="background:var(--gp-primary-soft);color:var(--gp-primary);font-size:.72rem;font-weight:600" aria-label="ล้างตัวกรองทั้งหมด">
+          <i class="fa-solid fa-filter" aria-hidden="true"></i> <span></span> <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+        <button id="drawer-close" class="btn btn-sm btn-light rounded-circle" style="width:2rem;height:2rem" aria-label="ย่อแผงข้อมูล กลับไปที่แผนที่"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <div id="drawer-body" tabindex="-1">
+
+    <!-- ---------- PANEL: Layers (ชั้นข้อมูล + ตารางคุณลักษณะ) ---------- -->
+    <div id="panel-layers" class="gp-panel" role="tabpanel" aria-label="จัดการชั้นข้อมูล">
+      <div class="gp-section-title">ชั้นข้อมูล (Layers)</div>
+      <div id="layer-list" class="gp-card py-1"></div>
+
+      <div class="gp-section-title">ตารางข้อมูลเชิงคุณลักษณะ</div>
+      <div class="row g-2 mb-2">
+        <div class="col-12 col-sm-6 position-relative">
+          <label for="tbl-search" class="visually-hidden">ค้นหาในตาราง</label>
+          <i class="fa-solid fa-magnifying-glass position-absolute text-secondary" style="left:1.25rem;top:50%;transform:translateY(-50%);font-size:.75rem" aria-hidden="true"></i>
+          <input id="tbl-search" type="search" class="form-control form-control-sm" style="padding-left:2.1rem" placeholder="ค้นหาชื่อ รหัส ประเภท ชนิดพันธุ์…">
+        </div>
+        <div class="col-6 col-sm-3">
+          <label for="sel-layer" class="visually-hidden">เลือกชั้นข้อมูล</label>
+          <select id="sel-layer" class="form-select form-select-sm"><option value="">ทุกชั้นข้อมูล</option></select>
+        </div>
+        <div class="col-6 col-sm-3">
+          <label for="sel-type" class="visually-hidden">เลือกประเภท</label>
+          <select id="sel-type" class="form-select form-select-sm"><option value="">ทุกประเภท</option></select>
+        </div>
+        <div class="col-12">
+          <button id="btn-reset" class="btn btn-sm btn-outline-secondary w-100"><i class="fa-solid fa-rotate-left me-1" aria-hidden="true"></i>ล้างตัวกรองทั้งหมด</button>
+        </div>
+      </div>
+      <div class="overflow-auto">
+        <table id="attr-table" class="display stripe hover w-100" style="min-width:560px" aria-label="ตารางข้อมูลเชิงคุณลักษณะของทุกชั้นข้อมูล"></table>
+      </div>
+    </div>
+
+    <!-- ---------- PANEL: Analytics (สถิติและคาร์บอน) ---------- -->
+    <div id="panel-analytics" class="gp-panel d-none" role="tabpanel" aria-label="สถิติและคาร์บอน">
+      <div class="row g-2 mt-1" id="kpi-grid"></div>
+
+      <div class="gp-card mt-3">
+        <div class="d-flex justify-content-between align-items-center">
+          <h3 class="h6 fw-bold mb-0">สัดส่วนจุดบริการ (POIs)</h3>
+          <span class="small text-secondary"><i class="fa-regular fa-hand-pointer" aria-hidden="true"></i> แตะเพื่อกรอง</span>
+        </div>
+        <div id="plot-poi" class="gp-plot" role="img"></div>
+      </div>
+
+      <div class="gp-card mt-3">
+        <div class="d-flex justify-content-between align-items-center">
+          <h3 class="h6 fw-bold mb-0">ความยาวเส้นทางและการเข้าถึง (ม.)</h3>
+          <span class="small text-secondary"><i class="fa-regular fa-hand-pointer" aria-hidden="true"></i> แตะเพื่อกรอง</span>
+        </div>
+        <div id="plot-walk" class="gp-plot" role="img"></div>
+      </div>
+
+      <div class="gp-section-title">บัญชีต้นไม้ (Trees Inventory)</div>
+      <div class="overflow-auto">
+        <table id="tree-table" class="display stripe hover w-100" style="min-width:520px" aria-label="ตารางบัญชีต้นไม้และปริมาณคาร์บอน"></table>
+      </div>
+      <p class="small text-secondary mt-2 mb-0" id="method-note"></p>
+    </div>
+
+    <!-- ---------- PANEL: Showcase (คลังผลงาน) ---------- -->
+    <div id="panel-showcase" class="gp-panel d-none" role="tabpanel" aria-label="คลังผลงานวิจัยและโครงงาน">
+      <p class="small text-secondary mt-2">แตะรายการเพื่อดูบทคัดย่อ และกด "ดูพื้นที่บนแผนที่" เพื่อซูมไปยังพื้นที่ศึกษา</p>
+      <div class="overflow-auto">
+        <table id="showcase-table" class="display stripe hover w-100" style="min-width:520px" aria-label="ตารางผลงานวิจัยและโครงงานนักศึกษา"></table>
+      </div>
+    </div>
+
+    <!-- ---------- PANEL: About (เกี่ยวกับโครงการ + ตั้งค่าการเข้าถึง) ---------- -->
+    <div id="panel-about" class="gp-panel d-none" role="tabpanel" aria-label="เกี่ยวกับโครงการ">
+      <div class="gp-card mt-2">
+        <div class="d-flex align-items-center gap-2">
+          <div class="gp-logo" aria-hidden="true"><i class="fa-solid fa-leaf"></i></div>
+          <div>
+            <div class="fw-bold">PSU GeoPulse</div>
+            <div class="small text-secondary">Prince of Songkla University Spatial & Environmental Intelligence</div>
+          </div>
+        </div>
+        <p class="fst-italic small mt-2 mb-2">"Navigating Campus, Quantifying Green"</p>
+        <ul class="small mb-0 ps-3">
+          <li><b>Campus Mobile Geoportal</b> แผนที่หลายชั้นข้อมูล ค้นหาอาคาร จุดบริการ และเส้นทางบนสมาร์ตโฟน</li>
+          <li><b>GeoSTAT &amp; Green Intelligence</b> ประเมินมวลชีวภาพและการกักเก็บคาร์บอนรายต้นและรายโซน</li>
+          <li><b>Academic &amp; Student Repository</b> คลังแผนที่ โครงงาน และงานวิจัยด้านภูมิสารสนเทศ/สิ่งแวดล้อม</li>
+        </ul>
+      </div>
+
+      <div class="gp-section-title" id="a11y-settings">การเข้าถึง (WCAG 2.1 AA)</div>
+      <div class="gp-card">
+        <div class="small fw-semibold mb-1" id="lbl-font">ขนาดตัวอักษร</div>
+        <div class="btn-group w-100 mb-3" role="group" aria-labelledby="lbl-font">
+          <button class="btn btn-sm btn-outline-primary" data-font="100" aria-pressed="true">100%</button>
+          <button class="btn btn-sm btn-outline-primary" data-font="125" aria-pressed="false">125%</button>
+          <button class="btn btn-sm btn-outline-primary" data-font="150" aria-pressed="false">150%</button>
+        </div>
+        <div class="form-check form-switch mb-2">
+          <input class="form-check-input" type="checkbox" role="switch" id="sw-contrast">
+          <label class="form-check-label small" for="sw-contrast">โหมดคอนทราสต์สูง (High Contrast)</label>
+        </div>
+        <div class="form-check form-switch">
+          <input class="form-check-input" type="checkbox" role="switch" id="sw-colorblind">
+          <label class="form-check-label small" for="sw-colorblind">โหมดรองรับตาบอดสี (Okabe–Ito palette)</label>
+        </div>
+      </div>
+
+      <div class="gp-section-title">สภาพอากาศ อ.กะทู้ (Open-Meteo)</div>
+      <div class="gp-card small" id="weather-card" aria-live="polite">กำลังโหลด…</div>
+
+      <div class="gp-section-title">แหล่งข้อมูลและวิธีการ</div>
+      <div class="gp-card small">
+        <ul class="ps-3 mb-2">
+          <li>ขอบเขตวิทยาเขต: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL) snapshot 2026-10-16</li>
+          <li>จุดบริการ (67 จุด) อาคาร/พื้นที่ (38) และทางเดิน (57 เส้น): <b>ข้อมูลสำรวจของทีมจาก Google Earth (KML)</b> นำเข้าด้วย tools/import_kml.py</li>
+          <li>ต้นไม้ โซนพื้นที่สีเขียว ชนิดพันธุ์ และผลงานวิจัย: <b>ข้อมูลสมมติเพื่อสาธิตระบบ</b> รอแทนที่ด้วย GeoPackage จาก QGIS</li>
+          <li>สถานที่รอบวิทยาเขต: OpenStreetMap ผ่าน Overpass API (โหลดสดเมื่อเปิดชั้นข้อมูล)</li>
+          <li>แผนที่ฐาน: OpenStreetMap / ภาพดาวเทียม Esri World Imagery</li>
+        </ul>
+        <div id="method-about"></div>
+      </div>
+      <p class="small text-secondary text-center mt-3 mb-0">PSU GeoPulse · ต้นแบบ v0.2 (2026-10)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= BOTTOM NAVIGATION ======================= -->
+<nav id="bottom-nav" aria-label="เมนูหลัก">
+  <div class="gp-nav-inner">
+    <button class="gp-nav-btn" data-view="explorer" aria-current="page"><i class="fa-solid fa-map" aria-hidden="true"></i><span>แผนที่</span></button>
+    <button class="gp-nav-btn" data-view="layers"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span>Layers</span></button>
+    <button class="gp-nav-btn" data-view="analytics"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i><span>Analytics</span></button>
+  </div>
+</nav>
+</main>
+
+<script src="vendor/jquery/jquery-3.7.1.min.js"></script>
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="vendor/datatables/dataTables.min.js"></script>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/leaflet.markercluster/leaflet.markercluster.js"></script>
+<script src="vendor/leaflet.heat/leaflet-heat.js"></script>
+<script src="vendor/plotly/plotly-basic-2.35.2.min.js"></script>
+<!-- สคริปต์หลัก: โหลด GeoJSON ทุกชั้นจาก assets/data/ ด้วย fetch() -->
+<script src="assets/js/common.js"></script>
+<script src="assets/js/chrome.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

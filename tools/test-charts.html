@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="UTF-8"><title>test-charts</title></head>
+<body>
+<pre id="out">running…</pre>
+<div id="frames"></div>
+<script>
+// ทดสอบเมนู Charts หน้า Showcase: 375/820/1366 px → กราฟครบ 8 อัน · ไม่ล้นแนวนอน · สลับ EN แล้วไม่มีไทยค้าง · เปลี่ยนโมเดลแล้ววาดใหม่
+const sizes = [[375, 812, 'mobile'], [820, 1180, 'tablet'], [1366, 900, 'desktop']], out = [], wait = ms => new Promise(r => setTimeout(r, ms));
+const until = async (fn, ms = 15000) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { try { if (fn()) return true; } catch {} await wait(100); } return false; };
+(async () => {
+  for (const [w, h, dev] of sizes) {
+    const f = document.createElement('iframe'); f.style.cssText = `width:${w}px;height:${h}px;border:0`; f.src = '../showcase.html?view=charts';
+    document.getElementById('frames').replaceChildren(f);
+    await new Promise(r => f.onload = r);
+    const d = f.contentDocument, win = f.contentWindow;
+    const ok = await until(() => !d.getElementById('charts-body').hidden && win.Chart && Object.keys(win.Chart.instances).length >= 8);
+    const n = Object.keys(win.Chart.instances).length;
+    const overflow = d.documentElement.scrollWidth - d.documentElement.clientWidth;
+    const wide = [...d.querySelectorAll('#viewcharts canvas')].filter(c => c.getBoundingClientRect().right > w + 1).map(c => c.id);
+    out.push(`${dev.padEnd(7)} loaded:${ok} charts:${n} overflowX:${overflow}px canvasOverflow:${wide.join(',') || 'none'} best:${d.getElementById('ck-best').textContent} rows:${d.querySelectorAll('#ctable-body tr').length}`);
+    if (dev === 'desktop') {
+      const sel = d.getElementById('cmodel'); sel.value = 'IDW_Power2'; sel.dispatchEvent(new Event('change')); await wait(300);
+      out.push('model → IDW: ' + d.getElementById('reshist-note').textContent + ' · charts:' + Object.keys(win.Chart.instances).length);
+      d.querySelector('[data-lang="en"]').click(); await wait(500);
+      const thai = (d.getElementById('viewcharts').innerText.match(/[฀-๿]+/g) || []);
+      const canvasText = Object.values(win.Chart.instances).flatMap(c => Object.values(c.options.scales || {}).map(s => s.title?.text || '')).join(' ');
+      const thaiCanvas = canvasText.match(/[฀-๿]+/g) || [];
+      out.push(`EN → Thai in DOM: ${thai.length}${thai.length ? ' → ' + [...new Set(thai)].slice(0, 8).join(', ') : ''} · Thai in axis titles: ${thaiCanvas.length}`);
+      d.querySelector('[data-lang="th"]').click(); await wait(500);
+      out.push('TH → heading: ' + d.querySelector('.charts-head h2').textContent);
+    }
+  }
+  document.getElementById('out').textContent = out.join('\n');
+})();
+</script>
+</body></html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="th" class="gp-scroll">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
+<title>เครดิตและการอ้างอิง · PSU GeoPulse</title>
+<meta name="description" content="ผู้จัดทำ แหล่งข้อมูล ซอฟต์แวร์ และเอกสารอ้างอิงของ PSU GeoPulse">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="vendor/fonts/ibm-plex-sans-thai/ibm-plex-sans-thai.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="credits">
+
+<main id="main" class="gp-wrap py-4">
+  <h1 class="h3 fw-bold">เครดิตและการอ้างอิง (Credits &amp; Attributions)</h1>
+  <p class="text-secondary">ผู้จัดทำ แหล่งข้อมูล ซอฟต์แวร์ และเอกสารอ้างอิงที่ใช้ในต้นแบบ PSU GeoPulse · การนำข้อมูลไปใช้ต่อต้องแสดงเครดิตตามเงื่อนไขของแต่ละแหล่ง</p>
+
+  <nav class="gp-chips mb-3" aria-label="ไปยังหัวข้อ">
+    <a class="gp-chip text-decoration-none" href="#cr-team">ผู้จัดทำ</a>
+    <a class="gp-chip text-decoration-none" href="#cr-data">แหล่งข้อมูล</a>
+    <a class="gp-chip text-decoration-none" href="#cr-method">วิธีการและเอกสารอ้างอิง</a>
+    <a class="gp-chip text-decoration-none" href="#cr-lib">ซอฟต์แวร์และไลบรารี</a>
+    <a class="gp-chip text-decoration-none" href="#cr-font">ฟอนต์และไอคอน</a>
+  </nav>
+
+  <!-- ===== ผู้จัดทำ ===== -->
+  <section class="gp-section pt-2" id="cr-team" aria-labelledby="cr-team-h">
+    <h2 id="cr-team-h">ผู้จัดทำ</h2>
+    <div class="gp-grid-2">
+      <div class="gp-panel">
+        <h3 class="h6 fw-bold">ทีมพัฒนา</h3>
+        <p class="mb-1">นักศึกษารายวิชา Mobile GIS &amp; GeoSTAT มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตภูเก็ต</p>
+        <p class="small text-secondary mb-0">รายชื่อผู้จัดทำและอาจารย์ที่ปรึกษา: <i>รอการยืนยันก่อนเผยแพร่</i> (ไม่เผยแพร่อีเมลส่วนตัวตาม PDPA)</p>
+      </div>
+      <div class="gp-panel">
+        <h3 class="h6 fw-bold">การใช้ AI ช่วยพัฒนา</h3>
+        <p class="small mb-0">ต้นแบบนี้พัฒนาโดยใช้ AI ช่วย (Claude Code ของ Anthropic) ในการร่างพรอมต์ เขียนและตรวจโค้ด ทีมเป็นผู้กำหนดข้อกำหนด ตรวจทาน และรับผิดชอบเนื้อหา ข้อมูลสำรวจภาคสนามจัดทำโดยทีม</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== แหล่งข้อมูล ===== -->
+  <section class="gp-section" id="cr-data" aria-labelledby="cr-data-h">
+    <h2 id="cr-data-h">แหล่งข้อมูล</h2>
+    <div class="gp-panel table-responsive">
+      <table class="table table-sm align-middle mb-0 gp-credit-table">
+        <thead><tr><th scope="col">ข้อมูล</th><th scope="col">แหล่งที่มา</th><th scope="col">สัญญาอนุญาต / เงื่อนไข</th><th scope="col">ใช้ที่</th></tr></thead>
+        <tbody>
+          <tr><td>จุดบริการ 67 จุด · อาคาร/พื้นที่ 38 รูป · ทางเดิน 57 เส้น</td><td>สำรวจภาคสนามโดยทีม (Google Earth → KML)</td><td>ข้อมูลของโครงการ</td><td>แผนที่บริการ</td></tr>
+          <tr><td>ขอบเขตวิทยาเขต</td><td><a href="https://www.openstreetmap.org/way/316508940" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · snapshot 2026-10-16</td><td><a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener">ODbL 1.0</a></td><td>แผนที่บริการ</td></tr>
+          <tr><td>แผนที่ฐานในเครื่อง (ถนน แหล่งน้ำ พื้นที่สีเขียว อาคาร) · สถานที่รอบวิทยาเขต</td><td>© OpenStreetMap contributors ผ่าน Overpass API · snapshot 2026-11-06</td><td>ODbL 1.0</td><td>แผนที่บริการ (ใช้ได้ offline)</td></tr>
+          <tr><td>แผนที่ฐานแบบ tile</td><td><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> tile server</td><td><a href="https://operations.osmfoundation.org/policies/tiles/" target="_blank" rel="noopener">OSMF Tile Usage Policy</a></td><td>แผนที่บริการ (ต้องต่ออินเทอร์เน็ต)</td></tr>
+          <tr><td>ภาพดาวเทียม</td><td>Esri World Imagery — Esri, Maxar, Earthstar Geographics และ GIS User Community</td><td>เงื่อนไขการใช้งานของ Esri</td><td>แผนที่บริการ (ต้องต่ออินเทอร์เน็ต)</td></tr>
+          <tr><td>สภาพอากาศ อ.กะทู้</td><td><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a></td><td>CC BY 4.0</td><td>หน้าแรก · แผนที่บริการ</td></tr>
+          <tr><td>ความลึกเขื่อนบางวาด ปี 2563 (GeoTIFF 5 ม., 4 วิธีประมาณค่า)</td><td>ไฟล์ bangwat_2563_bathymetry_*_5m.tif · ผู้ผลิตข้อมูล: <i>รอการยืนยัน</i></td><td>ใช้เพื่อการศึกษา</td><td>Showcase</td></tr>
+          <tr><td>ต้นไม้ ชนิดพันธุ์ ผลงานวิจัย</td><td>ข้อมูลสาธิต (สร้างขึ้นเพื่อทดสอบระบบ)</td><td>—</td><td>แผนที่บริการ · สถิติ</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ===== วิธีการและเอกสารอ้างอิง ===== -->
+  <section class="gp-section" id="cr-method" aria-labelledby="cr-method-h">
+    <h2 id="cr-method-h">วิธีการและเอกสารอ้างอิง</h2>
+    <div class="gp-panel">
+      <ul class="mb-0">
+        <li>Chave, J., Réjou-Méchain, M., Búrquez, A., et al. (2014). Improved allometric models to estimate the aboveground biomass of tropical trees. <i>Global Change Biology</i>, 20(10), 3177–3190. — สมการมวลชีวภาพเหนือดิน AGB = 0.0673 × (ρ·D²·H)<sup>0.976</sup></li>
+        <li>IPCC (2006). <i>2006 IPCC Guidelines for National Greenhouse Gas Inventories</i>, Volume 4: Agriculture, Forestry and Other Land Use. — สัดส่วนคาร์บอน 0.47 และสัดส่วนราก (root-to-shoot) ที่ใช้ประมาณค่า</li>
+        <li>การคำนวณระยะทาง (Haversine), พื้นที่ (Shoelace บนพิกัด local) และ point-in-polygon ทำในเบราว์เซอร์จาก geometry ต้นฉบับ</li>
+        <li>ค่าคาร์บอนเป็นค่าประมาณจากข้อมูลสาธิต ไม่ใช่ผลการตรวจวัดหรือคาร์บอนเครดิตที่รับรอง</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== ซอฟต์แวร์และไลบรารี ===== -->
+  <section class="gp-section" id="cr-lib" aria-labelledby="cr-lib-h">
+    <h2 id="cr-lib-h">ซอฟต์แวร์และไลบรารี</h2>
+    <p class="gp-lead">ไลบรารีทั้งหมดเก็บไว้ในเครื่อง (โฟลเดอร์ vendor/) ไม่โหลดจาก CDN</p>
+    <div class="gp-panel table-responsive">
+      <table class="table table-sm align-middle mb-0 gp-credit-table">
+        <thead><tr><th scope="col">ไลบรารี</th><th scope="col">เวอร์ชัน</th><th scope="col">สัญญาอนุญาต</th><th scope="col">ใช้ทำ</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a></td><td>1.9.4</td><td>BSD-2-Clause</td><td>แผนที่</td></tr>
+          <tr><td>Leaflet.markercluster</td><td>1.5.3</td><td>MIT</td><td>รวมกลุ่มหมุด</td></tr>
+          <tr><td>Leaflet.heat</td><td>0.2.0</td><td>BSD-2-Clause</td><td>heatmap คาร์บอน</td></tr>
+          <tr><td><a href="https://getbootstrap.com/" target="_blank" rel="noopener">Bootstrap</a></td><td>5.3.3</td><td>MIT</td><td>โครงหน้า</td></tr>
+          <tr><td>jQuery</td><td>3.7.1</td><td>MIT</td><td>ใช้ร่วมกับ DataTables</td></tr>
+          <tr><td><a href="https://datatables.net/" target="_blank" rel="noopener">DataTables</a></td><td>2.1.8</td><td>MIT</td><td>ตารางข้อมูล</td></tr>
+          <tr><td><a href="https://plotly.com/javascript/" target="_blank" rel="noopener">Plotly.js</a> (basic)</td><td>2.35.2</td><td>MIT</td><td>กราฟสถิติ</td></tr>
+          <tr><td><a href="https://threejs.org/" target="_blank" rel="noopener">three.js</a> + OrbitControls</td><td>0.160.0</td><td>MIT</td><td>พื้นผิว 3D</td></tr>
+          <tr><td><a href="https://geotiffjs.github.io/" target="_blank" rel="noopener">geotiff.js</a></td><td>2.1.3</td><td>MIT</td><td>อ่าน GeoTIFF</td></tr>
+          <tr><td><a href="https://proj4js.org/" target="_blank" rel="noopener">proj4js</a></td><td>2.11.0</td><td>MIT</td><td>แปลงพิกัด UTM → Lat/Lon</td></tr>
+          <tr><td><a href="https://www.chartjs.org/" target="_blank" rel="noopener">Chart.js</a></td><td>4.4.1</td><td>MIT</td><td>histogram</td></tr>
+        </tbody>
+      </table>
+      <p class="small text-secondary mt-2 mb-0">เครื่องมือที่ใช้จัดทำข้อมูล: QGIS, Google Earth, Python (สคริปต์ใน tools/)</p>
+    </div>
+  </section>
+
+  <!-- ===== ฟอนต์และไอคอน ===== -->
+  <section class="gp-section" id="cr-font" aria-labelledby="cr-font-h">
+    <h2 id="cr-font-h">ฟอนต์และไอคอน</h2>
+    <div class="gp-grid-2">
+      <div class="gp-panel"><h3 class="h6 fw-bold">IBM Plex Sans Thai</h3><p class="small mb-0">© IBM Corp. · <a href="https://openfontlicense.org/" target="_blank" rel="noopener">SIL Open Font License 1.1</a></p></div>
+      <div class="gp-panel"><h3 class="h6 fw-bold">Font Awesome Free 6.5.2</h3><p class="small mb-0">© Fonticons, Inc. · ไอคอน CC BY 4.0 · ฟอนต์ SIL OFL 1.1 · โค้ด MIT</p></div>
+    </div>
+    <p class="small text-secondary mt-3 mb-0">โลโก้ ไอคอนเว็บ (favicon) และภาพประกอบใน assets/ จัดทำโดยโครงการ · เนื้อหาเว็บ © 2569 PSU GeoPulse (ต้นแบบเพื่อการศึกษา)</p>
+  </section>
+</main>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/chrome.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/i18n.js"></script>
+</body>
+</html>

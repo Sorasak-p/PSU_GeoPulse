@@ -1,0 +1,9 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>RWD view</title>
+<style>body{margin:0;background:#94a3b8;font:12px sans-serif}.row{display:flex;gap:16px;padding:12px;align-items:flex-start}figure{margin:0}figcaption{color:#fff;font-weight:700;margin-bottom:4px}iframe{border:0;background:#fff}</style></head>
+<body><div class="row" id="row"></div>
+<script>
+// มุมมองเทียบ RWD: ?p=หน้า&s=ขนาด,ขนาด (เช่น 375x812) ใช้ถ่ายภาพตรวจด้วยตา
+const q = new URLSearchParams(location.search), pages = (q.get('p') || 'index.html').split(','), sizes = (q.get('s') || '375x812').split(',');
+const row = document.getElementById('row');
+pages.forEach((p, i) => { const [w, h] = (sizes[i] || sizes[0]).split('x'); row.insertAdjacentHTML('beforeend', `<figure><figcaption>${p} · ${w}px</figcaption><iframe src="../${p}" style="width:${w}px;height:${h}px"></iframe></figure>`); });
+</script></body></html>

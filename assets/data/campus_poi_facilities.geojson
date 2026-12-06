@@ -1,0 +1,1623 @@
+{
+ "type": "FeatureCollection",
+ "name": "campus_poi_facilities",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+  }
+ },
+ "metadata": {
+  "source": "Google Earth KML (ข้อมูลสำรวจของทีม) นำเข้าด้วย tools/import_kml.py"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.351378,
+     7.896154
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0001",
+    "name_th": "ประตูทางเข้า-ออก ด้านตะวันตกเฉียงเหนือ",
+    "name_en": "North-West Gate",
+    "type": "gate",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.896154,
+    "longitude": 98.351378,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353636,
+     7.895712
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0002",
+    "name_th": "ประตูทางเข้า-ออก ด้านตะวันออก",
+    "name_en": "East Gate",
+    "type": "gate",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.895712,
+    "longitude": 98.353636,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352036,
+     7.894761
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0003",
+    "name_th": "ห้องน้ำ อาคาร 1 คณะเทคโนโลยีและสิ่งแวดล้อม",
+    "name_en": "Restroom – Building 1, Faculty of Technology and Environment",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894761,
+    "longitude": 98.352036,
+    "description": "อาคาร 1 คณะเทคโนโลยีและสิ่งแวดล้อม ห้องน้ำอาคาร 1 อยู่ชั้น 1 ของอาคารเมื่อเข้าในตึกให้เดินตรงไป จะเห็นป้ายห้องน้ำอยู่ทางซ้ายมือ มีทั้งห้องน้ำชายห้องน้ำหญิง และห้องน้ำผู้พิการ ส่วนชั้น 2 ถึงชั้น 4 จะมีแค่ห้องน้ำชายห้องน้ำหญิงเหมือนกันทุกชั้น สามารถเข้าถึงได้จากบันไดหลักของแต่ละชั้น",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.35271,
+     7.894276
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0004",
+    "name_th": "ห้องน้ำ อาคาร 7 สำนักงานอธิการบดี",
+    "name_en": "Restroom – Building 7, President's Office",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894276,
+    "longitude": 98.35271,
+    "description": "อาคาร 7 สำนักงานอธิการบดี ห้องน้ำอาคาร 7 ตั้งอยู่ทางซ้ายของอาคารทุกชั้น ตั้งแต่ชั้น 1 ถึงชั้น 5 เมื่อเข้าประตูหน้าอาคารให้เดินตรงไป จะเห็นป้ายห้องน้ำอยู่ทางซ้ายมือ สามารถเข้าถึงได้จากโถงกลางและลิฟต์หลักของอาคาร โดยมีทั้งห้องน้ำชาย ห้องน้ำหญิง และห้องน้ำผู้พิการให้บริการเหมือนกันทุกชั้น",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352023,
+     7.893361
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0005",
+    "name_th": "ห้องน้ำ อาคาร 6 วิทยาลัยการคอมพิวเตอร์",
+    "name_en": "Restroom – Building 6, College of Computing",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893361,
+    "longitude": 98.352023,
+    "description": "อาคาร 6 วิทยาลัยคอมพิวเตอร์ ห้องน้ำในอาคาร 6 ห้องน้ำชายและ ห้องน้ำหญิงจะอยู่คนละฝั่งกันของทุกๆชั้น",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352735,
+     7.8938
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0006",
+    "name_th": "ห้องน้ำ อาคาร 3 คณะวิเทศศึกษา จุดที่ 1",
+    "name_en": "Restroom 1 – Building 3, Faculty of International Studies",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.8938,
+    "longitude": 98.352735,
+    "description": "อาคาร 3 คณะวิเทศศึกษา เมื่อขึ้นบรรไดภายในอาคาร 3 จะเห็นห้องนาฏศิลป์ซ้ายมือและ ทางด้านขวาจะเป็นห้องเรียน ตรงไปสุดทางเดินจะเห็นห้องน้ำชายด้ายซ้ายและ ห้องน้ำหญิงด้านขวา",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.351876,
+     7.894343
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0007",
+    "name_th": "ห้องน้ำ อาคาร 2 คณะการบริการและการท่องเที่ยว จุดที่ 1",
+    "name_en": "Restroom 1 – Building 2, Faculty of Hospitality and Tourism",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894343,
+    "longitude": 98.351876,
+    "description": "อาคาร 2 คณะการบริการและการท่องเที่ยว ห้องน้ำอาคาร 2 จะอยู่บริเวณนอกอาคารข้างๆ FHT cafe มีห้องน้ำชาย ห้องน้ำหญิงและ ห้องน้ำผู้พิการ",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352929,
+     7.893683
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0008",
+    "name_th": "ห้องน้ำ อาคาร 3 คณะวิเทศศึกษา จุดที่ 2",
+    "name_en": "Restroom 2 – Building 3, Faculty of International Studies",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893683,
+    "longitude": 98.352929,
+    "description": "อาคาร 3 คณะวิเทศศึกษา ห้องน้ำภายในอาคาร 3 ห้องน้ำชายจะอยู่ข้างๆ O-OH cafe ส่วนห้องน้ำหญิงจะอยู่ข้างๆห้องน้ำรวม",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.35322,
+     7.893408
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0009",
+    "name_th": "ห้องน้ำ อาคาร 5 อาคารวิทยบริการ",
+    "name_en": "Restroom – Building 5, Academic Resource Building",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893408,
+    "longitude": 98.35322,
+    "description": "อาคาร 5 อาคารวิทยบริการ ห้องน้ำอาคาร 5 จะอยู่ภายในอาคารใต้ห้องสมุด ชั้น 1 เมื่อเดินเข้าอาคารมาทางเซเว่นให้เลี้ยวขวาแล้วตรงไปเลี้ยวซ้ายข้างหน้าก็จะเป็นห้องน้ำชายและ ห้องน้ำหญิง",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353462,
+     7.89392
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0010",
+    "name_th": "ห้องน้ำ อาคาร 5A ศูนย์การเรียนรู้",
+    "name_en": "Restroom – Building 5A, Learning Center",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.89392,
+    "longitude": 98.353462,
+    "description": "อาคาร 5A ศูนย์การเรียนรู้ ห้องน้ำอาคาร 5A ชั้น 1 เมื่อเข้าไปในตัวอาคารจะเห็นกระจกบานใหญ่ๆ ให้เลี้ยวซ้ายแล้วตรงมาเรื่อยๆจะเห็นห้องน้ำชาย ห้องน้ำหญิง และห้องน้ำผู้พิการ ส่วนชั้นอื่นๆ เมื่อขึ้นบรรไดห้องน้ำจะอยู่ทางด้านขวาของทุกๆชั้น",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352438,
+     7.89464
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0011",
+    "name_th": "ห้องน้ำ อาคาร 1A วิทยาลัยการคอมพิวเตอร์",
+    "name_en": "Restroom – Building 1A, College of Computing",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.89464,
+    "longitude": 98.352438,
+    "description": "อาคาร 1A วิทยาลัยการคอมพิวเตอร์ เมื่อเดินเข้าอาคาร 1A เดินตามทางเดินแล้วเลี้ยวขวาก็จะเห็นห้องน้ำชาย ห้องน้ำหญิงและ ห้องน้ำผู้พิการจะเป็นในส่วนของชั้น 1 ส่วนชั้น 2 ถึงชั้น 4 เมื่อเดินขึ้นบรรไดตรงไปเรื่อยๆจะเห็นทางด้านขวาเป็นห้องน้ำชายและ ห้องน้ำหญิง",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352032,
+     7.892361
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0012",
+    "name_th": "ห้องน้ำ อาคารโรงอาหาร",
+    "name_en": "Restroom – Canteen Building",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.892361,
+    "longitude": 98.352032,
+    "description": "อาคารโรงอาหาร เมื่อเดินเข้าอาคารโรงอาหารให้ตรงไป แล้วเลี้ยวซ้ายจะเห็นป้ายห้องน้ำอยู่ทางซ้ายมือ มีทั้งห้องน้ำชาย ห้องน้ำหญิงและ ห้องน้ำผู้พิการ",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.35354,
+     7.895965
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0013",
+    "name_th": "ห้องน้ำ ศูนย์ประสานการส่งเสริมสุขภาพอันดามัน",
+    "name_en": "Restroom – Andaman Health and Wellness Management Center",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.895965,
+    "longitude": 98.35354,
+    "description": "อาคารศูนย์ประสานการส่งเสริมสุขภาพอันดามัน เมื่อเดินเข้าไปในตัวอาคารจะเห็นลิฟต์ตรงกลางอาคาร ให้เลี้ยวซ้ายตรงไปเรื่อยๆ จะเห็นป้ายทางเข้าไปในห้องน้ำชายและ ห้องน้ำหญิง",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.354008,
+     7.894999
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0014",
+    "name_th": "ห้องน้ำ อาคารกีฬาอเนกประสงค์",
+    "name_en": "Restroom – Multipurpose Sports Building",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894999,
+    "longitude": 98.354008,
+    "description": "อาคารกีฬาอนกประสงค์ เมื่อเข้าประตูหลักของอาคารให้เดินตรงไป จะเห็นป้ายห้องน้ำอยู่ทางด้านซ้ายมือ มีทั้งห้องน้ำชายและห้องน้ำหญิง สามารถเข้าถึงได้ง่ายจากโถงกลางและพื้นที่สนามกีฬาในอาคาร",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352891,
+     7.896605
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0015",
+    "name_th": "ห้องน้ำ ศูนย์กีฬา ม.อ.ภูเก็ต",
+    "name_en": "Restroom – PSU Phuket Sport Complex",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.896605,
+    "longitude": 98.352891,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.354271,
+     7.893634
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0016",
+    "name_th": "ห้องน้ำ หอพักชาย",
+    "name_en": "Restroom – Male Dormitory",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893634,
+    "longitude": 98.354271,
+    "description": "อาคาร หอพักชาย จะอยู่ภายในอาคารหอพักชายเป็นห้องน้ำส่วนกลาง เมื่อเดินเข้าอาคารทางด้านขวาจะเป็นคาเฟ่สัตว์ ตรงไปเรื่อยๆ ก็จะเห็นห้องน้ำชายและ ห้องน้ำหญิงอยู่ด้านขวามือ",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.351987,
+     7.894822
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0017",
+    "name_th": "คณะเทคโนโลยีและสิ่งแวดล้อม",
+    "name_en": "Faculty of Technology and Environment",
+    "type": "campus_building",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894822,
+    "longitude": 98.351987,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352074,
+     7.894067
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0018",
+    "name_th": "คณะการบริการและการท่องเที่ยว",
+    "name_en": "Faculty of Hospitality and Tourism",
+    "type": "campus_building",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894067,
+    "longitude": 98.352074,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352842,
+     7.894488
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0019",
+    "name_th": "สำนักงานอธิการบดี วิทยาเขตภูเก็ต",
+    "name_en": "President's Office, Phuket Campus",
+    "type": "admin_office",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894488,
+    "longitude": 98.352842,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352602,
+     7.893928
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0020",
+    "name_th": "คณะวิเทศศึกษา",
+    "name_en": "Faculty of International Studies",
+    "type": "campus_building",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893928,
+    "longitude": 98.352602,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352056,
+     7.893204
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0021",
+    "name_th": "วิทยาลัยการคอมพิวเตอร์",
+    "name_en": "College of Computing",
+    "type": "campus_building",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893204,
+    "longitude": 98.352056,
+    "description": "- วิทยาลัยการคอมพิวเตอร์ (College of Computing) - อาคารเรียนรวมและปฏิบัติการกลาง (Central Academic and laboratory Facility)",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.35247,
+     7.894738
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0022",
+    "name_th": "วิทยาลัยการคอมพิวเตอร์ อาคาร 1A",
+    "name_en": "College of Computing, Building 1A",
+    "type": "campus_building",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894738,
+    "longitude": 98.35247,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353401,
+     7.893649
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0023",
+    "name_th": "อาคารวิทยบริการ ห้องสมุด",
+    "name_en": "Academic Resource Building – Library",
+    "type": "learning_center",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893649,
+    "longitude": 98.353401,
+    "description": "- ห้องสมุด",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.350723,
+     7.891509
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0024",
+    "name_th": "หอพักอาจารย์",
+    "name_en": "Faculty Housing",
+    "type": "accommodation",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.891509,
+    "longitude": 98.350723,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353065,
+     7.89479
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0025",
+    "name_th": "พระราชานุสาวรีย์สมเด็จพระบรมราชชนก",
+    "name_en": "Statue of Prince Mahidol Adulyadej",
+    "type": "monument",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.89479,
+    "longitude": 98.353065,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352293,
+     7.894458
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0026",
+    "name_th": "ศาลาพักผ่อน ตึก 1A จุดที่ 1",
+    "name_en": "Pavilion 1, Building 1A",
+    "type": "rest_area",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894458,
+    "longitude": 98.352293,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352744,
+     7.895226
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0027",
+    "name_th": "ศาลาพักผ่อน ตึก 1A จุดที่ 2",
+    "name_en": "Pavilion 2, Building 1A",
+    "type": "rest_area",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.895226,
+    "longitude": 98.352744,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353267,
+     7.893419
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0028",
+    "name_th": "ห้องละหมาด",
+    "name_en": "Muslim Prayer Room",
+    "type": "prayer_room",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893419,
+    "longitude": 98.353267,
+    "description": "อยู่ภายในอาคาร 5 ชั้น 1",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.354205,
+     7.893692
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0029",
+    "name_th": "ร้านซักรีด",
+    "name_en": "Laundry",
+    "type": "convenience_store",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893692,
+    "longitude": 98.354205,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.354756,
+     7.892579
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0030",
+    "name_th": "ห้องออกกำลังกาย",
+    "name_en": "Fitness Room",
+    "type": "sports_facility",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.892579,
+    "longitude": 98.354756,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353774,
+     7.892833
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0031",
+    "name_th": "สนามกีฬาอเนกประสงค์",
+    "name_en": "Multipurpose Sports Field",
+    "type": "sports_facility",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.892833,
+    "longitude": 98.353774,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353816,
+     7.895454
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0032",
+    "name_th": "สนามเปตอง",
+    "name_en": "Pétanque Court",
+    "type": "sports_facility",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.895454,
+    "longitude": 98.353816,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352572,
+     7.8959
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0033",
+    "name_th": "สนามฟุตบอล ม.อ.ภูเก็ต",
+    "name_en": "PSU Phuket Football Field",
+    "type": "sports_facility",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.8959,
+    "longitude": 98.352572,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352622,
+     7.896371
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0034",
+    "name_th": "สระว่ายน้ำ",
+    "name_en": "Swimming Pool",
+    "type": "sports_facility",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.896371,
+    "longitude": 98.352622,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.354347,
+     7.894494
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0035",
+    "name_th": "สนามเทนนิส",
+    "name_en": "Tennis Court",
+    "type": "sports_facility",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894494,
+    "longitude": 98.354347,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352472,
+     7.89664
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0036",
+    "name_th": "ศูนย์กีฬา ม.อ.ภูเก็ต",
+    "name_en": "PSU Phuket Sport Complex",
+    "type": "sports_facility",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.89664,
+    "longitude": 98.352472,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353743,
+     7.893669
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0037",
+    "name_th": "จุดติดตั้งเครื่องกระตุกหัวใจไฟฟ้าอัตโนมัติ",
+    "name_en": "Automated External Defibrillator (AED)",
+    "type": "aed",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893669,
+    "longitude": 98.353743,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.351526,
+     7.893087
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0038",
+    "name_th": "จุดชาร์จรถไฟฟ้า",
+    "name_en": "EV Charging Station",
+    "type": "ev_charging",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893087,
+    "longitude": 98.351526,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352199,
+     7.89324
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0039",
+    "name_th": "ลานจอดรถ 1",
+    "name_en": "Parking Area 1",
+    "type": "parking",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.89324,
+    "longitude": 98.352199,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.351524,
+     7.894914
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0040",
+    "name_th": "ลานจอดรถ 2",
+    "name_en": "Parking Area 2",
+    "type": "parking",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894914,
+    "longitude": 98.351524,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.351667,
+     7.895107
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0041",
+    "name_th": "ลานจอดรถ 3",
+    "name_en": "Parking Area 3",
+    "type": "parking",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.895107,
+    "longitude": 98.351667,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.351638,
+     7.89289
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0042",
+    "name_th": "ลานจอดรถ 4",
+    "name_en": "Parking Area 4",
+    "type": "parking",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.89289,
+    "longitude": 98.351638,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352938,
+     7.894402
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0043",
+    "name_th": "ลานจอดรถ 5",
+    "name_en": "Parking Area 5",
+    "type": "parking",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894402,
+    "longitude": 98.352938,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352262,
+     7.892672
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0044",
+    "name_th": "จุดจอดรถสวัสดิการ",
+    "name_en": "PSU Shuttle Bus Stop",
+    "type": "shuttle_stop",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.892672,
+    "longitude": 98.352262,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.351893,
+     7.894715
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0045",
+    "name_th": "ศูนย์วิจัยทรัพยากรทางทะเลและชายฝั่งอันดามัน",
+    "name_en": "Andaman Marine and Coastal Resources Research Center",
+    "type": "campus_building",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894715,
+    "longitude": 98.351893,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.35209,
+     7.892466
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0046",
+    "name_th": "โรงอาหาร",
+    "name_en": "Canteen",
+    "type": "restaurant",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.892466,
+    "longitude": 98.35209,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352035,
+     7.894582
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0047",
+    "name_th": "ร้านพี่มร",
+    "name_en": "Pee Morn Shop",
+    "type": "restaurant",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894582,
+    "longitude": 98.352035,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.351813,
+     7.894378
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0048",
+    "name_th": "คาเฟ่ คณะการบริการและการท่องเที่ยว",
+    "name_en": "FHT Café",
+    "type": "cafe",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.894378,
+    "longitude": 98.351813,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353017,
+     7.893957
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0049",
+    "name_th": "โอะโอ คาเฟ่",
+    "name_en": "O-OH Café",
+    "type": "cafe",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893957,
+    "longitude": 98.353017,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353789,
+     7.895198
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0050",
+    "name_th": "หญ้าฟาง คาเฟ่",
+    "name_en": "Ya Fang Café",
+    "type": "cafe",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.895198,
+    "longitude": 98.353789,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353541,
+     7.896125
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0051",
+    "name_th": "ศูนย์อาหาร",
+    "name_en": "Food Court",
+    "type": "restaurant",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.896125,
+    "longitude": 98.353541,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353643,
+     7.895943
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0052",
+    "name_th": "สปองจ์ คาเฟ่",
+    "name_en": "Sponge Café",
+    "type": "cafe",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.895943,
+    "longitude": 98.353643,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.355213,
+     7.892474
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0053",
+    "name_th": "ร้านอาหาร หอพักหญิง",
+    "name_en": "Restaurant – Female Dormitory",
+    "type": "restaurant",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.892474,
+    "longitude": 98.355213,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.355282,
+     7.89238
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0054",
+    "name_th": "ร้านเฟรนช์ฟรายส์",
+    "name_en": "French Fries Shop",
+    "type": "restaurant",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.89238,
+    "longitude": 98.355282,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.355313,
+     7.892337
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0055",
+    "name_th": "ร้านค้า หอพักหญิง",
+    "name_en": "Female Dormitory Shop",
+    "type": "convenience_store",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.892337,
+    "longitude": 98.355313,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.354263,
+     7.893704
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0056",
+    "name_th": "ร้านอาหาร หอพัก 1–2",
+    "name_en": "Dormitory 1–2 Restaurant",
+    "type": "restaurant",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893704,
+    "longitude": 98.354263,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353588,
+     7.893585
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0057",
+    "name_th": "ร้านสะดวกซื้อ เซเว่น อีเลฟเว่น",
+    "name_en": "7-Eleven",
+    "type": "convenience_store",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893585,
+    "longitude": 98.353588,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.354216,
+     7.893578
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0058",
+    "name_th": "คาเฟ่สัตว์เลี้ยง",
+    "name_en": "Pet Café",
+    "type": "cafe",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893578,
+    "longitude": 98.354216,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.354031,
+     7.895563
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0059",
+    "name_th": "คาเฟ่อเมซอน",
+    "name_en": "Café Amazon",
+    "type": "cafe",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.895563,
+    "longitude": 98.354031,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.351771,
+     7.893817
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0060",
+    "name_th": "โรงแรมพีเอสยู ลอดจ์",
+    "name_en": "PSU Lodge",
+    "type": "accommodation",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893817,
+    "longitude": 98.351771,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353347,
+     7.893834
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0061",
+    "name_th": "ศูนย์การเรียนรู้",
+    "name_en": "Learning Center",
+    "type": "learning_center",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893834,
+    "longitude": 98.353347,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353635,
+     7.895707
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0062",
+    "name_th": "ประตูทางเข้า-ออก ด้านตะวันออก",
+    "name_en": "East Gate",
+    "type": "gate",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.895707,
+    "longitude": 98.353635,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.351378,
+     7.896146
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0063",
+    "name_th": "ประตูทางเข้า-ออก ด้านตะวันตกเฉียงเหนือ",
+    "name_en": "North-West Gate",
+    "type": "gate",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.896146,
+    "longitude": 98.351378,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.353503,
+     7.896124
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0064",
+    "name_th": "ศูนย์ประสานการส่งเสริมสุขภาพอันดามัน",
+    "name_en": "Andaman Health and Wellness Management Center",
+    "type": "campus_building",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.896124,
+    "longitude": 98.353503,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352537,
+     7.896333
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0065",
+    "name_th": "ศูนย์กีฬามหาวิทยาลัยสงขลานครินทร์ วิทยาเขตภูเก็ต",
+    "name_en": "PSU Phuket Sport Complex",
+    "type": "sports_facility",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.896333,
+    "longitude": 98.352537,
+    "description": null,
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.352078,
+     7.893964
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0066",
+    "name_th": "ห้องน้ำ อาคาร 2 คณะการบริการและการท่องเที่ยว จุดที่ 2",
+    "name_en": "Restroom 2 – Building 2, Faculty of Hospitality and Tourism",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.893964,
+    "longitude": 98.352078,
+    "description": "อาคาร 2 คณะการบริการและการท่องเที่ยว ห้องน้ำอาคาร 2 เมื่อเดินเข้าอาคารตามทางเดินแล้วเลี้ยวซ้ายตรงไปเรื่อยๆ จะเห็นทางขวามือเป็นห้องน้ำชายและ ห้องน้ำหญิงบริเวณนี้จะเป็นในส่วนของชั้น 1 ส่วนชั้นอื่นๆห้องน้ำชายและ ห้องน้ำหญิงจะอยู่คนละฝั่งกัน",
+    "photo": "",
+    "source": "kml"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.355399,
+     7.892321
+    ]
+   },
+   "properties": {
+    "poi_id": "POI-0067",
+    "name_th": "ห้องน้ำ หอพักหญิง",
+    "name_en": "Restroom – Female Dormitory",
+    "type": "toilet",
+    "operator": null,
+    "opening_time": null,
+    "closing_time": null,
+    "latitude": 7.892321,
+    "longitude": 98.355399,
+    "description": "อาคาร หอพักหญิง จะอยู่ภายในอาคารหอพักหญิงเป็นห้องน้ำส่วนกลาง เมื่อเดินเข้าอาคารจะเห็นป้ายห้องน้ำชายและ ห้องน้ำหญิง ใกล้ๆกับร้านข้าว",
+    "photo": "",
+    "source": "kml"
+   }
+  }
+ ]
+}

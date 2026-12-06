@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>RWD test</title></head><body><pre id="out">running</pre><div id="frames"></div>
+<script>
+// ทดสอบ RWD: เปิดทุกหน้าใน iframe 3 ขนาด แล้วตรวจ header/nav/footer + ไม่ล้นแนวนอน + เมนูแบบไหนแสดง
+const pages = ['index.html', 'map.html', 'showcase.html', 'about.html', 'credits.html', 'privacy.html'];
+const sizes = [[375, 812, 'mobile'], [820, 1180, 'tablet'], [1366, 900, 'desktop']], out = [], wait = ms => new Promise(r => setTimeout(r, ms));
+(async () => {
+  for (const [w, h, dev] of sizes) for (const p of pages) {
+    const f = document.createElement('iframe'); f.style.cssText = `width:${w}px;height:${h}px;border:0`; f.src = '../' + p;
+    document.getElementById('frames').replaceChildren(f);
+    await new Promise(r => f.onload = r); await wait(2500);
+    const d = f.contentDocument, win = f.contentWindow;
+    const vis = el => el && win.getComputedStyle(el).display !== 'none' && el.offsetParent !== null;
+    const hdr = d.getElementById('site-header'), ftr = d.getElementById('site-footer');
+    const navInline = vis(d.querySelector('.gp-topnav')), burger = vis(d.querySelector('.gp-burger'));
+    const links = [...d.querySelectorAll('.gp-topnav a')].map(a => a.dataset.nav).join(',');
+    const cur = d.querySelector('.gp-topnav a[aria-current="page"]')?.dataset.nav;
+    const overflow = d.documentElement.scrollWidth - d.documentElement.clientWidth;
+    // ปุ่ม ☰ เปิดเมนูได้ไหม (เฉพาะจอที่มีปุ่ม)
+    let menuOk = '-';
+    if (burger) { d.querySelector('.gp-burger').click(); await wait(150); menuOk = vis(d.getElementById('gp-menu')) && d.querySelectorAll('#gp-menu a').length === 5 ? 'ok' : 'FAIL'; d.querySelector('.gp-burger').click(); }
+    const mapH = p === 'map.html' ? Math.round(d.querySelector('.gp-mapapp').getBoundingClientRect().height) + 'px' : '';
+    out.push(`${dev.padEnd(7)} ${p.padEnd(14)} header:${!!hdr} footer:${!!ftr} nav:${navInline ? 'inline' : 'burger'} menu:${menuOk} links:${links} current:${cur} overflowX:${overflow}px ${mapH ? 'mapFrame:' + mapH : ''}`);
+  }
+  document.getElementById('out').textContent = out.join('\n');
+})();
+</script></body></html>
